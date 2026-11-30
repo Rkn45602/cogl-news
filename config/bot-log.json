@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-11-30T19:45:02.762Z",
+    "durationMs": 3108,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796067901794",
+        "category": "News",
+        "audience": "Global",
+        "title": "Israel approves limited deployment of international force in Gaza",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20israel%20approves%20limited%20deployment%20of%20international%20force%20in%20gaza%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=566297&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796067901803",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Modi revives bill to dramatically redraw India's political map",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796067901811",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "NFL Week 12 Sunday aftermath: How 49ers flipped script vs. Seahawks; AFC playoff race tightens",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nfl%20week%2012%20sunday%20aftermath%20how%2049ers%20flipped%20script%20vs%20seahawks%20afc%20playoff%20race%20tightens%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=856739&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796067901818",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20trump%20family%20s%20wlfi%20token%20sinks%20to%20record%20low%20amid%20scrutiny%20of%20financing%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=670359&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796067901826",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Nvidia Tightens Export Curbs As Jensen Huang Faces US Lawmakers",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-11/6ra9h42c_jensen-huang_625x300_24_November_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-health-1796067901834",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796067902198",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Ray School celebrates the traditions that “Make Ray, Ray” during Cultural Heritage Night",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20ray%20school%20celebrates%20the%20traditions%20that%20make%20ray%20ray%20during%20cultural%20heritage%20night%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=493374&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796067902346",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "‘Star Wars: Starfighter’ Trailer: Ryan Gosling Is a Hotshot Pilot Racing Around the Galaxy",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20star%20wars%20starfighter%20trailer%20ryan%20gosling%20is%20a%20hotshot%20pilot%20racing%20around%20the%20galaxy%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=374647&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796067902354",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Flights delayed across US on one of busiest travel days of the year",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796067902361",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1796067902368",
+        "category": "News",
+        "audience": "India",
+        "title": "10,023 matrimonial disputes recorded during COVID-19 pandemic in Tamil Nadu and Puducherry, says Madras High Court",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%2010%20023%20matrimonial%20disputes%20recorded%20during%20covid-19%20pandemic%20in%20tamil%20nadu%20and%20puducherry%20says%20madras%20high%20court%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=733693&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796067902375",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Delhi Assembly Gets Bomb Threat, Email Claims Khalistani Link",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20delhi%20assembly%20gets%20bomb%20threat%20email%20claims%20khalistani%20link%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=761526&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796067902381",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Is VAR serving its purpose?",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/u57rv8/article71762639.ece/alternates/LANDSCAPE_1200/2026-11-29T183708Z_1127546855_UP1EMBT1FPUTP_RTRMADP_3_SOCCER-ENGLAND-ARS-MCI.JPG"
+      },
+      {
+        "id": "cogl-bot-india-business-1796067902389",
+        "category": "Business",
+        "audience": "India",
+        "title": "Tata Sons Board clears listing plan, rejects Noel Tata’s restructuring proposal",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/fl1858/article71762209.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000310A.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796067902396",
+        "category": "Technology",
+        "audience": "India",
+        "title": "AI ROI targets likely to elude over half of Indian CIOs in 2027: Forrester",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/fth9o2/article71761960.ece/alternates/LANDSCAPE_1200/2026-11-25T161623Z_1224336500_RC2B6OAOYGSD_RTRMADP_3_USA-ECONOMY.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1796067902404",
+        "category": "Health",
+        "audience": "India",
+        "title": "Box of ornaments found at Melukote temple to be probed",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/5znibj/article71762439.ece/alternates/LANDSCAPE_1200/BL1409_Corp_Lead2.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796067902410",
+        "category": "Culture",
+        "audience": "India",
+        "title": "‘Wings of Water’ by Sohan Lal zooms in on the indigenous Kuttanad duck and the need to save them",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/n0yucp/article71760653.ece/alternates/LANDSCAPE_1200/30tvm%20duck1.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796067902416",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘You Can See Everything’ is India’s highest-grossing documentary of all time with ₹1.15 crore opening",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/wjn599/article71761673.ece/alternates/LANDSCAPE_1200/MV5BZjU0MTM1ZWUtMzA5Mi00YTM5LWE0ODMtNjVkOGQ0ZTNiMzYyXkEyXkFqcGdeQWFkcmllY2xh._V1_.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796067902423",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Accor, Adani Realty Enter Into Strategic Management Agreement For 4 Hotels",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/siq2m0ztj_adani_625x300_01_December_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796067902744",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Adivi Sesh Turns ALT EFF Goodwill Ambassador",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20adivi%20sesh%20turns%20alt%20eff%20goodwill%20ambassador%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=138288&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2026-11-29T15:52:43.034Z",
     "durationMs": 5888,
     "articlesPublished": 20,

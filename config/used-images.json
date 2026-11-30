@@ -2385,5 +2385,152 @@
     "articleId": "cogl-bot-global-business-1795881029424",
     "topic": "faisal islam: why trump's new tariffs are less of a threat other countries have rerouted trade in re",
     "usedAt": "2026-11-29T15:52:43.046Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20israel%20approves%20limited%20deployment%20of%20international%20force%20in%20gaza%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=566297&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-global-news-1796067901794",
+    "topic": "israel approves limited deployment of international force in gaza news global news",
+    "usedAt": "2026-11-30T19:45:01.801Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-politics-1796067901803",
+    "topic": "modi revives bill to dramatically redraw india's political map politics global politics",
+    "usedAt": "2026-11-30T19:45:01.810Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nfl%20week%2012%20sunday%20aftermath%20how%2049ers%20flipped%20script%20vs%20seahawks%20afc%20playoff%20race%20tightens%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=856739&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1796067901811",
+    "topic": "nfl week 12 sunday aftermath: how 49ers flipped script vs. seahawks; afc playoff race tightens sport",
+    "usedAt": "2026-11-30T19:45:01.817Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20trump%20family%20s%20wlfi%20token%20sinks%20to%20record%20low%20amid%20scrutiny%20of%20financing%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=670359&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-global-business-1796067901818",
+    "topic": "trump family’s wlfi token sinks to record low amid scrutiny of financing business global business",
+    "usedAt": "2026-11-30T19:45:01.825Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-11/6ra9h42c_jensen-huang_625x300_24_November_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-technology-1796067901826",
+    "topic": "nvidia tightens export curbs as jensen huang faces us lawmakers technology global technology",
+    "usedAt": "2026-11-30T19:45:01.833Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-health-1796067901834",
+    "topic": "pregnant inmate who took police vehicle recaptured in new mexico health global health",
+    "usedAt": "2026-11-30T19:45:01.842Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20ray%20school%20celebrates%20the%20traditions%20that%20make%20ray%20ray%20during%20cultural%20heritage%20night%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=493374&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1796067902198",
+    "topic": "ray school celebrates the traditions that “make ray, ray” during cultural heritage night culture glo",
+    "usedAt": "2026-11-30T19:45:02.204Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20star%20wars%20starfighter%20trailer%20ryan%20gosling%20is%20a%20hotshot%20pilot%20racing%20around%20the%20galaxy%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=374647&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1796067902346",
+    "topic": "‘star wars: starfighter’ trailer: ryan gosling is a hotshot pilot racing around the galaxy arts glob",
+    "usedAt": "2026-11-30T19:45:02.353Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-travel-1796067902354",
+    "topic": "flights delayed across us on one of busiest travel days of the year travel global travel",
+    "usedAt": "2026-11-30T19:45:02.360Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-earth-1796067902361",
+    "topic": "macy's thanksgiving day parade returns for 100th year after historic postponement earth global earth",
+    "usedAt": "2026-11-30T19:45:02.366Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%2010%20023%20matrimonial%20disputes%20recorded%20during%20covid-19%20pandemic%20in%20tamil%20nadu%20and%20puducherry%20says%20madras%20high%20court%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=733693&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-india-news-1796067902368",
+    "topic": "10,023 matrimonial disputes recorded during covid-19 pandemic in tamil nadu and puducherry, says mad",
+    "usedAt": "2026-11-30T19:45:02.374Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20delhi%20assembly%20gets%20bomb%20threat%20email%20claims%20khalistani%20link%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=761526&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-india-politics-1796067902375",
+    "topic": "delhi assembly gets bomb threat, email claims khalistani link politics india politics",
+    "usedAt": "2026-11-30T19:45:02.380Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/u57rv8/article71762639.ece/alternates/LANDSCAPE_1200/2026-11-29T183708Z_1127546855_UP1EMBT1FPUTP_RTRMADP_3_SOCCER-ENGLAND-ARS-MCI.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1796067902381",
+    "topic": "is var serving its purpose? sport india sport",
+    "usedAt": "2026-11-30T19:45:02.388Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/fl1858/article71762209.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000310A.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-business-1796067902389",
+    "topic": "tata sons board clears listing plan, rejects noel tata’s restructuring proposal business india busin",
+    "usedAt": "2026-11-30T19:45:02.395Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/fth9o2/article71761960.ece/alternates/LANDSCAPE_1200/2026-11-25T161623Z_1224336500_RC2B6OAOYGSD_RTRMADP_3_USA-ECONOMY.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1796067902396",
+    "topic": "ai roi targets likely to elude over half of indian cios in 2027: forrester technology india technolo",
+    "usedAt": "2026-11-30T19:45:02.403Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/5znibj/article71762439.ece/alternates/LANDSCAPE_1200/BL1409_Corp_Lead2.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1796067902404",
+    "topic": "box of ornaments found at melukote temple to be probed health india health",
+    "usedAt": "2026-11-30T19:45:02.409Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/n0yucp/article71760653.ece/alternates/LANDSCAPE_1200/30tvm%20duck1.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-culture-1796067902410",
+    "topic": "‘wings of water’ by sohan lal zooms in on the indigenous kuttanad duck and the need to save them cul",
+    "usedAt": "2026-11-30T19:45:02.415Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/entertainment/movies/wjn599/article71761673.ece/alternates/LANDSCAPE_1200/MV5BZjU0MTM1ZWUtMzA5Mi00YTM5LWE0ODMtNjVkOGQ0ZTNiMzYyXkEyXkFqcGdeQWFkcmllY2xh._V1_.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1796067902416",
+    "topic": "‘you can see everything’ is india’s highest-grossing documentary of all time with ₹1.15 crore openin",
+    "usedAt": "2026-11-30T19:45:02.422Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/siq2m0ztj_adani_625x300_01_December_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-travel-1796067902423",
+    "topic": "accor, adani realty enter into strategic management agreement for 4 hotels travel india travel",
+    "usedAt": "2026-11-30T19:45:02.430Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20adivi%20sesh%20turns%20alt%20eff%20goodwill%20ambassador%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=138288&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1796067902744",
+    "topic": "adivi sesh turns alt eff goodwill ambassador earth india earth",
+    "usedAt": "2026-11-30T19:45:02.750Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Macy%20s%20Thanksgiving%20Day%20Parade%20returns%20for%20100th%20year%20after%20historic%20postponement%20After%20being%20delayed%20because%20of%20the%20weather%20the%20parade%20made%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=488755&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-global-earth-1795967562631",
+    "topic": "macy's thanksgiving day parade returns for 100th year after historic postponement after being delaye",
+    "usedAt": "2026-11-30T19:45:02.774Z"
   }
 ]
