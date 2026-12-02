@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-02T03:36:29.388Z",
+    "durationMs": 3211,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796182588570",
+        "category": "News",
+        "audience": "Global",
+        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796182588582",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "As Estonia closes border, some Russians see a new Iron Curtain",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20as%20estonia%20closes%20border%20some%20russians%20see%20a%20new%20iron%20curtain%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=781340&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796182588593",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "With Joe Buck and Troy Aikman exiled, ESPN fumbled its Super Bowl plans - The Athletic",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20with%20joe%20buck%20and%20troy%20aikman%20exiled%20espn%20fumbled%20its%20super%20bowl%20plans%20-%20the%20athletic%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=715270&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796182588603",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20millions%20of%20trump%20accounts%20for%20children%20are%20unclaimed%20but%20are%20already%20collecting%20money%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=902223&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796182588614",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20private%20cygnus%20xl%20spacecraft%20delivers%2011%20000%20pounds%20of%20cargo%20to%20the%20international%20space%20station%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=873741&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1796182588624",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Hippo kills Russian tourist in South Africa's wildlife reserve",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20hippo%20kills%20russian%20tourist%20in%20south%20africa%20s%20wildlife%20reserve%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=949552&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796182588894",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "UNESCO adds Black Christ pilgrimage and Maya cooking traditions to cultural heritage list",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20unesco%20adds%20black%20christ%20pilgrimage%20and%20maya%20cooking%20traditions%20to%20cultural%20heritage%20list%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=154069&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796182589035",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20michael%20caine%202-time%20oscar-winning%20actor%20dies%20at%20age%2093%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=727629&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796182589045",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "3 Indians Arrested After \"Grievous\" Stabbing Incident Outside London Hotel",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2020-02/65u9rvc8_london-police-generic_650x400_02_February_20.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796182589055",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/85a5/live/b1e53ec0-edc4-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1796182589066",
+        "category": "News",
+        "audience": "India",
+        "title": "Farmers demand use of Kotagiri Road during peak hours to transport vegetables to Mettupalayam",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/c9tpk7/article71764784.ece/alternates/LANDSCAPE_1200/10214_1_12_2026_13_11_10_2__SAT0424.JPG"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796182589074",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/jl6b9w/article71767701.ece/alternates/LANDSCAPE_1200/2026-12-02T022514Z_548976354_RC2EZOACK63O_RTRMADP_3_NVIDIA-CEO-CONGRESS-HUANG.JPG"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796182589083",
+        "category": "Sport",
+        "audience": "India",
+        "title": "‘Experience optional, transition permanent’: Shastri takes a dig at Gambhir’s cryptic remarks",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/55ui0x/article71766779.ece/alternates/LANDSCAPE_1200/20261022064L.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1796182589092",
+        "category": "Business",
+        "audience": "India",
+        "title": "'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of ...",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20foreigner%20also%20entitled%20to%20fundamental%20right%20to%20travel%20abroad%20supreme%20court%20relaxes%20bail%20condition%20of%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=678556&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796182589102",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Nvidia’s Jensen Huang tells House panels he did not believe woman with whom he had affair was spy",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/m50c8u/article71766189.ece/alternates/LANDSCAPE_1200/2026-12-01T133810Z_1380052548_RC20ZOA1O8UQ_RTRMADP_3_NVIDIA-CEO-CONGRESS-HUANG.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1796182589113",
+        "category": "Health",
+        "audience": "India",
+        "title": "Minor Girl Found Dead In Mountain Pass In Maharashtra, Cops Suspect Murder",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796182589122",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Decks cleared for Ladakh hill council polls as LAB halts 20-day-long protest",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/h1dyr4/article71766940.ece/alternates/LANDSCAPE_1200/25th_peer_GTBGNGB3GN4AD9.3.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796182589130",
+        "category": "Arts",
+        "audience": "India",
+        "title": "A century of scholarship: Tracing the history of The Music Academy’s academic conference",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/jck9mx/article71750595.ece/alternates/LANDSCAPE_1200/music%20academy%20conf1.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796182589359",
+        "category": "Travel",
+        "audience": "India",
+        "title": "WTM Spotlight India research reveals shifting Indian outbound travel trends, opening new opportunities for global destinations",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20wtm%20spotlight%20india%20research%20reveals%20shifting%20indian%20outbound%20travel%20trends%20opening%20new%20opportunities%20for%20global%20destinations%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=483279&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796182589368",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Deciphering the outcome of COP31",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/txj3ob/article71766621.ece/alternates/LANDSCAPE_1200/APTOPIX_Climate_COP31_Turkey_82465.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-11-30T19:45:02.762Z",
     "durationMs": 3108,
     "articlesPublished": 20,
