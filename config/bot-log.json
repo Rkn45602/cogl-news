@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-03T08:17:37.949Z",
+    "durationMs": 4424,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796285857422",
+        "category": "News",
+        "audience": "Global",
+        "title": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20army%20investigation%20defends%20handling%20of%20deadly%20iranian%20drone%20strike%20after%20criticism%20from%20gold%20star%20families%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=497582&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796285857437",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "What to know about North Korean leader Kim’s summit with Chinese President Xi",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20what%20to%20know%20about%20north%20korean%20leader%20kim%20s%20summit%20with%20chinese%20president%20xi%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=768171&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796285857449",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "With MLB lockout underway, union head accuses owners of trying to \"bully and break\" players",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20with%20mlb%20lockout%20underway%20union%20head%20accuses%20owners%20of%20trying%20to%20bully%20and%20break%20players%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=619031&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796285857459",
+        "category": "Business",
+        "audience": "Global",
+        "title": "US Leaves Out IMF, World Bank Chiefs From Trump's G20 Leaders Summit",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/4t3d4cium_kristalina-georgieva-ajay-banga_625x300_03_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796285857469",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20private%20cygnus%20xl%20spacecraft%20delivers%2011%20000%20pounds%20of%20cargo%20to%20the%20international%20space%20station%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=462466&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1796285857483",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Nvidia Executive Who Had An Affair With Jensen Huang 'On Leave' As He Returns",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-11/etsfrm5k_kimberly-powell_625x300_12_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796285857785",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "On Dec. 2, UNESCO (the United Nations’ cultural organization) added a traditional Palestinian sesame bread, Ka’ak al-Quds, to its Intangible Cultural Heritage of Humanity list.",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20on%20dec%202%20unesco%20the%20united%20nations%20cultural%20organization%20added%20a%20traditional%20palestinian%20sesame%20bread%20ka%20ak%20al-quds%20to%20its%20intangible%20cultur%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=129702&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796285857798",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Strike in Kyiv kills 10, damages another European diplomatic building",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20strike%20in%20kyiv%20kills%2010%20damages%20another%20european%20diplomatic%20building%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=803122&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796285857809",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "'Can't Get Flight Ticket': Sheikh Hasina Postpones Her Bangladesh Return Plan",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/4yczz1a7x_sheikh-hasina_625x300_01_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796285857819",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Record-breaking El Niño pushes global temperatures to new heights",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1796285857829",
+        "category": "News",
+        "audience": "India",
+        "title": "Fresh non-bailable warrant against YouTuber Dhruv Rathee in 2018 defamation case",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/fb430u/article71772271.ece/alternates/LANDSCAPE_1200/vbk-stock-DHRUV%20RATHEE%20PC%203.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796285857846",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Delimitation debate day 3 highlights: Rajya Sabha discusses delimitation bills amid cross-party debate and PM Modi's address",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20delimitation%20debate%20day%203%20highlights%20rajya%20sabha%20discusses%20delimitation%20bills%20amid%20cross-party%20debate%20and%20pm%20modi%20s%20address%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=352876&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796285857854",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Haaland reaches milestone as Man City get back to winning ways, Arsenal's lead cut",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ols2of/article71770977.ece/alternates/LANDSCAPE_1200/Britain_Premier_League_Soccer_81889.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1796285857864",
+        "category": "Business",
+        "audience": "India",
+        "title": "Stock markets rebound after two days of decline; Sensex climbs",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/2s8lgn/article71771866.ece/alternates/LANDSCAPE_1200/2026-09-24T054419Z_1714289973_RC2FPNAXZFEN_RTRMADP_3_INDIA-NSE-LISTING.JPG"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796285857877",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Keralam reported financial losses of ₹500 crore from cyber fraud this year, Home Minister tells Assembly",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/kerala/lz04t/article71772250.ece/alternates/LANDSCAPE_1200/10018_2_4_2024_20_22_56_1_RAMESH_CHENNITHALA_01.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1796285857887",
+        "category": "Health",
+        "audience": "India",
+        "title": "Sonia, Rahul dialled Lalu, Tejashwi to secure RJD support against Delimitation Bills over reports of potential cross-voting",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sonia%20rahul%20dialled%20lalu%20tejashwi%20to%20secure%20rjd%20support%20against%20delimitation%20bills%20over%20reports%20of%20potential%20cross-voting%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=534311&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796285857897",
+        "category": "Culture",
+        "audience": "India",
+        "title": "‘To Die a Frenchman’: How Pankaj Rishi Kumar’s documentary explores Puducherry’s postcolonial legacy",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/99xd5i/article71772152.ece/alternates/LANDSCAPE_1200/Pankaj%20Kumar%20and%20a%20still%20from%20%E2%80%98To%20Die%20a%20Frenchman%E2%80%99"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796285857907",
+        "category": "Arts",
+        "audience": "India",
+        "title": "If Sheikh Hasina returns, her execution will be shown live: Bangladesh PM's aide",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20if%20sheikh%20hasina%20returns%20her%20execution%20will%20be%20shown%20live%20bangladesh%20pm%20s%20aide%20arts%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=281196&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796285857917",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Sandpapergate scandal: AB de Villiers makes new claim about Australian ball-tampering",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/9dkhfh/article71736370.ece/alternates/LANDSCAPE_1200/6205_25-4-2019_16-2-52_3_IPL_118.JPG"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796285857928",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Nepal death toll jumps to 5,366 in August flood: disaster authority",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/udy7hb/article71771850.ece/alternates/LANDSCAPE_1200/2026-10-20T100319Z_1470784485_RC268NA06SCB_RTRMADP_3_CLIMATE-HEAT-STORMS-SCIENCE.JPG"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-02T03:36:29.388Z",
     "durationMs": 3211,
     "articlesPublished": 20,
