@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-04T15:23:09.214Z",
+    "durationMs": 6330,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796397788269",
+        "category": "News",
+        "audience": "Global",
+        "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796397788284",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796397788299",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Ranking the 10 college football conference championship games",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20ranking%20the%2010%20college%20football%20conference%20championship%20games%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=765449&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796397788313",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796397788327",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption 'Immediately'",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20hackers%20hit%20the%20nsa%20fifa%20and%201password%20and%20the%20nsa%20says%20to%20ditch%20your%20encryption%20immediately%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=109361&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1796397788343",
+        "category": "Health",
+        "audience": "Global",
+        "title": "The survivor who still can't go home 100 days after Nepal flood",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bd9c/live/cc90bb70-ef52-11f1-a094-5fdc692f3e33.png"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796397788695",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "A living heritage: Lumbee Tribe Cultural Showcase celebrates tradition, identity and community",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20a%20living%20heritage%20lumbee%20tribe%20cultural%20showcase%20celebrates%20tradition%20identity%20and%20community%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=978782&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796397788710",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Pak Man Used Fake Film Jobs To Smuggle People Into US, Gets 41 Months In Jail",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/srp2evurq_abbas-ali-haider_625x300_04_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796397789043",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Israel Hosts Global Travel Summit for Industry Leaders",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20israel%20hosts%20global%20travel%20summit%20for%20industry%20leaders%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=161438&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796397789056",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1796397789070",
+        "category": "News",
+        "audience": "India",
+        "title": "Farmers’ groups protest for swift drought relief",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/m8cvtl/article71778136.ece/alternates/LANDSCAPE_1200/9727_4_12_2026_19_8_15_1_05BGMYATINDRAFARMERS1.JPEG"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796397789082",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Analysis: India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi - ABC News",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20analysis%20india%20s%20parliamentary%20expansion%20draws%20scrutiny%20over%20gerrymandering%20and%20gains%20for%20modi%20-%20abc%20news%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=688517&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796397789096",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Bumble Match, Rings Exchanged, Then A Fraud Worth Lakhs In Bengaluru",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/ye0vkkzr7_bengaluru-techie-duped_625x300_04_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-business-1796397789109",
+        "category": "Business",
+        "audience": "India",
+        "title": "RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/a80i99/article71777644.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000108A.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796397789124",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/kerala/idb0xa/article71776291.ece/alternates/LANDSCAPE_1200/jayan.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1796397789136",
+        "category": "Health",
+        "audience": "India",
+        "title": "India News Live Updates, 4 December 2026: Mamata Banerjee promises action against Kirti Azad over cross-voting",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20india%20news%20live%20updates%204%20december%202026%20mamata%20banerjee%20promises%20action%20against%20kirti%20azad%20over%20cross-voting%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=804741&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796397789149",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Irinjalakuda clinches Thrissur Revenue District School Kalolsavam title by a whisker",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/2kfcv8/article71778079.ece/alternates/LANDSCAPE_1200/Irinjalakuda_KKN.JPG"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796397789161",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘Makkal Kaavalan’ movie review: A brilliant Manikandan in a heroic act of defiance",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/wgsc7j/article71777642.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796397789174",
+        "category": "Travel",
+        "audience": "India",
+        "title": "At 15,000 Feet And Sub-Zero Temperature, Ladakh Votes In First Council Polls",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/vd2cfn71z_ladakh-polling_625x300_04_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796397789187",
+        "category": "Earth",
+        "audience": "India",
+        "title": "UN climate body sets out reforms after collapse of COP31 talks",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/be44os/article71777541.ece/alternates/LANDSCAPE_1200/2026-11-22T154843Z_630896690_RC23TOARMYKR_RTRMADP_3_CLIMATE-COP31.JPG"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-03T08:17:37.949Z",
     "durationMs": 4424,
     "articlesPublished": 20,
