@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-05T15:57:03.928Z",
+    "durationMs": 3179,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796486223258",
+        "category": "News",
+        "audience": "Global",
+        "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20kremlin%20says%20everything%20is%20under%20control%20after%205%20die%20at%20major%20russian%20nuclear%20facility%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=643123&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796486223273",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Carney abandons 2030 climate target as his major projects bill advances — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796486223286",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20f1%20abu%20dhabi%20gp%20lando%20norris%20leads%20spinning%20george%20russell%20in%20fp3%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=900324&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796486223300",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nvidia%20stock%20erases%20most%20of%20jensen%20huang%20return%20gains%20as%20polymarket%20exit%20odds%20hit%2040%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=724006&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796486223318",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nvidia%20ceo%20huang%20told%20house%20lawmakers%20he%20couldn%20t%20recall%20key%20details%20about%20megaspeed%20closed-hearing%20transcripts%20show%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=807082&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1796486223331",
+        "category": "Health",
+        "audience": "Global",
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796486223658",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Keeping heritage alive emphasized",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20keeping%20heritage%20alive%20emphasized%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=807261&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796486223748",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "I’m a culture journalist. Julia Roberts interviewing Taylor Swift is everything wrong with modern celebrity interviews",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20i%20m%20a%20culture%20journalist%20julia%20roberts%20interviewing%20taylor%20swift%20is%20everything%20wrong%20with%20modern%20celebrity%20interviews%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=536635&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796486223760",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "China Fires Weapon From Space To Shoot Down Earth-Launched Missile: Report",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-09/tbqn89gg_space-weapons-_625x300_15_September_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796486223772",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Pakistan: Militants storm mining project and take foreign hostages",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pakistan%20militants%20storm%20mining%20project%20and%20take%20foreign%20hostages%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=967411&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1796486223784",
+        "category": "News",
+        "audience": "India",
+        "title": "Special sessions of Manipur, Goa and Sikkim Assemblies called to ratify women's quota-linked delimitation Bill",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/pswgvf/article68323361.ece/alternates/LANDSCAPE_1200/IMG_PM_Narendra_Modi_at__2_1_MFCUGJK9.jpg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796486223798",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Five-judge Supreme Court Bench to hear on December 8 pleas challenging 2023 law on CEC, EC appointments",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20five-judge%20supreme%20court%20bench%20to%20hear%20on%20december%208%20pleas%20challenging%202023%20law%20on%20cec%20ec%20appointments%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=320090&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796486223810",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Tennis Premier League makes its foray into Hyderabad",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/il8cwg/article71781599.ece/alternates/LANDSCAPE_1200/TH06-DELHI-ACES.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1796486223822",
+        "category": "Business",
+        "audience": "India",
+        "title": "'Wages will have to improve': Sitharaman to 'nudge' India Inc after PM Modi's message",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20wages%20will%20have%20to%20improve%20sitharaman%20to%20nudge%20india%20inc%20after%20pm%20modi%20s%20message%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=663866&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796486223838",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Centre Launches 23 More Undergraduate 'Quantum' Teaching Labs Across India",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/tv9rg8iq1_dr-jitendra-singh-launching-quantum-teaching-laboratories_625x300_05_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-health-1796486223850",
+        "category": "Health",
+        "audience": "India",
+        "title": "High alert in Keralam’s Alappuzha as 11-year-old dies of suspected amoebic meningoencephalitis",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/kerala/q97ehd/article71780015.ece/alternates/LANDSCAPE_1200/PAM.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796486223862",
+        "category": "Culture",
+        "audience": "India",
+        "title": "‘I won’t be a mouthpiece for the system’: Anurag Kashyap",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/zb0504/article71773257.ece/alternates/LANDSCAPE_1200/Kashyap.JPEG"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796486223874",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Exclusive | Breaking down ‘Devi Mahathme’: Nagaraj Somayaji opens up",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/videos/shows/njcjbz/article71780205.ece/alternates/LANDSCAPE_1200/Devi-Mahatme-interview-thumbnail.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796486223888",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Saudi coalition says Houthi missile targeted Red Sea port",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/plfxge/article71781179.ece/alternates/LANDSCAPE_1200/2026-08-11T014158Z_944373074_RC2JVMAJKR5D_RTRMADP_3_IRAN-CRISIS-YEMEN-MOCHA.JPG"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796486223899",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Female tiger cub killed in suspected territorial conflict in Nagarjunasagar Srisailam Tiger Reserve",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/16zxrz/article71781612.ece/alternates/LANDSCAPE_1200/10215_5_12_2026_20_56_49_1_WHATSAPPIMAGE2026_12_05AT85411PM.JPEG"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-04T15:23:09.214Z",
     "durationMs": 6330,
     "articlesPublished": 20,
