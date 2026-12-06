@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-06T15:58:11.213Z",
+    "durationMs": 3202,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796572690633",
+        "category": "News",
+        "audience": "Global",
+        "title": "A surfer was killed in a suspected shark attack in southeastern Australia - ABC News",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20a%20surfer%20was%20killed%20in%20a%20suspected%20shark%20attack%20in%20southeastern%20australia%20-%20abc%20news%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=446371&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796572690646",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20israel%20s%20eisenkot%20pushes%20to%20form%20a%20government%20as%20deadline%20looms%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=221822&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796572690656",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Michigan fires Kyle Whittingham after 6-6 debut, crushing Buckeyes loss",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20michigan%20fires%20kyle%20whittingham%20after%206-6%20debut%20crushing%20buckeyes%20loss%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=895119&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796572690665",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20jensen%20huang%20s%20washington%20disaster%20could%20become%20nvidia%20investors%20nightmare%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=841007&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796572690676",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20spacex%20launches%20intelligence-gathering%20satellites%20for%20the%20nro%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=685246&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1796572690686",
+        "category": "Health",
+        "audience": "Global",
+        "title": "85-Year-Old \"Urgent\" Telegram Warning Of Japan's Pearl Harbor Attack Recovered",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/rsze8cmge_us-archives-world-war-ii_625x300_06_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796572690981",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Capturing the soul of Greek tradition",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20capturing%20the%20soul%20of%20greek%20tradition%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=282894&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796572691078",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "SNL: Amanda Seyfried Gives Mean Girls Elizabeth Holmes Twist, Sings Mamma Mia",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20snl%20amanda%20seyfried%20gives%20mean%20girls%20elizabeth%20holmes%20twist%20sings%20mamma%20mia%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=913146&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796572691087",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Singaporean Man Finds Urine On Seat After Japanese Passenger Allegedly Occupies It Mid-Flight",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/sd42h32jf_plane_625x300_06_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796572691096",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Everything Mario Cristobal said following a 34-31 loss to Wake Forest in the ACC Championship Game",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20everything%20mario%20cristobal%20said%20following%20a%2034-31%20loss%20to%20wake%20forest%20in%20the%20acc%20championship%20game%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=682365&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1796572691106",
+        "category": "News",
+        "audience": "India",
+        "title": "Tenth Schedule offers parties 15 days to forgive cross-voting legislators",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/iha6yx/article71784483.ece/alternates/LANDSCAPE_1200/20261201617L.jpg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796572691114",
+        "category": "Politics",
+        "audience": "India",
+        "title": "BRS faults govt. on huge spend for Global Summit",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/telangana/2pwrij/article71784153.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-06%20at%205.36.56%20PM.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796572691125",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Gukesh vs Sindarov Game 10 LIVE: Gukesh sprung surprise on the eighth move with his queen",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20gukesh%20vs%20sindarov%20game%2010%20live%20gukesh%20sprung%20surprise%20on%20the%20eighth%20move%20with%20his%20queen%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=548322&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1796572691135",
+        "category": "Business",
+        "audience": "India",
+        "title": "Women In Power, Chips: PM Modi's Spotify Wrapped-Style Recap Of 2026 Achievements",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20women%20in%20power%20chips%20pm%20modi%20s%20spotify%20wrapped-style%20recap%20of%202026%20achievements%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=670364&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796572691144",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Keralam unveils standardised guidelines for management of Type 1 diabetes in children and adolescents",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20keralam%20unveils%20standardised%20guidelines%20for%20management%20of%20type%201%20diabetes%20in%20children%20and%20adolescents%20technology%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=739369&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-health-1796572691153",
+        "category": "Health",
+        "audience": "India",
+        "title": "Amrita Sher-Gil’s Dutch rendezvous: The artist who claimed India as her own",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/4qbxwh/article71760991.ece/alternates/LANDSCAPE_1200/se20260518-DM-amrita-01.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796572691163",
+        "category": "Culture",
+        "audience": "India",
+        "title": "PM in Madurai highlights: Modi assures full support, efforts to find permanent solution to Thirupparankundram deepam issue",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pm%20in%20madurai%20highlights%20modi%20assures%20full%20support%20efforts%20to%20find%20permanent%20solution%20to%20thirupparankundram%20deepam%20issue%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=473148&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796572691171",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘O.M’ movie review: Dhanush, Sai Pallavi score in an otherwise bloated, convenient action thriller",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/b475dd/article71723694.ece/alternates/LANDSCAPE_1200/om%20movie%20review.JPG"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796572691180",
+        "category": "Travel",
+        "audience": "India",
+        "title": "14-Year-Old French Girl Raped By Hotel Staff In Goa, Case Registered",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%2014-year-old%20french%20girl%20raped%20by%20hotel%20staff%20in%20goa%20case%20registered%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=285591&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796572691190",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/sx8hzp/article71711073.ece/alternates/LANDSCAPE_1200/iStock-1466744855.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-05T15:57:03.928Z",
     "durationMs": 3179,
     "articlesPublished": 20,
