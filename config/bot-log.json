@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-07T20:14:48.879Z",
+    "durationMs": 4290,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796674488222",
+        "category": "News",
+        "audience": "Global",
+        "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e5a6/live/efe7a040-f261-11f1-96a0-edd3735fea89.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796674488237",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Eisenkot's plan could make him Israel's next PM",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796674488249",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "2026 CFP betting preview: Strengths, faults for every team and early predictions",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%202026%20cfp%20betting%20preview%20strengths%20faults%20for%20every%20team%20and%20early%20predictions%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=259840&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796674488261",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20trump%20officials%20issue%20a%20ban%20on%20synthetic%20kratom%20but%20spare%20plant%20favored%20by%20supplement%20industry%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=796727&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796674488275",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1796674488287",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20severe%20weather%20in%20gaza%20damages%20more%20than%20100%20000%20tents%20sheltering%20displaced%20palestinians%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=152745&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796674488595",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "UNESCO inscribes 60 new cultural practices as Intangible Cultural Heritage",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20unesco%20inscribes%2060%20new%20cultural%20practices%20as%20intangible%20cultural%20heritage%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=706019&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796674488727",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20golden%20globe%20nominations%202027%20the%20odyssey%20leads%20the%20pack%20with%20nine%20as%20digger%20unearths%20a%20surprise%20pair%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=306360&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796674488738",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nintendo%20officially%20reveals%20major%20switch%202%20holiday%20sale%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=122135&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796674488751",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nfl%20week%2013%20justin%20jefferson%20has%20monster%20game%20and%20the%20bears%20win%20streak%20continues%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=792744&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1796674488761",
+        "category": "News",
+        "audience": "India",
+        "title": "India-Bangladesh Ties Hit New Low: Dhaka Accuses India Of Airspace Violation, Puts Forces On Alert",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20india-bangladesh%20ties%20hit%20new%20low%20dhaka%20accuses%20india%20of%20airspace%20violation%20puts%20forces%20on%20alert%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=790775&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796674488771",
+        "category": "Politics",
+        "audience": "India",
+        "title": "‘Vote theft here too’: PM Modi inaugurates India Biennale, takes lighthearted dig at oppn",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20vote%20theft%20here%20too%20pm%20modi%20inaugurates%20india%20biennale%20takes%20lighthearted%20dig%20at%20oppn%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=241998&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796674488781",
+        "category": "Sport",
+        "audience": "India",
+        "title": "BJP-Ruled States Race To Ratify 132nd Amendment Bill; INDIA Bloc In Turmoil",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20bjp-ruled%20states%20race%20to%20ratify%20132nd%20amendment%20bill%20india%20bloc%20in%20turmoil%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=734623&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1796674488792",
+        "category": "Business",
+        "audience": "India",
+        "title": "Exclusive: Ahead Of PM Modi's Florida Visit, US Ambassador's \"Good Things\" Hint",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/t5iboif34_sergio-gor-ndtv_625x300_07_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796674488802",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Fortis Healthcare to buy 99.2% of Gleneagles Healthcare India for ₹2,182 crore",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/py5n1w/article71788620.ece/alternates/LANDSCAPE_1200/2023-12-21T070401Z_734037468_RC2I15AVP9KD_RTRMADP_3_INDIA-HEALTHCARE-REAL-ESTATE.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1796674488811",
+        "category": "Health",
+        "audience": "India",
+        "title": "Nipah virus alert issued in southern India amid new infections",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nipah%20virus%20alert%20issued%20in%20southern%20india%20amid%20new%20infections%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=840494&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796674488823",
+        "category": "Culture",
+        "audience": "India",
+        "title": "IAF has lent DRDO a Tejas fighter to test indigenous Kaveri jet engine: Air Force Chief",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20iaf%20has%20lent%20drdo%20a%20tejas%20fighter%20to%20test%20indigenous%20kaveri%20jet%20engine%20air%20force%20chief%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=560426&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796674488833",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘The Odyssey’ leads Golden Globe nominations with nine",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/7q54c/article71787652.ece/alternates/LANDSCAPE_1200/AFP_D9QJ4CE.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796674488843",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Four arrested for allegedly gang-raping migrant woman in Kochi",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20four%20arrested%20for%20allegedly%20gang-raping%20migrant%20woman%20in%20kochi%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=560136&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796674488854",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Jeff Bezos consortium given green light over purchase of Liverpool stake",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/8j34i7/article71787760.ece/alternates/LANDSCAPE_1200/2026-11-17T223016Z_1268436270_RC2YPOA9BBYG_RTRMADP_3_USA-TECH-SEMAFOR.JPG"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-06T15:58:11.213Z",
     "durationMs": 3202,
     "articlesPublished": 20,
