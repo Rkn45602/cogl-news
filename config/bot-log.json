@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-08T19:05:30.725Z",
+    "durationMs": 3415,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796756729692",
+        "category": "News",
+        "audience": "Global",
+        "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20germany%20s%20afd%20becomes%20first%20far-right%20party%20to%20lead%20a%20state%20since%20wwii%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=570499&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796756729710",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20eisenkot%20said%20to%20reach%20coalition%20deal%20in%20israel%20with%20key%20ultra-orthodox%20party%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=251320&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796756729727",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg"
+      },
+      {
+        "id": "cogl-bot-global-business-1796756729744",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Cereal recall after teeth damage includes Walmart, Aldi, 6 others’ store brands",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20cereal%20recall%20after%20teeth%20damage%20includes%20walmart%20aldi%206%20others%20store%20brands%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=966850&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796756729763",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20google%20s%20nano%20banana%203%20ai%20image%20generator%20can%20match%20your%20custom%20style%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=962283&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1796756729780",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Michigan football coaching search 2026: Candidates, hot board, names to watch from Wolverines insiders",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20michigan%20football%20coaching%20search%202026%20candidates%20hot%20board%20names%20to%20watch%20from%20wolverines%20insiders%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=308196&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796756730163",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "UNESCO inscribes 60 new cultural practices as Intangible Cultural Heritage — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20unesco%20inscribes%2060%20new%20cultural%20practices%20as%20intangible%20cultural%20heritage%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=357128&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796756730180",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796756730526",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Climate change may redraw Europe’s tourism map and calendar, with destination management choices key to future outcomes",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20climate%20change%20may%20redraw%20europe%20s%20tourism%20map%20and%20calendar%20with%20destination%20management%20choices%20key%20to%20future%20outcomes%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=571261&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796756730542",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20carney%20s%20liberals%20expand%20majority%20in%20canadian%20special%20elections%20but%20face%20setback%20from%20left%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=710862&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1796756730558",
+        "category": "News",
+        "audience": "India",
+        "title": "NIA court issues proclamation against Hafiz Saeed, Lakhvi and five others in Headley case",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/trroxa/article71793077.ece/alternates/LANDSCAPE_1200/Special-NIA-couGA7GEBP2N.3.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796756730573",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Dainik Savera. . Big Breaking:PM Modi ਪਹੁੰਚੇ ਪੰਜਾਬ!",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20dainik%20savera%20big%20breaking%20pm%20modi%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=386356&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796756730588",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Birthday bonanza for Sindarov as Gukesh blunders",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/lmbmsl/article71793074.ece/alternates/LANDSCAPE_1200/GAME121.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1796756730604",
+        "category": "Business",
+        "audience": "India",
+        "title": "HDFC’s private banking head Rakesh Singh quits in first major exit after Anup Bagchi's joining",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/rp8z32/article71792849.ece/alternates/LANDSCAPE_1200/HDFC-Bank-Q2-neGDTGMA16H.4.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796756730618",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Tiger On The Run Near Chennai, DMK Uses AI Video To Target Vijay",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/zb2179st5_tiger-vijay_625x300_08_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-health-1796756730633",
+        "category": "Health",
+        "audience": "India",
+        "title": "When intense stress derails the heart: understanding Broken Heart syndrome",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/n0k0xy/article71790275.ece/alternates/LANDSCAPE_1200/PO22_Holding_heart.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796756730649",
+        "category": "Culture",
+        "audience": "India",
+        "title": "3-day Australian Film Festival to begin from December 11",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/tamil-nadu/tx1oh2/article71793064.ece/alternates/LANDSCAPE_1200/images.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796756730663",
+        "category": "Arts",
+        "audience": "India",
+        "title": "The New York Times acquires Letterboxd for $330 million in major expansion beyond news",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/32ih8r/article71790733.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-08%20143742.png"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796756730677",
+        "category": "Travel",
+        "audience": "India",
+        "title": "RPF gets first battery-run vehicle to patrol platforms at Katpadi railway station",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/7n6y09/article71792163.ece/alternates/LANDSCAPE_1200/vehicle-1.jpg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796756730693",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Tamil Nadu's Plan To Hunt Elusive Tiger Turned Down By High Court",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/adh4hemen_tiger_625x300_08_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-07T20:14:48.879Z",
     "durationMs": 4290,
     "articlesPublished": 20,
