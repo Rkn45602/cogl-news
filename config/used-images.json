@@ -3533,5 +3533,145 @@
     "articleId": "cogl-bot-global-culture-1796674488595",
     "topic": "unesco inscribes 60 new cultural practices as intangible cultural heritage unesco inscribes 60 new c",
     "usedAt": "2026-12-08T19:05:30.753Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-01/amr9g348_zelensky-afp_625x300_22_January_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-news-1796852640812",
+    "topic": "zelensky reveals why trump fears a ukrainian victory more than a russian one news global news",
+    "usedAt": "2026-12-09T21:44:00.824Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b64e/live/7f99d1f0-f40f-11f1-8c97-f113ce053b92.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-politics-1796852640827",
+    "topic": "federal reserve hikes us interest rate and signals further rises likely in 2027 politics global poli",
+    "usedAt": "2026-12-09T21:44:00.837Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20how%20to%20watch%20arsenal%20vs%20real%20madrid%20live%20stream%20tv%20team%20news%20prediction%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=767540&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1796852640839",
+    "topic": "how to watch arsenal vs real madrid live: stream, tv, team news, prediction sport global sport",
+    "usedAt": "2026-12-09T21:44:00.851Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/5lxcdtm0k_us-fed-reserve_625x300_10_December_26.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-business-1796852640853",
+    "topic": "us federal reserve raises interest rates despite trump pressure business global business",
+    "usedAt": "2026-12-09T21:44:00.866Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nasa%20s%20mars%20odyssey%20orbiter%20ends%20its%20record-setting%2025-year%20mission%20at%20the%20red%20planet%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=767662&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1796852640867",
+    "topic": "nasa's mars odyssey orbiter ends its record-setting 25-year mission at the red planet technology glo",
+    "usedAt": "2026-12-09T21:44:00.878Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20week%2014%20ap%20nfl%20power%20rankings%20bills%20and%20bengals%20slide%20after%20upset%20losses%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=458924&model=flux",
+    "catalogId": "ai-editorial-health",
+    "articleId": "cogl-bot-global-health-1796852640880",
+    "topic": "week 14 ap nfl power rankings: bills and bengals slide after upset losses health global health",
+    "usedAt": "2026-12-09T21:44:00.892Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20london%20s%20iraqi%20jewish%20community%20keep%20hanukkah%20traditions%20alive%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=724280&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1796852641218",
+    "topic": "london's iraqi jewish community keep hanukkah traditions alive culture global culture",
+    "usedAt": "2026-12-09T21:44:01.228Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sundance%202027%20lineup%20full%20list%20of%20movies%20at%20festival%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=446264&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1796852641640",
+    "topic": "sundance 2027 lineup: full list of movies at festival arts global arts",
+    "usedAt": "2026-12-09T21:44:01.649Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20best%20time%20to%20visit%20popular%20vacation%20destinations%20could%20be%20changing%20new%20study%20finds%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=919677&model=flux",
+    "catalogId": "ai-editorial-travel",
+    "articleId": "cogl-bot-global-travel-1796852642016",
+    "topic": "the best time to visit popular vacation destinations could be changing, new study finds travel globa",
+    "usedAt": "2026-12-09T21:44:02.027Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/51b6/live/28966730-f3bd-11f1-a094-5fdc692f3e33.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-earth-1796852642029",
+    "topic": "tiny footprints lead to new nests of the elusive dormouse earth global earth",
+    "usedAt": "2026-12-09T21:44:02.038Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-09/usmd48f4_delhi-police-generic_625x300_23_September_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-news-1796852642040",
+    "topic": "international narco-network busted in delhi, drugs worth rs 1,500 crore seized news india news",
+    "usedAt": "2026-12-09T21:44:02.049Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/crdxjx/article71797037.ece/alternates/LANDSCAPE_1200/2026-11-20T080014Z_652753456_RC20ROAKHMH7_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-LOGISTICS.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-politics-1796852642051",
+    "topic": "russian military claims troops are closing in on major ukrainian city as putin vows more advances po",
+    "usedAt": "2026-12-09T21:44:02.061Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/9igmiw/article71797116.ece/alternates/LANDSCAPE_1200/VIS_3901.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1796852642063",
+    "topic": "sai sudharsan to lead tamil nadu in vijay hazare trophy; no place for indrajith sport india sport",
+    "usedAt": "2026-12-09T21:44:02.072Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/5mzosc/article71797211.ece/alternates/LANDSCAPE_1200/2026-12-09T201755Z_806832508_RC2K4PAGWXIG_RTRMADP_3_USA-FED.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-business-1796852642074",
+    "topic": "u.s. fed rate hike: fed chair says not late in raising rates to fight inflation business india busin",
+    "usedAt": "2026-12-09T21:44:02.083Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/cfwp5x/article71797008.ece/alternates/LANDSCAPE_1200/2026-12-08T034802Z_1377514388_RC211PA9LEKK_RTRMADP_3_NVIDIA-SEC.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1796852642085",
+    "topic": "u.s. house to consider bill with new china tech curbs amid nvidia scandal technology india technolog",
+    "usedAt": "2026-12-09T21:44:02.095Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/5kjl51/article71797196.ece/alternates/LANDSCAPE_1200/DSC3406.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1796852642096",
+    "topic": "telangana on high alert as cm reviews nipah preparedness health india health",
+    "usedAt": "2026-12-09T21:44:02.106Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/news/national/kerala/rj6x42/article71795921.ece/alternates/LANDSCAPE_1200/Mamankgam.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-culture-1796852642107",
+    "topic": "chera heritage to take centre stage at five-day mamankam festival at tirunavaya culture india cultur",
+    "usedAt": "2026-12-09T21:44:02.116Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1796852642118",
+    "topic": "cbfc has agreed to restore protagonist’s name in ‘makkal kaavalan’: filmmakers arts india arts",
+    "usedAt": "2026-12-09T21:44:02.128Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/the-huddle/videos/6y0cz9/article71795589.ece/alternates/LANDSCAPE_1200/myskkin-intv-thumbnail-1.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-travel-1796852642131",
+    "topic": "director mysskin post-release interview on ‘train’ | vijay sethupathi travel india travel",
+    "usedAt": "2026-12-09T21:44:02.140Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20two%20kumki%20elephants%20aid%20search%20for%20elusive%20vandalur%20tiger%20animal%20still%20within%20forest%20area%20says%20minister%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=564448&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1796852642142",
+    "topic": "two kumki elephants aid search for elusive vandalur tiger; animal still within forest area, says min",
+    "usedAt": "2026-12-09T21:44:02.151Z"
   }
 ]

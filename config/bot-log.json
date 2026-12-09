@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-09T21:44:02.169Z",
+    "durationMs": 5901,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796852640812",
+        "category": "News",
+        "audience": "Global",
+        "title": "Zelensky Reveals Why Trump Fears A Ukrainian Victory More Than A Russian One",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-01/amr9g348_zelensky-afp_625x300_22_January_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796852640827",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b64e/live/7f99d1f0-f40f-11f1-8c97-f113ce053b92.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796852640839",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "How to watch Arsenal vs Real Madrid live: Stream, TV, team news, prediction",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20how%20to%20watch%20arsenal%20vs%20real%20madrid%20live%20stream%20tv%20team%20news%20prediction%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=767540&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796852640853",
+        "category": "Business",
+        "audience": "Global",
+        "title": "US Federal Reserve Raises Interest Rates Despite Trump Pressure",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/5lxcdtm0k_us-fed-reserve_625x300_10_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796852640867",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nasa%20s%20mars%20odyssey%20orbiter%20ends%20its%20record-setting%2025-year%20mission%20at%20the%20red%20planet%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=767662&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1796852640880",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Week 14 AP NFL Power Rankings: Bills and Bengals slide after upset losses",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20week%2014%20ap%20nfl%20power%20rankings%20bills%20and%20bengals%20slide%20after%20upset%20losses%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=458924&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796852641218",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "London's Iraqi Jewish community keep Hanukkah traditions alive",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20london%20s%20iraqi%20jewish%20community%20keep%20hanukkah%20traditions%20alive%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=724280&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796852641640",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Sundance 2027 Lineup: Full List Of Movies At Festival",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sundance%202027%20lineup%20full%20list%20of%20movies%20at%20festival%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=446264&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796852642016",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "The Best Time To Visit Popular Vacation Destinations Could Be Changing, New Study Finds",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20best%20time%20to%20visit%20popular%20vacation%20destinations%20could%20be%20changing%20new%20study%20finds%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=919677&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796852642029",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Tiny footprints lead to new nests of the elusive dormouse",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/51b6/live/28966730-f3bd-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1796852642040",
+        "category": "News",
+        "audience": "India",
+        "title": "International Narco-Network Busted In Delhi, Drugs Worth Rs 1,500 Crore Seized",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-09/usmd48f4_delhi-police-generic_625x300_23_September_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796852642051",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Russian military claims troops are closing in on major Ukrainian city as Putin vows more advances",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/crdxjx/article71797037.ece/alternates/LANDSCAPE_1200/2026-11-20T080014Z_652753456_RC20ROAKHMH7_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-LOGISTICS.JPG"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796852642063",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Sai Sudharsan to lead Tamil Nadu in Vijay Hazare Trophy; no place for Indrajith",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/9igmiw/article71797116.ece/alternates/LANDSCAPE_1200/VIS_3901.JPG"
+      },
+      {
+        "id": "cogl-bot-india-business-1796852642074",
+        "category": "Business",
+        "audience": "India",
+        "title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/5mzosc/article71797211.ece/alternates/LANDSCAPE_1200/2026-12-09T201755Z_806832508_RC2K4PAGWXIG_RTRMADP_3_USA-FED.JPG"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796852642085",
+        "category": "Technology",
+        "audience": "India",
+        "title": "U.S. House to consider Bill with new China tech curbs amid Nvidia scandal",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/cfwp5x/article71797008.ece/alternates/LANDSCAPE_1200/2026-12-08T034802Z_1377514388_RC211PA9LEKK_RTRMADP_3_NVIDIA-SEC.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1796852642096",
+        "category": "Health",
+        "audience": "India",
+        "title": "Telangana on high alert as CM reviews Nipah preparedness",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/5kjl51/article71797196.ece/alternates/LANDSCAPE_1200/DSC3406.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796852642107",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Chera heritage to take centre stage at five-day Mamankam festival at Tirunavaya",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/kerala/rj6x42/article71795921.ece/alternates/LANDSCAPE_1200/Mamankgam.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796852642118",
+        "category": "Arts",
+        "audience": "India",
+        "title": "CBFC has agreed to restore protagonist’s name in ‘Makkal Kaavalan’: Filmmakers",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796852642131",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Director Mysskin post-release interview on ‘Train’ | Vijay Sethupathi",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/the-huddle/videos/6y0cz9/article71795589.ece/alternates/LANDSCAPE_1200/myskkin-intv-thumbnail-1.jpg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796852642142",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Two kumki elephants aid search for elusive Vandalur tiger; animal still within forest area, says Minister",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20two%20kumki%20elephants%20aid%20search%20for%20elusive%20vandalur%20tiger%20animal%20still%20within%20forest%20area%20says%20minister%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=564448&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-08T19:05:30.725Z",
     "durationMs": 3415,
     "articlesPublished": 20,
