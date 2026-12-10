@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-10T23:34:04.368Z",
+    "durationMs": 2909,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1796945643419",
+        "category": "News",
+        "audience": "Global",
+        "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20canada%20will%20create%20its%20first%20foreign%20spy%20agency%20carney%20says%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=486591&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1796945643432",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Israel Live Updates: Eisenkot Replaces Netanyahu as Prime Minister in Landmark Vote",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20israel%20live%20updates%20eisenkot%20replaces%20netanyahu%20as%20prime%20minister%20in%20landmark%20vote%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=300297&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1796945643443",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Trump signs Ali Boxing Act, sets minimum earnings, benefits",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20trump%20signs%20ali%20boxing%20act%20sets%20minimum%20earnings%20benefits%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=419093&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1796945643456",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20putin%20boasts%20about%20russia%20s%20position%20in%20ukraine%20and%20nuclear%20arsenal%20in%20his%20year-end%20news%20conference%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=233803&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1796945643466",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1796945643476",
+        "category": "Health",
+        "audience": "Global",
+        "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1796945643825",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Colombia Submits Two Cultural Heritage Nominations for UNESCO’s 2027 List",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20colombia%20submits%20two%20cultural%20heritage%20nominations%20for%20unesco%20s%202027%20list%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=589445&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1796945643884",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20don%20mclean%20american%20pie%20and%20vincent%20singer-songwriter%20dies%20aged%2081%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=766154&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1796945644238",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Tourists have begun flocking to new destinations: where did people most often travel for the first time in 2026",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20tourists%20have%20begun%20flocking%20to%20new%20destinations%20where%20did%20people%20most%20often%20travel%20for%20the%20first%20time%20in%202026%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=548005&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1796945644248",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Hunt for killer tiger intensifies in India as the big cat dodges traps",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20hunt%20for%20killer%20tiger%20intensifies%20in%20india%20as%20the%20big%20cat%20dodges%20traps%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=302038&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1796945644257",
+        "category": "News",
+        "audience": "India",
+        "title": "Maharashtra Assembly Passes Anti-Paper Leak Bill",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-11/msqh1434_maharashtra-exam-paper-leak_625x300_25_November_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1796945644267",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ynf6e3/article71801517.ece/alternates/LANDSCAPE_1200/2026-12-10T203029Z_481397680_RC235PA8GZ1G_RTRMADP_3_ISRAEL-POLITICS.JPG"
+      },
+      {
+        "id": "cogl-bot-india-sport-1796945644277",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/yqjqd4/article71801296.ece/alternates/LANDSCAPE_1200/2026-12-10T140126Z_1131559937_RC21ROA2WYRF_RTRMADP_3_NEW-YORK-TIME-PERSON-OF-THE-YEAR.JPG"
+      },
+      {
+        "id": "cogl-bot-india-business-1796945644286",
+        "category": "Business",
+        "audience": "India",
+        "title": "India-EU FTA clears final hurdle, EU Council confirms December 16 as signing date",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20india-eu%20fta%20clears%20final%20hurdle%20eu%20council%20confirms%20december%2016%20as%20signing%20date%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=203292&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1796945644295",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Karnataka legislature Winter Session: New pahani to include farmers’ photographs, complete land details",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/m06qmg/article71801661.ece/alternates/LANDSCAPE_1200/PTI11_15_2026_000070B.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1796945644305",
+        "category": "Health",
+        "audience": "India",
+        "title": "Bengaluru start-up builds vast database linking DNA and protein data, open-sources key protein catalogues",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/1j7o8a/article71800479.ece/alternates/LANDSCAPE_1200/IMG_DNA_structure_on_sci_2_1_GVDT6UU0.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1796945644314",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20supreme%20court%20bars%20thiruparankundram%20sikandar%20dargah%20from%20hoisting%20flag%20at%20disputed%20tree%20for%20urs%20festival%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=761879&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1796945644324",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘Pride and Prejudice’ series review: Rufus Sewell and Olivia Colman make for a delightful Papa and Mama Bennet",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/8d6xoj/article71801436.ece/alternates/LANDSCAPE_1200/AAAAQRDkI1qHdH-9vekWlWlAdIUBWSbKdTJ22nqfFO0-bkSW8abEk7aOtbzkw9I3drmBPMyVejk_cWb-8J4rmb6ImA5g-KZFniJ7CyUs6BYF5OelkNNE941nKXG006Pzzl9BET-DEPCKRmGMCN-vjtlMaoD4mQE.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1796945644333",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Only proportionate toll fees levied at Nattika toll plaza, says Kerala High Court",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/6y835e/article71801520.ece/alternates/LANDSCAPE_1200/10018_3_9_2025_14_27_34_5_PONNARIMANGALAM_TOLL_01.JPG"
+      },
+      {
+        "id": "cogl-bot-india-earth-1796945644343",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Escaped Vandalur tiger spotted inside forest on day 6; search operation to resume with kumki elephants",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20escaped%20vandalur%20tiger%20spotted%20inside%20forest%20on%20day%206%20search%20operation%20to%20resume%20with%20kumki%20elephants%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=228271&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-09T21:44:02.169Z",
     "durationMs": 5901,
     "articlesPublished": 20,
