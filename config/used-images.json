@@ -3813,5 +3813,145 @@
     "articleId": "cogl-bot-india-earth-1796945644343",
     "topic": "escaped vandalur tiger spotted inside forest on day 6; search operation to resume with kumki elephan",
     "usedAt": "2026-12-10T23:34:04.351Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-news-1797033392236",
+    "topic": "ukraine and russia signal support for trump-backed christmas and new year ceasefires news global new",
+    "usedAt": "2026-12-11T23:56:32.251Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20protect%20college%20sports%20act%20crapped%20out%20in%20the%20home%20stretch%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=779492&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-global-politics-1797033392254",
+    "topic": "the protect college sports act crapped out in the home stretch politics global politics",
+    "usedAt": "2026-12-11T23:56:32.268Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20victor%20wembanyama%20s%20transformation%20is%20complete%20and%20he%20s%20out-dunking%20prime%20shaq%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=953295&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1797033392271",
+    "topic": "victor wembanyama's transformation is complete — and he's out-dunking prime shaq sport global sport",
+    "usedAt": "2026-12-11T23:56:32.286Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nyc%20mayor%20mamdani%20and%20council%20agree%20on%20landmark%20bill%20that%20could%20upend%20amazon%20s%20delivery%20model%20nationwide%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=566516&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-global-business-1797033392289",
+    "topic": "nyc mayor mamdani and council agree on landmark bill that could upend amazon's delivery model nation",
+    "usedAt": "2026-12-11T23:56:32.303Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20jensen%20huang%20unveils%20sweeping%20plan%20to%20combat%20nvidia%20chip%20diversion%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=235471&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1797033392306",
+    "topic": "jensen huang unveils sweeping plan to combat nvidia chip diversion technology global technology",
+    "usedAt": "2026-12-11T23:56:32.319Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20fda%20approves%20eli%20lilly%20s%20foundayo%20pill%20for%20type%202%20diabetes%20expanding%20use%20beyond%20obesity%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=741349&model=flux",
+    "catalogId": "ai-editorial-health",
+    "articleId": "cogl-bot-global-health-1797033392322",
+    "topic": "fda approves eli lilly's foundayo pill for type 2 diabetes, expanding use beyond obesity health glob",
+    "usedAt": "2026-12-11T23:56:32.337Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20unesco%20cultural%20heritage%20ancient%20monuments%20maritime%20history%20traditions%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=879177&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1797033392704",
+    "topic": "unesco, cultural heritage, ancient monuments, maritime history, traditions culture",
+    "usedAt": "2026-12-11T23:56:32.716Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20janet%20jackson%20says%20justin%20timberlake%20was%20treated%20unfairly%20after%20super%20bowl%20controversy%20-%20abc%20news%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=876317&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1797033393050",
+    "topic": "janet jackson says justin timberlake was treated 'unfairly' after super bowl controversy - abc news ",
+    "usedAt": "2026-12-11T23:56:33.062Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20how%20europe%20can%20spread%20tourism%20beyond%20its%20busiest%20destinations%20in%202027%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=330763&model=flux",
+    "catalogId": "ai-editorial-travel",
+    "articleId": "cogl-bot-global-travel-1797033393394",
+    "topic": "how europe can spread tourism beyond its busiest destinations in 2027 travel global travel",
+    "usedAt": "2026-12-11T23:56:33.406Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20geminid%20meteor%20shower%20peaks%20this%20weekend%20what%20to%20know%20-%20abc%20news%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=515300&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-global-earth-1797033393408",
+    "topic": "the geminid meteor shower peaks this weekend: what to know - abc news earth global earth",
+    "usedAt": "2026-12-11T23:56:33.419Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/9epiuh/article71805931.ece/alternates/LANDSCAPE_1200/Canada_India_Modi_833_4.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-news-1797033393421",
+    "topic": "pm modi arrives in canada to further strengthen bilateral partnership across multiple areas news ind",
+    "usedAt": "2026-12-11T23:56:33.432Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20akhilesh%20yadav-rahul%20gandhi%20s%20hare%20ram%20hare%20krishna%20chants%20target%20core%20bjp%20voters%20in%20up%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=567385&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-india-politics-1797033393437",
+    "topic": "akhilesh yadav-rahul gandhi's 'hare ram, hare krishna' chants target core bjp voters in up politics ",
+    "usedAt": "2026-12-11T23:56:33.448Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/hj4fd3/article71805597.ece/alternates/LANDSCAPE_1200/11908_6_12_2026_20_39_30_3_DSC_4333.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1797033393450",
+    "topic": "andhra fielding coach avinash eyes india role sport india sport",
+    "usedAt": "2026-12-11T23:56:33.461Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/jdtnj4/article71805543.ece/alternates/LANDSCAPE_1200/IMG_ved_2_1_A7FOL6KG.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-business-1797033393463",
+    "topic": "vedanta iron and steel board approves amalgamation of esl, sesa resources, sesa mining corp business",
+    "usedAt": "2026-12-11T23:56:33.476Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20wipro%20unifies%20its%20marketing%20digital%20experience%20capabilities%20under%20designit%20technology%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=118290&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-india-technology-1797033393478",
+    "topic": "wipro unifies its marketing, digital experience capabilities under designit technology india technol",
+    "usedAt": "2026-12-11T23:56:33.489Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/ncw45e/article71803989.ece/alternates/LANDSCAPE_1200/AFP_E27T6KE.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1797033393491",
+    "topic": "afghan polio vaccine drive at risk as new ban hits women health india health",
+    "usedAt": "2026-12-11T23:56:33.502Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/entertainment/movies/oqm3y7/article71805469.ece/alternates/LANDSCAPE_1200/HZQjV1NaUAAPf9O.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-culture-1797033393504",
+    "topic": "‘the land of nod’ teaser: ‘skinamarink’ director kyle edward ball unleashes a shared nightmare on an",
+    "usedAt": "2026-12-11T23:56:33.516Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/ub1fbl/article71606306.ece/alternates/LANDSCAPE_1200/21tvm%20jailer.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1797033393518",
+    "topic": "rajinikanth fans celebrate his birthday with a sing-along party and superstar-themed cycle rides art",
+    "usedAt": "2026-12-11T23:56:33.529Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/7wa2mg/article71805570.ece/alternates/LANDSCAPE_1200/2026-11-04T134653Z_1236041378_RC2LJDAE99D5_RTRMADP_3_INDIA-SEBI-FUND-RAISING.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-travel-1797033393531",
+    "topic": "sebi probes spicejet as airline fights for survival travel india travel",
+    "usedAt": "2026-12-11T23:56:33.542Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20india%20deploys%20drones%20elephants%20and%20special%20forces%20in%20the%20hunt%20for%20an%20escaped%20tiger%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=202081&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1797033393544",
+    "topic": "india deploys drones, elephants and special forces in the hunt for an escaped tiger earth india eart",
+    "usedAt": "2026-12-11T23:56:33.557Z"
   }
 ]

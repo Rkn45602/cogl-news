@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-11T23:56:33.578Z",
+    "durationMs": 5189,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797033392236",
+        "category": "News",
+        "audience": "Global",
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797033392254",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "The Protect College Sports Act Crapped Out In The Home Stretch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20protect%20college%20sports%20act%20crapped%20out%20in%20the%20home%20stretch%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=779492&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797033392271",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Victor Wembanyama's transformation is complete — and he's out-dunking prime Shaq",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20victor%20wembanyama%20s%20transformation%20is%20complete%20and%20he%20s%20out-dunking%20prime%20shaq%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=953295&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1797033392289",
+        "category": "Business",
+        "audience": "Global",
+        "title": "NYC Mayor Mamdani and council agree on landmark bill that could upend Amazon's delivery model nationwide",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nyc%20mayor%20mamdani%20and%20council%20agree%20on%20landmark%20bill%20that%20could%20upend%20amazon%20s%20delivery%20model%20nationwide%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=566516&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797033392306",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20jensen%20huang%20unveils%20sweeping%20plan%20to%20combat%20nvidia%20chip%20diversion%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=235471&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1797033392322",
+        "category": "Health",
+        "audience": "Global",
+        "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20fda%20approves%20eli%20lilly%20s%20foundayo%20pill%20for%20type%202%20diabetes%20expanding%20use%20beyond%20obesity%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=741349&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797033392704",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "UNESCO Inscribes Ten Endangered Ancient Maritime Heritage Routes onto Protected Global Cultural Register",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20unesco%20cultural%20heritage%20ancient%20monuments%20maritime%20history%20traditions%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=879177&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797033393050",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Janet Jackson says Justin Timberlake was treated 'unfairly' after Super Bowl controversy - ABC News",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20janet%20jackson%20says%20justin%20timberlake%20was%20treated%20unfairly%20after%20super%20bowl%20controversy%20-%20abc%20news%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=876317&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797033393394",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "How Europe can spread tourism beyond its busiest destinations in 2027",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20how%20europe%20can%20spread%20tourism%20beyond%20its%20busiest%20destinations%20in%202027%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=330763&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797033393408",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "The Geminid meteor shower peaks this weekend: What to know - ABC News",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20geminid%20meteor%20shower%20peaks%20this%20weekend%20what%20to%20know%20-%20abc%20news%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=515300&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1797033393421",
+        "category": "News",
+        "audience": "India",
+        "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/9epiuh/article71805931.ece/alternates/LANDSCAPE_1200/Canada_India_Modi_833_4.jpg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797033393437",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Akhilesh Yadav-Rahul Gandhi's 'Hare Ram, Hare Krishna' Chants Target Core BJP Voters In UP",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20akhilesh%20yadav-rahul%20gandhi%20s%20hare%20ram%20hare%20krishna%20chants%20target%20core%20bjp%20voters%20in%20up%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=567385&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797033393450",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Andhra fielding coach Avinash eyes India role",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/hj4fd3/article71805597.ece/alternates/LANDSCAPE_1200/11908_6_12_2026_20_39_30_3_DSC_4333.JPG"
+      },
+      {
+        "id": "cogl-bot-india-business-1797033393463",
+        "category": "Business",
+        "audience": "India",
+        "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/jdtnj4/article71805543.ece/alternates/LANDSCAPE_1200/IMG_ved_2_1_A7FOL6KG.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797033393478",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Wipro unifies its marketing, digital experience capabilities under Designit",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20wipro%20unifies%20its%20marketing%20digital%20experience%20capabilities%20under%20designit%20technology%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=118290&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-health-1797033393491",
+        "category": "Health",
+        "audience": "India",
+        "title": "Afghan polio vaccine drive at risk as new ban hits women",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ncw45e/article71803989.ece/alternates/LANDSCAPE_1200/AFP_E27T6KE.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797033393504",
+        "category": "Culture",
+        "audience": "India",
+        "title": "‘The Land of Nod’ teaser: ‘Skinamarink’ director Kyle Edward Ball unleashes a shared nightmare on an Arctic town",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/oqm3y7/article71805469.ece/alternates/LANDSCAPE_1200/HZQjV1NaUAAPf9O.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797033393518",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Rajinikanth fans celebrate his birthday with a sing-along party and Superstar-themed cycle rides",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ub1fbl/article71606306.ece/alternates/LANDSCAPE_1200/21tvm%20jailer.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797033393531",
+        "category": "Travel",
+        "audience": "India",
+        "title": "SEBI probes SpiceJet as airline fights for survival",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/7wa2mg/article71805570.ece/alternates/LANDSCAPE_1200/2026-11-04T134653Z_1236041378_RC2LJDAE99D5_RTRMADP_3_INDIA-SEBI-FUND-RAISING.JPG"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797033393544",
+        "category": "Earth",
+        "audience": "India",
+        "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20india%20deploys%20drones%20elephants%20and%20special%20forces%20in%20the%20hunt%20for%20an%20escaped%20tiger%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=202081&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-10T23:34:04.368Z",
     "durationMs": 2909,
     "articlesPublished": 20,
