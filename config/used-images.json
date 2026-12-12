@@ -3953,5 +3953,152 @@
     "articleId": "cogl-bot-india-earth-1797033393544",
     "topic": "india deploys drones, elephants and special forces in the hunt for an escaped tiger earth india eart",
     "usedAt": "2026-12-11T23:56:33.557Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-news-1797115470871",
+    "topic": "blast at serbia explosives factory kills 11 and injures more than 1,700 news global news",
+    "usedAt": "2026-12-12T22:44:30.887Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20netanyahu%20vows%20to%20fight%20israel%20s%20new%20government%20it%20might%20be%20his%20last%20stand%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=990073&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-global-politics-1797115470890",
+    "topic": "netanyahu vows to fight israel’s new government. it might be his last stand. politics global politic",
+    "usedAt": "2026-12-12T22:44:30.901Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20tyson%20fury%20s%20longtime%20manager%20calls%20on%20him%20to%20retire%20after%20ugly%20anthony%20joshua%20loss%20age%20is%20catching%20up%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=502226&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1797115470903",
+    "topic": "tyson fury's longtime manager calls on him to retire after ugly anthony joshua loss: 'age is catchin",
+    "usedAt": "2026-12-12T22:44:30.915Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2025-01/9pufioj_pm-modi-trump-afp_650x400_27_January_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-business-1797115470917",
+    "topic": "\"going fine\": trump optimistic about progress in india-us trade talks business global business",
+    "usedAt": "2026-12-12T22:44:30.927Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2025-11/2maerp6k_xi-jinping-donald-trump_625x300_03_November_25.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-technology-1797115470929",
+    "topic": "trump to host dinner for xi jinping after g20 summit in miami technology global technology",
+    "usedAt": "2026-12-12T22:44:30.938Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-health-1797115470942",
+    "topic": "one person killed in 'targeted attack on muslim community' at milwaukee mosque health global health",
+    "usedAt": "2026-12-12T22:44:30.950Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20american%20canyon%20celebrates%20filipino%20heritage%20with%20annual%20parol%20festival%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=793529&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1797115471309",
+    "topic": "american canyon celebrates filipino heritage with annual parol festival culture global culture",
+    "usedAt": "2026-12-12T22:44:31.317Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20russian%20drone%20hits%20zaporizhzhia%20bus%20killing%2020%20further%20strikes%20hit%20during%20rescue%20effort%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=714239&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1797115471319",
+    "topic": "russian drone hits zaporizhzhia bus, killing 20; further strikes hit during rescue effort arts globa",
+    "usedAt": "2026-12-12T22:44:31.328Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20iphone%2021%20could%20feature%20a%20privacy%20island%20to%20hide%20on-screen%20content%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=543798&model=flux",
+    "catalogId": "ai-editorial-travel",
+    "articleId": "cogl-bot-global-travel-1797115471330",
+    "topic": "iphone 21 could feature a 'privacy island' to hide on-screen content travel global travel",
+    "usedAt": "2026-12-12T22:44:31.338Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20jake%20dickert%20moving%20on%20from%20michigan%20football%20assistants%20strength%20staff%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=218519&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-global-earth-1797115471339",
+    "topic": "jake dickert moving on from michigan football assistants, strength staff earth global earth",
+    "usedAt": "2026-12-12T22:44:31.347Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20infiltration%20bid%20foiled%20on%20pakistan%20border%20in%20j%20k%20s%20samba%20then%20an%20explosion%20is%20heard%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=484027&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-india-news-1797115471351",
+    "topic": "infiltration bid foiled on pakistan border in j&k's samba. then an explosion is heard news india new",
+    "usedAt": "2026-12-12T22:44:31.359Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20rahul%20gandhi%20tragedy%20for%20parliament%20bjp%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=474315&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-india-politics-1797115471360",
+    "topic": "rahul gandhi ‘tragedy’ for parliament: bjp politics india politics",
+    "usedAt": "2026-12-12T22:44:31.368Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/dtv0mp/article71808918.ece/alternates/LANDSCAPE_1200/Netflix_Men%E2%80%99s_World_Cup_US_rights_93_3.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1797115471370",
+    "topic": "netflix’s reported world cup deal latest test of sport’s love affair with streaming sport india spor",
+    "usedAt": "2026-12-12T22:44:31.380Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pm%20modi%20four-nation%20tour%20live%20modi%20carney%20witness%20declaration%20on%20india-canada%20trade%20pact%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=993020&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-india-business-1797115471382",
+    "topic": "pm modi four-nation tour live: modi, carney witness declaration on india-canada trade pact business ",
+    "usedAt": "2026-12-12T22:44:31.389Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20journalism%20should%20leverage%20ai%20amid%20massive%20changes%20in%20news%20consumption%20patterns%20experts%20technology%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=575532&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-india-technology-1797115471391",
+    "topic": "journalism should leverage ai amid massive changes in news consumption patterns: experts technology ",
+    "usedAt": "2026-12-12T22:44:31.399Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/p13x9j/article71808826.ece/alternates/LANDSCAPE_1200/2026-08-04T112148Z_418349368_RC2HRMA0FX4Z_RTRMADP_3_IRAN-RELIGION-ARBAEEN.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1797115471404",
+    "topic": "iran supreme leader declines leading religious rank health india health",
+    "usedAt": "2026-12-12T22:44:31.412Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/entertainment/movies/6kjagq/article71734822.ece/alternates/LANDSCAPE_1200/RAMAYANA_%E7%94%BB%E5%83%8F_009_00128764%E3%80%8C%E3%83%91%E3%83%B3%E3%83%81%E3%83%A3%E3%83%90%E3%83%81%E3%81%AE%E6%A3%AE%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%80%8D.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-culture-1797115471414",
+    "topic": "from ‘ramayana’ to ‘suzume’: how indian cinephiles are embracing japanese cinema culture india cultu",
+    "usedAt": "2026-12-12T22:44:31.421Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/news/national/kerala/6p0ria/article71808697.ece/alternates/LANDSCAPE_1200/padayaatra.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1797115471423",
+    "topic": "iffk 2026 | ‘padayaatra’ movie review: a lifeless film that is not even a patch on adoor’s classic f",
+    "usedAt": "2026-12-12T22:44:31.433Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20travel%20watch%2050%20unexplored%20villages%20in%20india%20you%20can%20visit%20in%202027%20a%20make%20my%20trip%20initiative%20travel%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=115633&model=flux",
+    "catalogId": "ai-editorial-travel",
+    "articleId": "cogl-bot-india-travel-1797115471834",
+    "topic": "travel watch: 50 unexplored villages in india you can visit in 2027; a make my trip initiative | tra",
+    "usedAt": "2026-12-12T22:44:31.842Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20india%20deploys%20drones%20elephants%20and%20special%20forces%20in%20the%20hunt%20for%20an%20escaped%20tiger%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=462289&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1797115471843",
+    "topic": "india deploys drones, elephants and special forces in the hunt for an escaped tiger earth india eart",
+    "usedAt": "2026-12-12T22:44:31.853Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20India%20deploys%20drones%20elephants%20and%20special%20forces%20in%20the%20hunt%20for%20an%20escaped%20tiger%20India%20deploys%20drones%20elephants%20and%20special%20forces%20in%20the%20%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=690722&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1797033393544",
+    "topic": "india deploys drones, elephants and special forces in the hunt for an escaped tiger india deploys dr",
+    "usedAt": "2026-12-12T22:44:31.889Z"
   }
 ]
