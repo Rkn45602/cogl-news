@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-13T22:17:51.613Z",
+    "durationMs": 3499,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797200270591",
+        "category": "News",
+        "audience": "Global",
+        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797200270604",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Burnham says he will try to confront Putin over video call at G20",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20burnham%20says%20he%20will%20try%20to%20confront%20putin%20over%20video%20call%20at%20g20%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=919122&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797200270616",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Alex Pereira dismisses Josh Hokit fight, reveals heavyweight title talks with UFC brass after UFC 335",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20alex%20pereira%20dismisses%20josh%20hokit%20fight%20reveals%20heavyweight%20title%20talks%20with%20ufc%20brass%20after%20ufc%20335%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=787962&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1797200270630",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Putin On Zoom, Dinner With Xi, India Trade Deal Buzz: What To Expect At Trump's G20 Summit",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2025-11/ur5cusps_us-president-donald-trump-_625x300_03_November_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797200270642",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nasa%20s%20roman%20space%20telescope%20reveals%20the%20stunning%20aftermath%20of%20a%20galactic%20collision%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=687918&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1797200270655",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Who Is Kiran Mani? OpenAI's Asia-Pacific Head Quits Within 6 Months",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/da2t7a1ov_kiran-mani_625x300_13_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797200271003",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Tuscany’s flower carpet tradition joins UNESCO’s intangible heritage list",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20tuscany%20s%20flower%20carpet%20tradition%20joins%20unesco%20s%20intangible%20heritage%20list%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=817855&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797200271151",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20lee%20majors%20star%20of%20the%20six%20million%20dollar%20man%20and%20the%20fall%20guy%20dies%20at%2087%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=820121&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797200271161",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "The hunt for missing flight MH370 is back on",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797200271170",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "\"Man-eater\" tiger captured in India after 8-day search",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20man-eater%20tiger%20captured%20in%20india%20after%208-day%20search%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=704981&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1797200271181",
+        "category": "News",
+        "audience": "India",
+        "title": "Missing migrant worker’s phone found in pond in Kochi",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20missing%20migrant%20worker%20s%20phone%20found%20in%20pond%20in%20kochi%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=799934&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797200271191",
+        "category": "Politics",
+        "audience": "India",
+        "title": "PM Modi four-nation tour LIVE: PM Modi lands in Miami for G20 summit",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pm%20modi%20four-nation%20tour%20live%20pm%20modi%20lands%20in%20miami%20for%20g20%20summit%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=418131&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797200271202",
+        "category": "Sport",
+        "audience": "India",
+        "title": "India vs. Sri Lanka first ODI: Kusal and Rathnayake’s tons trump Rohit and Kohli’s",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/9qia0q/article71811663.ece/alternates/LANDSCAPE_1200/050.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1797200271212",
+        "category": "Business",
+        "audience": "India",
+        "title": "Canada Trade Pact In Bag, PM Modi Heads To Trump's G20 Meet Amid India-US Deal Buzz",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-02/ttqemj28_modi-trump_625x300_03_February_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797200271221",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Dietary advice from nurses improves diabetes control: ICMR-NIE trial",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ys4sgj/article71811811.ece/alternates/LANDSCAPE_1200/2026-11-12T121454Z_192485984_RC2CMOAD07A0_RTRMADP_3_INDIA-FOOD-DEAL.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1797200271232",
+        "category": "Health",
+        "audience": "India",
+        "title": "IFFK 2026 | ‘Josephine’ movie review: A haunting tale of losing innocence",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/a7b6u0/article71810723.ece/alternates/LANDSCAPE_1200/IMG_20261213_174909.jpg.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797200271560",
+        "category": "Culture",
+        "audience": "India",
+        "title": "11 Indian Films of 2026 That Explored Forgotten History, Folk Heritage and Untold Stories",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%2011%20indian%20films%20of%202026%20that%20explored%20forgotten%20history%20folk%20heritage%20and%20untold%20stories%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=130394&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797200271571",
+        "category": "Arts",
+        "audience": "India",
+        "title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/a3klj1/article71810473.ece/alternates/LANDSCAPE_1200/P1429274.JPG"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797200271580",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/9sjhdg/article71811829.ece/alternates/LANDSCAPE_1200/Israel_Politics_67778.jpg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797200271590",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Escaped tiger captured in India after eight-day search",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20escaped%20tiger%20captured%20in%20india%20after%20eight-day%20search%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=682573&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-12T22:44:31.869Z",
     "durationMs": 6728,
     "articlesPublished": 20,
