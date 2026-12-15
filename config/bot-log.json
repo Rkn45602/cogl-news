@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-15T02:45:16.388Z",
+    "durationMs": 4227,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797302714379",
+        "category": "News",
+        "audience": "Global",
+        "title": "UN Chief Says He's Leaving With \"Heavy Heart\" As \"Conflicts Multiplying\"",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/8mcg48pkm_antonio-guterres_625x300_15_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797302714402",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20european%20leaders%20at%20g20%20summit%20confront%20vladimir%20putin%20over%20ukraine%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=189158&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797302714424",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Race to find survivors as dozens feared trapped in India coal mine",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1336/live/6afb3cb0-f78f-11f1-9763-ff4dc6fa8c92.jpg"
+      },
+      {
+        "id": "cogl-bot-global-business-1797302714442",
+        "category": "Business",
+        "audience": "Global",
+        "title": "G20 Summit LIVE Updates: India, US Sign Joint Statement On Trade Deal, Aim For $500 Billion Trade By 2030",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/lsgjh9rbm_modi-trump_625x300_15_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797302714464",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "UK PM Pledges AI Safety To Be G20 \"Urgent Priority\" In 2027",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/4albo8lo9_andy-burnham_625x300_15_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-health-1797302714485",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20raoni%20metuktire%20indigenous%20leader%20who%20campaigned%20to%20save%20the%20amazon%20dies%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=550891&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797302714829",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Stories We Wear: Keeping Cultural Heritage Alive Through Fashion",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20stories%20we%20wear%20keeping%20cultural%20heritage%20alive%20through%20fashion%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=453332&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797302714912",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20think%20barbenheimer%20was%20big%20dunesday%20may%20produce%20the%20biggest%20moviegoing%20weekend%20ever%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=440233&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797302715250",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Europe claims six of the world’s 10 most resilient tourism destinations",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20europe%20claims%20six%20of%20the%20world%20s%2010%20most%20resilient%20tourism%20destinations%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=150893&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797302715266",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1797302715281",
+        "category": "News",
+        "audience": "India",
+        "title": "Modi proposes three initiatives to propel development of Global South",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/q8919n/article71815565.ece/alternates/LANDSCAPE_1200/G2__Summit_16778.jpg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797302715299",
+        "category": "Politics",
+        "audience": "India",
+        "title": "\"If He Runs Again, I Endorse Him\": Trump Backs A 4th Term For PM Modi",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20if%20he%20runs%20again%20i%20endorse%20him%20trump%20backs%20a%204th%20term%20for%20pm%20modi%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=431413&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797302715315",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20teams%20race%20to%20rescue%20at%20least%2050%20trapped%20miners%20after%20india%20coalmine%20blast%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=339786&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1797302715333",
+        "category": "Business",
+        "audience": "India",
+        "title": "US and India announce trade deal at G20 summit",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20us%20and%20india%20announce%20trade%20deal%20at%20g20%20summit%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=468667&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797302715349",
+        "category": "Technology",
+        "audience": "India",
+        "title": "U.K. PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/z5jh1y/article71815690.ece/alternates/LANDSCAPE_1200/2026-12-14T202803Z_1408941911_RC2W7PAWYZK5_RTRMADP_3_G20-SUMMIT.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1797302715366",
+        "category": "Health",
+        "audience": "India",
+        "title": "IFFK 2026 | ‘The Guest’ movie review: A visitor who keeps you guessing",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/vhmxed/article71814724.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-14%20at%2020.04.15.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797302715763",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Chimbel heritage fest showcases village culture and Goa’s fading traditions",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20chimbel%20heritage%20fest%20showcases%20village%20culture%20and%20goa%20s%20fading%20traditions%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=690592&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797302715782",
+        "category": "Arts",
+        "audience": "India",
+        "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/kerala/h5qww1/article71814710.ece/alternates/LANDSCAPE_1200/fjord.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797302716330",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Kodagu Tops Google's Trending Travel Destinations In India For 2026 | Coorg Tourism",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20kodagu%20tops%20google%20s%20trending%20travel%20destinations%20in%20india%20for%202026%20coorg%20tourism%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=180962&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797302716348",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Climate equity abroad but displacement at home",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/rfvldx/article71815072.ece/alternates/LANDSCAPE_1200/PTI07_17_2026_000289B.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-13T22:17:51.613Z",
     "durationMs": 3499,
     "articlesPublished": 20,
