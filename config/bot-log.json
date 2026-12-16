@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-16T02:39:43.048Z",
+    "durationMs": 4137,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797388781708",
+        "category": "News",
+        "audience": "Global",
+        "title": "Far-right premier plans to deport migrants out of German state",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20far-right%20premier%20plans%20to%20deport%20migrants%20out%20of%20german%20state%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=979955&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797388781730",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797388781751",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "NFL Week 15 power rankings: Bills, Broncos, Bengals rising as Chiefs show some cracks - The Athletic",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nfl%20week%2015%20power%20rankings%20bills%20broncos%20bengals%20rising%20as%20chiefs%20show%20some%20cracks%20-%20the%20athletic%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=847031&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1797388781769",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Trump Says Had To Back Nvidia CEO Jensen Huang To Avoid Financial Crisis",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-11/i2u0q1ak_jensen-huang-and-trump_625x300_13_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797388781788",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Dangerous AI incident could be weeks away, warns PM",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1797388781807",
+        "category": "Health",
+        "audience": "Global",
+        "title": "FDA approved a blood test that screens for several cancers. Should you get it?",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20fda%20approved%20a%20blood%20test%20that%20screens%20for%20several%20cancers%20should%20you%20get%20it%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=202046&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797388781823",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "'Guardian of the Amazon'",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797388781840",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Seeing Leonardo da Vinci's Last Supper to get easier",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797388782166",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Arabian Travel Market 2027 to Explore Solutions to Overtourism",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20arabian%20travel%20market%202027%20to%20explore%20solutions%20to%20overtourism%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=657068&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797388782184",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1797388782199",
+        "category": "News",
+        "audience": "India",
+        "title": "Gujarat Approves 410-Km Namo Shakti Expressway Worth Over Rs 37,500 Crore",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/d4v1uq3do_namo-shakti-expressway_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797388782216",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/algbtq/article71820781.ece/alternates/LANDSCAPE_1200/G2__Summit_47783.jpg"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797388782232",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Sri Lankan bowlers prepared to handle the dew: Ryan van Niekerk",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/gorvoc/article71819828.ece/alternates/LANDSCAPE_1200/_KMK6078.JPG"
+      },
+      {
+        "id": "cogl-bot-india-business-1797388782249",
+        "category": "Business",
+        "audience": "India",
+        "title": "PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pm%20modi%20four-nation%20tour%20live%20pm%20on%20the%20way%20to%20brussels%20after%20concluding%20u%20s%20visit%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=889147&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797388782265",
+        "category": "Technology",
+        "audience": "India",
+        "title": "The Hindu Morning Digest: December 15, 2026",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20hindu%20morning%20digest%20december%2015%202026%20technology%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=342183&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-health-1797388782282",
+        "category": "Health",
+        "audience": "India",
+        "title": "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/d51j55/article71820043.ece/alternates/LANDSCAPE_1200/INDEX%20DELHI%20HIGH%20COURT%20%20DELHI%202025_09_04_21.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797388782639",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Kalyan Jewellers ties up with Nita Mukesh Ambani Cultural Centre to honour India’s artistic heritage",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20kalyan%20jewellers%20ties%20up%20with%20nita%20mukesh%20ambani%20cultural%20centre%20to%20honour%20india%20s%20artistic%20heritage%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=532061&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797388782658",
+        "category": "Arts",
+        "audience": "India",
+        "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side — National Intelligence Briefing",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/kerala/h5qww1/article71814710.ece/alternates/LANDSCAPE_1200/fjord.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797388782989",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Ministry of Tourism participates in China International Travel Mart (CITM) 2026 at Haikou, China",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20ministry%20of%20tourism%20participates%20in%20china%20international%20travel%20mart%20citm%202026%20at%20haikou%20china%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=587535&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797388783007",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Climate’s impact on seasonal migration in Maharashtra",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/tnwwbm/article71819815.ece/alternates/LANDSCAPE_1200/6744_2_11_2026_19_10_52_3_10_IMG_2551.JPG"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-15T02:45:16.388Z",
     "durationMs": 4227,
     "articlesPublished": 20,
