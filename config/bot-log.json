@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-16T17:36:30.312Z",
+    "durationMs": 3300,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797442589049",
+        "category": "News",
+        "audience": "Global",
+        "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20serbian%20explosives%20factory%20blast%20threatens%20europe%20s%20tight%20tnt%20supply%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=221693&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797442589071",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20putin%20gets%20a%20platform%20trump%20comes%20under%20scrutiny%20over%20g20%20at%20doral%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=598918&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797442589091",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%2018%20dead%20dozens%20missing%20in%20indian%20coal%20mine%20explosion%20after%20toxic%20gas%20warnings%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=132975&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1797442589110",
+        "category": "Business",
+        "audience": "Global",
+        "title": "India-EU Trade Deal Live Updates: PM Modi Signs \"Mother Of All Deals\" In Brussels",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/fweb85uvf_india-eu-trade-deal_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797442589130",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1797442589149",
+        "category": "Health",
+        "audience": "Global",
+        "title": "FDA approves blood test that can look for cancer in healthy people. Here's what to know.",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20fda%20approves%20blood%20test%20that%20can%20look%20for%20cancer%20in%20healthy%20people%20here%20s%20what%20to%20know%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=770855&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797442589165",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "'Guardian of the Amazon' — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797442589357",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Fans Are Wrong About Critics Hating MCU Movies Like ‘Avengers: Doomsday’",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20fans%20are%20wrong%20about%20critics%20hating%20mcu%20movies%20like%20avengers%20doomsday%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=843825&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797442589721",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "New Study Reveals Best Adventure Tourism Destinations",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20new%20study%20reveals%20best%20adventure%20tourism%20destinations%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=386132&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797442589738",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1797442589753",
+        "category": "News",
+        "audience": "India",
+        "title": "EU approves India to import scrap metal under new waste export rules",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20eu%20approves%20india%20to%20import%20scrap%20metal%20under%20new%20waste%20export%20rules%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=592506&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797442589771",
+        "category": "Politics",
+        "audience": "India",
+        "title": "China, U.S. agree to cooperate on chips in Xi-Trump talks",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/prhzxr/article71824319.ece/alternates/LANDSCAPE_1200/2026-12-16T062547Z_1273316383_RC218PANJLK4_RTRMADP_3_G20-SUMMIT-CHINA.JPG"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797442589786",
+        "category": "Sport",
+        "audience": "India",
+        "title": "India coal mine blast death toll rises to 18",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20india%20coal%20mine%20blast%20death%20toll%20rises%20to%2018%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=180450&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1797442589803",
+        "category": "Business",
+        "audience": "India",
+        "title": "PM Modi four-nation tour LIVE: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pm%20modi%20four-nation%20tour%20live%20a%20historic%20turning%20point%20in%20india-eu%20relations%20says%20pm%20as%20fta%20is%20signed%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=280167&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797442589818",
+        "category": "Technology",
+        "audience": "India",
+        "title": "The Caesarean question: medicine, money and choice",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/6qg69w/article71822147.ece/alternates/LANDSCAPE_1200/IMG_iStock-493802057_2_1_6BD00IB4.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1797442589835",
+        "category": "Health",
+        "audience": "India",
+        "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/eetfbx/article71823866.ece/alternates/LANDSCAPE_1200/a-m-naik.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797442589851",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Sriranjani Tapasya’s resonant singing lent vigour to her concert",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/11e9tt/article71822941.ece/alternates/LANDSCAPE_1200/VOCALU8.JPG"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797442589868",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Flautist Shashank on why instrumental music should not be denied its rightful place",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/6a5ont/article71822289.ece/alternates/LANDSCAPE_1200/1693_26_12_2022_21_2_45_4_SHASHANK_SUBRAMANYAM_FLUTIST_09.JPG"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797442590254",
+        "category": "Travel",
+        "audience": "India",
+        "title": "The 48-Night Visitor: What Two Decades of Selling Canada to India Bought",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%2048-night%20visitor%20what%20two%20decades%20of%20selling%20canada%20to%20india%20bought%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=537553&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797442590271",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Tribal Women Made To Do Squats As 'Punishment' In Madhya Pradesh",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/pagn4d32i_tribal-women_625x300_16_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-16T02:39:43.048Z",
     "durationMs": 4137,
     "articlesPublished": 20,
