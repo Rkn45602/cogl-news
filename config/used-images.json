@@ -4681,5 +4681,145 @@
     "articleId": "cogl-bot-global-earth-1797388782184",
     "topic": "net zero plan shows 'scale of the challenge' for wales, says first minister wales \"cannot deliver ne",
     "usedAt": "2026-12-16T17:36:30.358Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20ukraine%20and%20russia%20swap%201%20000%20more%20prisoners%20under%20gaze%20of%20witkoff%20and%20kushner%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=879756&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-global-news-1797515273935",
+    "topic": "ukraine and russia swap 1,000 more prisoners under gaze of witkoff and kushner news global news",
+    "usedAt": "2026-12-17T13:47:53.953Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-politics-1797515273957",
+    "topic": "trump remark that ukraine doesn't want peace deal 'nonsense', zelensky says politics global politics",
+    "usedAt": "2026-12-17T13:47:53.975Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20luka%20don%20i%20explodes%20for%20team-record%2031%20points%20in%201st%20quarter%20vs%20wolves%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=993473&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1797515273978",
+    "topic": "luka dončić explodes for team-record 31 points in 1st quarter vs. wolves sport global sport",
+    "usedAt": "2026-12-17T13:47:53.996Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-business-1797515273998",
+    "topic": "india and eu sign 'mother of all deals' as trump reshapes global trade business global business",
+    "usedAt": "2026-12-17T13:47:54.017Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-technology-1797515274020",
+    "topic": "google to pay record $1bn over 'pushing' ai tools on children and schools technology global technolo",
+    "usedAt": "2026-12-17T13:47:54.038Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20google%20search%20now%20forcing%20login%20after%2030%20results%20-%20breaking%20more%20tools%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=840853&model=flux",
+    "catalogId": "ai-editorial-health",
+    "articleId": "cogl-bot-global-health-1797515274040",
+    "topic": "google search now forcing login after 30 results - breaking more tools health global health",
+    "usedAt": "2026-12-17T13:47:54.054Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20new%20york%20sirens%20hispanic%20heritage%20celebration%202026-27%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=530836&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1797515274439",
+    "topic": "new york sirens hispanic heritage celebration 2026-27 culture global culture",
+    "usedAt": "2026-12-17T13:47:54.458Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20jimmy%20kimmel%20thanks%20president%20trump%20after%20scoring%20disney%20deal%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=709576&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1797515274691",
+    "topic": "jimmy kimmel thanks president trump after scoring disney deal arts global arts",
+    "usedAt": "2026-12-17T13:47:54.706Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%2010%20korean%20tourism%20award%20winners%20include%20beach%20fireworks%20display%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=937734&model=flux",
+    "catalogId": "ai-editorial-travel",
+    "articleId": "cogl-bot-global-travel-1797515275126",
+    "topic": "10 korean tourism award winners include beach, fireworks display travel global travel",
+    "usedAt": "2026-12-17T13:47:55.141Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-earth-1797515275143",
+    "topic": "2026 will be uk's hottest year on record earth global earth",
+    "usedAt": "2026-12-17T13:47:55.157Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20fire%20at%20building%20housing%20bengal%20poll%20body%20chief%20s%20office%20many%20feared%20trapped%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=912870&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-india-news-1797515275160",
+    "topic": "fire at building housing bengal poll body chief's office, many feared trapped news india news",
+    "usedAt": "2026-12-17T13:47:55.176Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/sjzchn/article71826572.ece/alternates/LANDSCAPE_1200/2026-12-17T092323Z_89322721_RC2FPCAFU65O_RTRMADP_3_PHILIPPINES-POLITICS.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-politics-1797515275179",
+    "topic": "philippine senate convicts v-p sara duterte, disqualifies her from future office politics india poli",
+    "usedAt": "2026-12-17T13:47:55.193Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/dkxw36/article71827108.ece/alternates/LANDSCAPE_1200/VIS_9263.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1797515275195",
+    "topic": "important to stick to what i’m capable of: jagadeesan sport india sport",
+    "usedAt": "2026-12-17T13:47:55.211Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20modi%20s%20mega%20trade%20deals%20could%20turn%20india%20into%20a%202%20trillion%20export%20powerhouse%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=516309&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-india-business-1797515275213",
+    "topic": "modi’s mega trade deals could turn india into a $2 trillion export powerhouse business india busines",
+    "usedAt": "2026-12-17T13:47:55.227Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/y8yd5y/article71826510.ece/alternates/LANDSCAPE_1200/2026-12-16T062549Z_703177169_RC2G8PATIXO8_RTRMADP_3_G20-SUMMIT-CHINA.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1797515275229",
+    "topic": "trump says amazon, microsoft will be allowed to sign white house accord technology india technology",
+    "usedAt": "2026-12-17T13:47:55.244Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/b8osif/article71826484.ece/alternates/LANDSCAPE_1200/GettyImages-2283584103.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1797515275246",
+    "topic": "ireland to host india women for first time in 21 years in landmark 2027 series health india health",
+    "usedAt": "2026-12-17T13:47:55.260Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20president%20murmu%20calls%20for%20preserving%20and%20nurturing%20india%20s%20rich%20artistic%20traditions%20at%20kalakshetra%20s%2090th%20anniversary%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=757025&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-india-culture-1797515275735",
+    "topic": "president murmu calls for preserving and nurturing india’s rich artistic traditions at kalakshetra’s",
+    "usedAt": "2026-12-17T13:47:55.751Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/zhi9ls/article71827264.ece/alternates/LANDSCAPE_1200/_DSC3649.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1797515275754",
+    "topic": "umayalpuram sivaraman: 75 years with the music academy arts india arts",
+    "usedAt": "2026-12-17T13:47:55.768Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20dct%20abu%20dhabi%20roadshow%20connects%20870%20indian%20travel%20professionals%20with%2029%20tourism%20stakeholders%20across%20three%20cities%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=444860&model=flux",
+    "catalogId": "ai-editorial-travel",
+    "articleId": "cogl-bot-india-travel-1797515276357",
+    "topic": "dct abu dhabi roadshow connects 870 indian travel professionals with 29 tourism stakeholders across ",
+    "usedAt": "2026-12-17T13:47:56.373Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20bpcl-kr%20wins%20national%20energy%20conservation%20award%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=592257&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1797515276376",
+    "topic": "bpcl-kr wins national energy conservation award earth india earth",
+    "usedAt": "2026-12-17T13:47:56.390Z"
   }
 ]
