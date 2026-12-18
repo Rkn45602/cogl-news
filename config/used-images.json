@@ -4821,5 +4821,152 @@
     "articleId": "cogl-bot-india-earth-1797515276376",
     "topic": "bpcl-kr wins national energy conservation award earth india earth",
     "usedAt": "2026-12-17T13:47:56.390Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-news-1797600237516",
+    "topic": "german states back commission to assess possible afd ban news global news",
+    "usedAt": "2026-12-18T13:23:57.539Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20u%20k%20pm%20andy%20burnham%20vows%20to%20work%20with%20king%20charles%20to%20replace%20historic%20house%20of%20lords%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=538318&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-global-politics-1797600237542",
+    "topic": "u.k. pm andy burnham vows to work with king charles to replace historic house of lords politics glob",
+    "usedAt": "2026-12-18T13:23:57.563Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20tennessee%20ad%20danny%20white%20wants%20to%20add%2015%20000%20more%20seats%20to%20neyland%20stadium%20not%20done%20breaking%20records%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=335379&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1797600237566",
+    "topic": "tennessee ad danny white wants to add 15,000 more seats to neyland stadium: 'not done breaking recor",
+    "usedAt": "2026-12-18T13:23:57.587Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nyc%20passes%20delivery%20protection%20act%20that%20would%20limit%20amazon%20s%20third-party%20deliveries%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=720481&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-global-business-1797600237590",
+    "topic": "nyc passes delivery protection act that would limit amazon’s third-party deliveries business global ",
+    "usedAt": "2026-12-18T13:23:57.611Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-technology-1797600237615",
+    "topic": "anthropic unveils hundreds of potential biological ai discoveries technology global technology",
+    "usedAt": "2026-12-18T13:23:57.634Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20google%20is%20ending%20unrestricted%20anonymous%20search%20after%20decades%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=106391&model=flux",
+    "catalogId": "ai-editorial-health",
+    "articleId": "cogl-bot-global-health-1797600237637",
+    "topic": "google is ending unrestricted anonymous search after decades health global health",
+    "usedAt": "2026-12-18T13:23:57.653Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-culture-1797600237655",
+    "topic": "extra counter-terror resources could not have prevented bondi attack, antisemitism inquiry says cult",
+    "usedAt": "2026-12-18T13:23:57.675Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-arts-1797600237677",
+    "topic": "can the avengers assemble more job opportunities in the uk's film industry? arts global arts",
+    "usedAt": "2026-12-18T13:23:57.696Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-travel-1797600237698",
+    "topic": "ukraine strikes russian bridge to crimea, moscow-installed official says travel global travel",
+    "usedAt": "2026-12-18T13:23:57.716Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-earth-1797600237719",
+    "topic": "2026 will be uk's hottest year on record earth global earth",
+    "usedAt": "2026-12-18T13:23:57.737Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20bengal%20mine%20explosion%20live%20updates%20rescue%20operations%20resume%20at%20chinakuri%20mine%20after%2012%20hours%20due%20to%20ventilation%20fan%20repair%20toll%20hits%2042%20news%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=276057&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-india-news-1797600237740",
+    "topic": "bengal mine explosion live updates: rescue operations resume at chinakuri mine after 12 hours due to",
+    "usedAt": "2026-12-18T13:23:57.759Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20rss%20chief%20bhagwat%20says%20hindus%20have%20never%20harmed%20anyone%20urges%20community%20to%20take%20pride%20in%20identity%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=822063&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-india-politics-1797600237762",
+    "topic": "rss chief bhagwat says hindus have never harmed anyone, urges community to take pride in identity po",
+    "usedAt": "2026-12-18T13:23:57.780Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/sport/6u2qty/article71828490.ece/alternates/LANDSCAPE_1200/IPL-epaper.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1797600237783",
+    "topic": "ipl vs. psl: the cash-fuelled off-field battle sport india sport",
+    "usedAt": "2026-12-18T13:23:57.802Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20us%20trade%20deal%20will%20hurt%20farmers%20small%20traders%20and%20youth%20alleges%20rahul%20gandhi%20at%20up%20rally%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=266501&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-india-business-1797600237804",
+    "topic": "us trade deal will hurt farmers, small traders and youth, alleges rahul gandhi at up rally business ",
+    "usedAt": "2026-12-18T13:23:57.822Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/tgdugn/article71830092.ece/alternates/LANDSCAPE_1200/2026-10-13T160324Z_1336090057_RC29YJADA4C6_RTRMADP_3_GOOGLE-AI.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1797600237824",
+    "topic": "google launches gemini live 1 and gemini live duplex 1 technology india technology",
+    "usedAt": "2026-12-18T13:23:57.843Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/aamq80/article71831358.ece/alternates/LANDSCAPE_1200/80687_9_11_2026_19_20_25_1_IMG_20261109_WA0089.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1797600237846",
+    "topic": "sivankutty demands immediate rollback of esi fee hike for retirees health india health",
+    "usedAt": "2026-12-18T13:23:57.863Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20reimagining%20motherhood%20and%20agency%20workshop%20examines%20goddess%20traditions%20through%20indian%20knowledge%20systems%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=348941&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-india-culture-1797600238233",
+    "topic": "reimagining motherhood and agency: workshop examines goddess traditions through indian knowledge sys",
+    "usedAt": "2026-12-18T13:23:58.253Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/entertainment/gntdbi/article71830229.ece/alternates/LANDSCAPE_1200/ranjan%201.png",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1797600238256",
+    "topic": "kiff 2026: suchitra sen and soumitra chatterjee’s ‘saat pake bandha’ gets a restored version arts in",
+    "usedAt": "2026-12-18T13:23:58.274Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/ofzooe/article71830595.ece/alternates/LANDSCAPE_1200/Europe_Migrants_41926.jpg-db842.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-travel-1797600238276",
+    "topic": "14 migrants drown in shipwreck off italy’s lampedusa, 32 rescued travel india travel",
+    "usedAt": "2026-12-18T13:23:58.295Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sunderbans%20de-reservation%20delights%20forest-dependent%20people%20worries%20experts%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=202694&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1797600238597",
+    "topic": "sunderbans de-reservation delights forest-dependent people, worries experts earth india earth",
+    "usedAt": "2026-12-18T13:23:58.615Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%202026%20will%20be%20UK%20s%20hottest%20year%20on%20record%20The%20Met%20Office%20have%20said%20we%20should%20expect%20hotter%20summers%20more%20frequent%20heatwaves%20and%20more%20record-br%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=539254&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-global-earth-1797515275143",
+    "topic": "2026 will be uk's hottest year on record the met office have said we should expect hotter summers, m",
+    "usedAt": "2026-12-18T13:23:58.682Z"
   }
 ]

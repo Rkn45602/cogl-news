@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-18T13:23:58.642Z",
+    "durationMs": 5083,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797600237516",
+        "category": "News",
+        "audience": "Global",
+        "title": "German states back commission to assess possible AfD ban",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797600237542",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "U.K. PM Andy Burnham vows to work with King Charles to replace historic House of Lords",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20u%20k%20pm%20andy%20burnham%20vows%20to%20work%20with%20king%20charles%20to%20replace%20historic%20house%20of%20lords%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=538318&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797600237566",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Tennessee AD Danny White wants to add 15,000 more seats to Neyland Stadium: 'Not done breaking records'",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20tennessee%20ad%20danny%20white%20wants%20to%20add%2015%20000%20more%20seats%20to%20neyland%20stadium%20not%20done%20breaking%20records%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=335379&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1797600237590",
+        "category": "Business",
+        "audience": "Global",
+        "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nyc%20passes%20delivery%20protection%20act%20that%20would%20limit%20amazon%20s%20third-party%20deliveries%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=720481&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797600237615",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1797600237637",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Google is ending unrestricted anonymous search after decades",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20google%20is%20ending%20unrestricted%20anonymous%20search%20after%20decades%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=106391&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797600237655",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797600237677",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797600237698",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797600237719",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "2026 will be UK's hottest year on record — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1797600237740",
+        "category": "News",
+        "audience": "India",
+        "title": "Bengal mine explosion LIVE updates: Rescue operations resume at Chinakuri mine after 12 hours due to ventilation fan repair; toll hits 42",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20bengal%20mine%20explosion%20live%20updates%20rescue%20operations%20resume%20at%20chinakuri%20mine%20after%2012%20hours%20due%20to%20ventilation%20fan%20repair%20toll%20hits%2042%20news%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=276057&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797600237762",
+        "category": "Politics",
+        "audience": "India",
+        "title": "RSS chief Bhagwat says Hindus have never harmed anyone, urges community to take pride in identity",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20rss%20chief%20bhagwat%20says%20hindus%20have%20never%20harmed%20anyone%20urges%20community%20to%20take%20pride%20in%20identity%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=822063&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797600237783",
+        "category": "Sport",
+        "audience": "India",
+        "title": "IPL vs. PSL: the cash-fuelled off-field battle",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/sport/6u2qty/article71828490.ece/alternates/LANDSCAPE_1200/IPL-epaper.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1797600237804",
+        "category": "Business",
+        "audience": "India",
+        "title": "US trade deal will hurt farmers, small traders and youth, alleges Rahul Gandhi at UP rally",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20us%20trade%20deal%20will%20hurt%20farmers%20small%20traders%20and%20youth%20alleges%20rahul%20gandhi%20at%20up%20rally%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=266501&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797600237824",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/tgdugn/article71830092.ece/alternates/LANDSCAPE_1200/2026-10-13T160324Z_1336090057_RC29YJADA4C6_RTRMADP_3_GOOGLE-AI.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1797600237846",
+        "category": "Health",
+        "audience": "India",
+        "title": "Sivankutty demands immediate rollback of ESI fee hike for retirees",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/aamq80/article71831358.ece/alternates/LANDSCAPE_1200/80687_9_11_2026_19_20_25_1_IMG_20261109_WA0089.JPG"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797600238233",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Reimagining Motherhood and Agency: Workshop Examines Goddess Traditions Through Indian Knowledge Systems",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20reimagining%20motherhood%20and%20agency%20workshop%20examines%20goddess%20traditions%20through%20indian%20knowledge%20systems%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=348941&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797600238256",
+        "category": "Arts",
+        "audience": "India",
+        "title": "KIFF 2026: Suchitra Sen and Soumitra Chatterjee’s ‘Saat Pake Bandha’ gets a restored version",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/gntdbi/article71830229.ece/alternates/LANDSCAPE_1200/ranjan%201.png"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797600238276",
+        "category": "Travel",
+        "audience": "India",
+        "title": "14 migrants drown in shipwreck off Italy’s Lampedusa, 32 rescued",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ofzooe/article71830595.ece/alternates/LANDSCAPE_1200/Europe_Migrants_41926.jpg-db842.jpg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797600238597",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Sunderbans de-reservation delights forest-dependent people, worries experts",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sunderbans%20de-reservation%20delights%20forest-dependent%20people%20worries%20experts%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=202694&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-17T13:47:56.417Z",
     "durationMs": 8928,
     "articlesPublished": 20,
