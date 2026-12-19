@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-19T12:47:35.200Z",
+    "durationMs": 3668,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797684454304",
+        "category": "News",
+        "audience": "Global",
+        "title": "Nvidia Row Divides Team Trump, He Says Differences \"Straightened Out\"",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/rhxk65gfl_bessent-lutnick_625x300_19_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797684454331",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Trump Aide Shared His Post With Republicans Before Epstein Vote Setback: Report",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/z5gw22qnq_trump-natalie-harp_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797684454358",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "What's next for Indiana after devastating CFP loss to BYU? Curt Cignetti faces rebuilding golden generation",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20what%20s%20next%20for%20indiana%20after%20devastating%20cfp%20loss%20to%20byu%20curt%20cignetti%20faces%20rebuilding%20golden%20generation%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=960370&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1797684454383",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797684454407",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1797684454429",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797684454878",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20how%20unesco%20s%20intangible%20heritage%20list%20became%20a%20political%20flashpoint%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=221833&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797684454901",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Can the Avengers assemble more job opportunities in the UK's film industry? — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797684454921",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797684454943",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Japan Warns Of Major Earthquake After Magnitude 7.4 Quake In Hokkaido",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/v7futarih_japan-earthquake_625x300_19_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-news-1797684454964",
+        "category": "News",
+        "audience": "India",
+        "title": "Policymakers seek rebalancing of powers and responsibilities of district collector",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20policymakers%20seek%20rebalancing%20of%20powers%20and%20responsibilities%20of%20district%20collector%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=399713&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797684454986",
+        "category": "Politics",
+        "audience": "India",
+        "title": "U.S. approves $6 billion in arms sales to Israel",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/zhtmnn/article71833988.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797684455007",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Angelisa bags the Calcutta Oaks",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20angelisa%20bags%20the%20calcutta%20oaks%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=675237&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1797684455028",
+        "category": "Business",
+        "audience": "India",
+        "title": "'Massive disenfranchisement': Rahul Gandhi, Kharge write to PM Modi, seek SIR debate in winter session | India News",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20massive%20disenfranchisement%20rahul%20gandhi%20kharge%20write%20to%20pm%20modi%20seek%20sir%20debate%20in%20winter%20session%20india%20news%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=559435&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797684455049",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1797684455070",
+        "category": "Health",
+        "audience": "India",
+        "title": "India Opened Its Nuclear Gates To Private Firms A Year Ago. Here's Who Is Still Waiting At The Door",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/v9sciurdn_india-nuclear-datafy_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797684455091",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/kiropu/article71830242.ece/alternates/LANDSCAPE_1200/IMG_Lakshmi_Parthasarath_2_1_4AGUO3D5.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797684455116",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘Percy Jackson and the Olympians’ Season 3 review: Demigods take on the Weight of the Sky",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/fgirgr/article71834892.ece/alternates/LANDSCAPE_1200/cvr%20-%202026-12-19T164337.612.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797684455136",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Punjab Siblings Join Air Force, Sister A Flight Lieutenant, Brother A Flying Officer",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/yr902w64c_arshdeep-singh-chahal-jeevanjot-kaur_625x300_19_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797684455158",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/53l6av/article71834328.ece/alternates/LANDSCAPE_1200/Wild-elephant-aG61GV01CL.3.jpg.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-18T13:23:58.642Z",
     "durationMs": 5083,
     "articlesPublished": 20,
