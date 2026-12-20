@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-20T12:53:10.534Z",
+    "durationMs": 3416,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1797771189316",
+        "category": "News",
+        "audience": "Global",
+        "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20live%20russian%20strikes%20kill%20four%20in%20ukraine%20s%20zaporizhzhia%20zelensky%20says%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=759276&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1797771189337",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20new%20details%20emerge%20about%20trump%20administration%20s%20role%20in%20nvidia%20ceo%20s%20reinstatement%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=299549&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1797771189357",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "\"Get Your A** Up Here\": JD Vance As He Gets Booed During Speech",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/zinm5t9br_jd-vance_625x300_20_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-business-1797771189375",
+        "category": "Business",
+        "audience": "Global",
+        "title": "What to know about Trump Accounts — and its $1,000 gift",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20what%20to%20know%20about%20trump%20accounts%20and%20its%201%20000%20gift%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=434539&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1797771189395",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1797771189411",
+        "category": "Health",
+        "audience": "Global",
+        "title": "2026’s Biggest Breakthroughs in Physics",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%202026%20s%20biggest%20breakthroughs%20in%20physics%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=545843&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1797771189685",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "New York Sirens Hispanic Heritage Celebration 2026-27 — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20new%20york%20sirens%20hispanic%20heritage%20celebration%202026-27%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=745148&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1797771189780",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20timoth%20e%20chalamet%20calls%20for%20ai%20guardrails%20while%20hosting%20snl%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=831766&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1797771190084",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "TTN - Travel & Tourism News Middle East",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20ttn%20-%20travel%20tourism%20news%20middle%20east%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=853649&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1797771190102",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20a%20closer%20moon%20a%20brighter%20moon%20cold%20supermoon%20to%20usher%20in%20christmas%20eve%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=548380&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1797771190118",
+        "category": "News",
+        "audience": "India",
+        "title": "9 Killed, 11 Injured In Massive Fire At Furniture Factory In Gujarat",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%209%20killed%2011%20injured%20in%20massive%20fire%20at%20furniture%20factory%20in%20gujarat%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=798810&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1797771190134",
+        "category": "Politics",
+        "audience": "India",
+        "title": "India hands over BRICS chairship to China",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/6zizqt/article71838058.ece/alternates/LANDSCAPE_1200/20261220091L.jpg"
+      },
+      {
+        "id": "cogl-bot-india-sport-1797771190149",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Bengaluru track: Clancy and Spaniard please",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20bengaluru%20track%20clancy%20and%20spaniard%20please%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=407997&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1797771190166",
+        "category": "Business",
+        "audience": "India",
+        "title": "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20all-party%20meet%20opposition%20pushes%20for%20debate%20on%20sir%20tribal%20rights%20inflation%20ahead%20of%20winter%20session%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=161991&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1797771190181",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows — National Intelligence Briefing",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1797771190197",
+        "category": "Health",
+        "audience": "India",
+        "title": "Harmanpreet’s purple patch continues as India crush South Africa, seal series",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/rmfc34/article71836470.ece/alternates/LANDSCAPE_1200/TH17-INDIA-SA-RG61GULADC.3.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1797771190448",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Sarnath becomes India’s 45th UNESCO World Heritage Site; Henna traditions get global recognition",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sarnath%20becomes%20india%20s%2045th%20unesco%20world%20heritage%20site%20henna%20traditions%20get%20global%20recognition%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=453670&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1797771190463",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Visual art remains a neglected field, says artist",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/orsyi4/article71837987.ece/alternates/LANDSCAPE_1200/9727_20_12_2026_16_21_41_2_21BGMVARNAKALASRIEX1.JPG"
+      },
+      {
+        "id": "cogl-bot-india-travel-1797771190480",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Air India files complaint against individuals, vendors for engineering component theft",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ssokk6/article71835620.ece/alternates/LANDSCAPE_1200/PTI12_09_2026_000115B.jpg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1797771190497",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Forest officials suspect leopard fatalities were caused by poisoning",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/23pxz8/article71837854.ece/alternates/LANDSCAPE_1200/PTI12_09_2026_000146A.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-19T12:47:35.200Z",
     "durationMs": 3668,
     "articlesPublished": 20,
