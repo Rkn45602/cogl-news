@@ -5290,5 +5290,159 @@
     "articleId": "cogl-bot-global-culture-1797515274439",
     "topic": "new york sirens hispanic heritage celebration 2026-27 new york sirens hispanic heritage celebration ",
     "usedAt": "2026-12-20T12:53:10.598Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pope%20leo%20xiv%20presses%20vatican%20to%20show%20transparency%20and%20help%20abuse%20survivors%20heal%20-%20abc%20news%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=479772&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-global-news-1797869733022",
+    "topic": "pope leo xiv presses vatican to show transparency and help abuse survivors heal - abc news news glob",
+    "usedAt": "2026-12-21T16:15:33.043Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20completely%20macabre%20greenland%20reveals%20it%20prepared%20for%20trump%20to%20kidnap%20the%20pm%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=305914&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-global-politics-1797869733046",
+    "topic": "‘completely macabre’: greenland reveals it prepared for trump to kidnap the pm politics global polit",
+    "usedAt": "2026-12-21T16:15:33.066Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20detroit%20lions%20grades%20vs%20vikings%20meet%20you%20at%20the%20quarterback%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=863138&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1797869733069",
+    "topic": "detroit lions grades vs. vikings: meet you at the quarterback sport global sport",
+    "usedAt": "2026-12-21T16:15:33.089Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-business-1797869733091",
+    "topic": "keep the labels and sell it straight away business global business",
+    "usedAt": "2026-12-21T16:15:33.113Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-technology-1797869733115",
+    "topic": "anthropic unveils hundreds of potential biological ai discoveries technology global technology",
+    "usedAt": "2026-12-21T16:15:33.130Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20archaeologists%20in%20egypt%20discover%20a%20burial%20shaft%20linked%20to%20son%20of%20king%20ramses%20ii%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=681716&model=flux",
+    "catalogId": "ai-editorial-health",
+    "articleId": "cogl-bot-global-health-1797869733133",
+    "topic": "archaeologists in egypt discover a burial shaft linked to son of king ramses ii health global health",
+    "usedAt": "2026-12-21T16:15:33.150Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/1vkyecotn_saqqara-necropolis-son-of-pharaoh-ramses-ii-egypt_625x300_21_December_26.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-culture-1797869733152",
+    "topic": "sarcophagi, burial shaft linked to son of pharaoh ramses ii found in egypt culture global culture",
+    "usedAt": "2026-12-21T16:15:33.168Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-arts-1797869733170",
+    "topic": "'dunesday' helps smash us box office record with $465m weekend arts global arts",
+    "usedAt": "2026-12-21T16:15:33.187Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-travel-1797869733190",
+    "topic": "lawsuit challenges trump renaming of lake ontario to lake america travel global travel",
+    "usedAt": "2026-12-21T16:15:33.206Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-earth-1797869733208",
+    "topic": "thousands without power in northwest us as winter storm threatens christmas travel earth global eart",
+    "usedAt": "2026-12-21T16:15:33.225Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/oftpw1/article71842393.ece/alternates/LANDSCAPE_1200/PTI12_21_2026_000147B.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-news-1797869733228",
+    "topic": "family members of missing mine workers clash with police in chinakuri, break barricades news india n",
+    "usedAt": "2026-12-21T16:15:33.245Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/1ksohc/article71842473.ece/alternates/LANDSCAPE_1200/IMG_IMG_Bevco_shop__Thir_2_1_CMAEKCO0.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-politics-1797869733249",
+    "topic": "keralam’s ruling front approves government’s excise policy politics india politics",
+    "usedAt": "2026-12-21T16:15:33.267Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/ceos9s/article71841713.ece/alternates/LANDSCAPE_1200/VIS_2186.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1797869733269",
+    "topic": "vijay hazare trophy: sai sudharsan and sachin make merry as tamil nadu thumps andhra sport india spo",
+    "usedAt": "2026-12-21T16:15:33.285Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20video%20parliament%20erupts%20over%20india%20s%20trade%20deals%20as%20piyush%20goyal%20s%20jaishankar%20counter%20opposition%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=791078&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-india-business-1797869733287",
+    "topic": "video | parliament erupts over india's trade deals as piyush goyal, s jaishankar counter opposition ",
+    "usedAt": "2026-12-21T16:15:33.304Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/5ao3ln/article71841233.ece/alternates/LANDSCAPE_1200/IMG_Gaganyaan_crew_modul_4_1_QIB357GC.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1797869733306",
+    "topic": "gaganyaan mission: isro completes important milestone ensuring safety of crew module after its splas",
+    "usedAt": "2026-12-21T16:15:33.322Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20west%20bengal%20coal%20mine%20blast%20one%20more%20body%20recovered%20death%20toll%20remains%2042%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=925490&model=flux",
+    "catalogId": "ai-editorial-health",
+    "articleId": "cogl-bot-india-health-1797869733324",
+    "topic": "west bengal coal mine blast: one more body recovered, death toll remains 42 health india health",
+    "usedAt": "2026-12-21T16:15:33.342Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/sjcszo/article71841157.ece/alternates/LANDSCAPE_1200/VOCAL%20SN3.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-culture-1797869733344",
+    "topic": "imagination anchored in classicism at carnatic vocalist sandeep narayan’s concert culture india cult",
+    "usedAt": "2026-12-21T16:15:33.360Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/entertainment/movies/xq04fr/article71841764.ece/alternates/LANDSCAPE_1200/Pinto.JPEG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1797869733362",
+    "topic": "‘unaccustomed earth’ series review: freida pinto and siddharth fail to generate heat arts india arts",
+    "usedAt": "2026-12-21T16:15:33.380Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/lqmu51/article71840692.ece/alternates/LANDSCAPE_1200/PTI12_19_2026_000580B.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-travel-1797869733383",
+    "topic": "kerala hc asks tdb to discontinue sabarimala spot booking from december 25 travel india travel",
+    "usedAt": "2026-12-21T16:15:33.398Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20earthquake%20of%20magnitude%203%209%20strikes%20afghanistan%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=238607&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-india-earth-1797869733401",
+    "topic": "earthquake of magnitude 3.9 strikes afghanistan earth india earth",
+    "usedAt": "2026-12-21T16:15:33.418Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Anthropic%20unveils%20hundreds%20of%20potential%20biological%20AI%20discoveries%20Verified%20Wire%20Dispatch%20The%20tech%20giant%20is%20offering%20scientists%20up%20to%20100m%20in%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=247478&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1797771189395",
+    "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
+    "usedAt": "2026-12-21T16:15:33.481Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Anthropic%20unveils%20hundreds%20of%20potential%20biological%20AI%20discoveries%20Verified%20Wire%20Dispatch%20The%20tech%20giant%20is%20offering%20scientists%20up%20to%20100m%20in%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=387514&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1797684454407",
+    "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
+    "usedAt": "2026-12-21T16:15:33.501Z"
   }
 ]
