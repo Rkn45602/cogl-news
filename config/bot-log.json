@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-23T14:22:31.510Z",
+    "durationMs": 2907,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798035750841",
+        "category": "News",
+        "audience": "Global",
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798035750861",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798035750876",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Vegas’ NBA owners have 3 years to prep. Here’s why they will need every second",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20vegas%20nba%20owners%20have%203%20years%20to%20prep%20here%20s%20why%20they%20will%20need%20every%20second%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=996989&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798035750893",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798035750917",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1798035750929",
+        "category": "Health",
+        "audience": "Global",
+        "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798035750944",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20russian%20intelligence%20troops%20creep%20toward%20a%20city%20in%20the%20kremlin%20s%20sights%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=346789&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798035750957",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798035751328",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Destinations Turn Culinary Influence Into Travel Demand",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20destinations%20turn%20culinary%20influence%20into%20travel%20demand%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=805755&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798035751341",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Severe storm to cause major holiday disruption in the US",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1798035751356",
+        "category": "News",
+        "audience": "India",
+        "title": "Udhayanidhi Stalin expresses regret over double-entendre remark against CM Vijay, MLA Tharahai Cuthbert",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20udhayanidhi%20stalin%20expresses%20regret%20over%20double-entendre%20remark%20against%20cm%20vijay%20mla%20tharahai%20cuthbert%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=948470&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798035751369",
+        "category": "Politics",
+        "audience": "India",
+        "title": "In Lok Sabha, Priyanka raises Lakshadweep supply disruption, demands swift action",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/8hgirf/article71849471.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000171B.jpg"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798035751383",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Punjab wins men’s under-23 title",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/sport/6ff7td/article71849348.ece/alternates/LANDSCAPE_1200/Punjab.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1798035751396",
+        "category": "Business",
+        "audience": "India",
+        "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/t0wvxu/article71848615.ece/alternates/LANDSCAPE_1200/iStock-2242901870.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798035751410",
+        "category": "Technology",
+        "audience": "India",
+        "title": "‘Tech leaders’ 2027 priority: Funding AI with measurable returns and controls’",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/business/fdjl9g/article71848683.ece/alternates/LANDSCAPE_1200/Sandhya%20Arun.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1798035751423",
+        "category": "Health",
+        "audience": "India",
+        "title": "Death toll in Lampedusa migrant shipwreck rises to 21",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/39ajh7/article71849455.ece/alternates/LANDSCAPE_1200/AFP__20261218__E2XD8NQ__v1__HighRes__ItalyLampedusaMigrationShipwreck.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798035751438",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Hundreds of devotees witness car festival of Natarajar temple in Chidambaram",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/vydp1l/article71849481.ece/alternates/LANDSCAPE_1200/2786_23_12_2026_15_7_55_2_12PY23_NATARAJAR_TEMPLE_CAR_7.JPG"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798035751450",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/1cym09/article71848365.ece/alternates/LANDSCAPE_1200/explainer%20thumb.png"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798035751464",
+        "category": "Travel",
+        "audience": "India",
+        "title": "'Flight operations for all airlines hit': Airlines issue advisory amid dense fog in Delhi",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20flight%20operations%20for%20all%20airlines%20hit%20airlines%20issue%20advisory%20amid%20dense%20fog%20in%20delhi%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=212755&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798035751477",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Odisha Forest Staff Begins Indefinite Strike After Colleague Dies In Elephant Attack",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/uhs3fwhm1_odisha-forest-department-srrike_625x300_23_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-22T14:38:49.202Z",
     "durationMs": 5868,
     "articlesPublished": 20,
