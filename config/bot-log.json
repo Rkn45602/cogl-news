@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-24T14:23:32.327Z",
+    "durationMs": 5467,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798122211241",
+        "category": "News",
+        "audience": "Global",
+        "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20after%20great%20meeting%20with%20eisenkot%20trump%20tells%20axios%20iran%20strikes%20not%20urgent%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=280222&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798122211272",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Saudi defense minister arrives in China",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20saudi%20defense%20minister%20arrives%20in%20china%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=511835&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798122211296",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nfl%20week%2016%20christmas%20games%20preview%20picks%20predictions%20schedule%20betting%20odds%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=393143&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798122211323",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Why TV prices are beating inflation",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798122211343",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Astronauts head out for urgent spacewalk to replace failed cooling loop on space station",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20astronauts%20head%20out%20for%20urgent%20spacewalk%20to%20replace%20failed%20cooling%20loop%20on%20space%20station%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=601053&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1798122211365",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Mexican Author Arrested After His Vampire Horror Novel Allegedly Inspires Woman's Murder",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/anq6bvk0u_sergiojess-rodrguez_625x300_24_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798122211672",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Breaking bread, seeking forgiveness: UNESCO honors centuries-old Christmas Eve traditions",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20breaking%20bread%20seeking%20forgiveness%20unesco%20honors%20centuries-old%20christmas%20eve%20traditions%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=514666&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798122211692",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "iPhone 20 Pro: Three new features coming next year",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20iphone%2020%20pro%20three%20new%20features%20coming%20next%20year%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=172677&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798122211716",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "US Man Accidentally Flushes Wedding Ring Down Plane Toilet",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-11/ko277p27q_delta-flight-aborts-landing-as-earthquake-shakes-los-angeles-airport_625x300_29_November_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798122211736",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Final supermoon of 2026 lights up sky across Scotland",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3244/live/68fd1b20-ff84-11f1-9fa0-6d7365de9e4a.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1798122211758",
+        "category": "News",
+        "audience": "India",
+        "title": "Andhra Pradesh sets up Rare Earth Development Corporation to tap State’s coastal mineral resources",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/11ag9z/article71853415.ece/alternates/LANDSCAPE_1200/03Black.jpg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798122211778",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Congress calls decision to refer Banking Bill to House panel a minor victory",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/k7l9v3/article71852451.ece/alternates/LANDSCAPE_1200/ALL%20PARTY%20MEETING%20PARLIAMENT%2039.JPG"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798122211799",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Hazare Trophy: Mandal, Pradhan star as Chhattisgarh pips Delhi in a thriller",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/sport/uuxv0s/article71853166.ece/alternates/LANDSCAPE_1200/IMG_20261224_173439.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1798122211818",
+        "category": "Business",
+        "audience": "India",
+        "title": "Women MPs felicitate PM Modi at NDA meet for women's quota law, trade deals",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20women%20mps%20felicitate%20pm%20modi%20at%20nda%20meet%20for%20women%20s%20quota%20law%20trade%20deals%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=241970&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798122211844",
+        "category": "Technology",
+        "audience": "India",
+        "title": "How major smartphone brands weathered 2026 amid memory chip crunch",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG"
+      },
+      {
+        "id": "cogl-bot-india-health-1798122211865",
+        "category": "Health",
+        "audience": "India",
+        "title": "‘Aakasamlo Oka Tara’ movie review: Dulquer Salmaan, Satvika Veeravalli shine in a Telugu film about hope",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/s66f79/article71721356.ece/alternates/LANDSCAPE_1200/aakasamlo%20oka%20tara%202%20new.jpg"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798122212212",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Sarnath gets UNESCO World Heritage tag as India returns to Venice Biennale after seven years",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sarnath%20gets%20unesco%20world%20heritage%20tag%20as%20india%20returns%20to%20venice%20biennale%20after%20seven%20years%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=682910&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798122212233",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘King’ movie review: Shah Rukh Khan dazzles in a bloated action juggernaut",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/j5scan/article71852720.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20%E2%80%98King%E2%80%99"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798122212254",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Cabinet approves two Odisha railway projects worth Rs 11,220 crore: Ashwini Vaishnaw",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20cabinet%20approves%20two%20odisha%20railway%20projects%20worth%20rs%2011%20220%20crore%20ashwini%20vaishnaw%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=991480&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798122212275",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Why Gudalur tiger GFD-22 ended up in a cage in Vandalur",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/kitlw2/article71842772.ece/alternates/LANDSCAPE_1200/IMG_80725_28_7_2022_17_1_10_1_1LBJ54B6.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-23T14:22:31.510Z",
     "durationMs": 2907,
     "articlesPublished": 20,

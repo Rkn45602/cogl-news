@@ -5745,5 +5745,152 @@
     "articleId": "cogl-bot-global-technology-1797684454407",
     "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
     "usedAt": "2026-12-23T14:22:31.552Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20after%20great%20meeting%20with%20eisenkot%20trump%20tells%20axios%20iran%20strikes%20not%20urgent%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=280222&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-global-news-1798122211241",
+    "topic": "after \"great meeting\" with eisenkot, trump tells axios iran strikes \"not urgent\" news global news",
+    "usedAt": "2026-12-24T14:23:31.267Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20saudi%20defense%20minister%20arrives%20in%20china%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=511835&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-global-politics-1798122211272",
+    "topic": "saudi defense minister arrives in china politics global politics",
+    "usedAt": "2026-12-24T14:23:31.293Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nfl%20week%2016%20christmas%20games%20preview%20picks%20predictions%20schedule%20betting%20odds%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=393143&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1798122211296",
+    "topic": "nfl week 16, christmas games preview: picks, predictions, schedule, betting odds sport global sport",
+    "usedAt": "2026-12-24T14:23:31.320Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-business-1798122211323",
+    "topic": "why tv prices are beating inflation business global business",
+    "usedAt": "2026-12-24T14:23:31.340Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20astronauts%20head%20out%20for%20urgent%20spacewalk%20to%20replace%20failed%20cooling%20loop%20on%20space%20station%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=601053&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1798122211343",
+    "topic": "astronauts head out for urgent spacewalk to replace failed cooling loop on space station technology ",
+    "usedAt": "2026-12-24T14:23:31.362Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/anq6bvk0u_sergiojess-rodrguez_625x300_24_December_26.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-health-1798122211365",
+    "topic": "mexican author arrested after his vampire horror novel allegedly inspires woman's murder health glob",
+    "usedAt": "2026-12-24T14:23:31.382Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20breaking%20bread%20seeking%20forgiveness%20unesco%20honors%20centuries-old%20christmas%20eve%20traditions%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=514666&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1798122211672",
+    "topic": "breaking bread, seeking forgiveness: unesco honors centuries-old christmas eve traditions culture gl",
+    "usedAt": "2026-12-24T14:23:31.690Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20iphone%2020%20pro%20three%20new%20features%20coming%20next%20year%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=172677&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1798122211692",
+    "topic": "iphone 20 pro: three new features coming next year arts global arts",
+    "usedAt": "2026-12-24T14:23:31.711Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-11/ko277p27q_delta-flight-aborts-landing-as-earthquake-shakes-los-angeles-airport_625x300_29_November_26.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-travel-1798122211716",
+    "topic": "us man accidentally flushes wedding ring down plane toilet travel global travel",
+    "usedAt": "2026-12-24T14:23:31.733Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3244/live/68fd1b20-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-earth-1798122211736",
+    "topic": "final supermoon of 2026 lights up sky across scotland earth global earth",
+    "usedAt": "2026-12-24T14:23:31.755Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/11ag9z/article71853415.ece/alternates/LANDSCAPE_1200/03Black.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-news-1798122211758",
+    "topic": "andhra pradesh sets up rare earth development corporation to tap state’s coastal mineral resources n",
+    "usedAt": "2026-12-24T14:23:31.775Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/k7l9v3/article71852451.ece/alternates/LANDSCAPE_1200/ALL%20PARTY%20MEETING%20PARLIAMENT%2039.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-politics-1798122211778",
+    "topic": "congress calls decision to refer banking bill to house panel a minor victory politics india politics",
+    "usedAt": "2026-12-24T14:23:31.796Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/sport/uuxv0s/article71853166.ece/alternates/LANDSCAPE_1200/IMG_20261224_173439.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1798122211799",
+    "topic": "hazare trophy: mandal, pradhan star as chhattisgarh pips delhi in a thriller sport india sport",
+    "usedAt": "2026-12-24T14:23:31.816Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20women%20mps%20felicitate%20pm%20modi%20at%20nda%20meet%20for%20women%20s%20quota%20law%20trade%20deals%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=241970&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-india-business-1798122211818",
+    "topic": "women mps felicitate pm modi at nda meet for women's quota law, trade deals business india business",
+    "usedAt": "2026-12-24T14:23:31.838Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1798122211844",
+    "topic": "how major smartphone brands weathered 2026 amid memory chip crunch technology india technology",
+    "usedAt": "2026-12-24T14:23:31.861Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/s66f79/article71721356.ece/alternates/LANDSCAPE_1200/aakasamlo%20oka%20tara%202%20new.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1798122211865",
+    "topic": "‘aakasamlo oka tara’ movie review: dulquer salmaan, satvika veeravalli shine in a telugu film about ",
+    "usedAt": "2026-12-24T14:23:31.883Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sarnath%20gets%20unesco%20world%20heritage%20tag%20as%20india%20returns%20to%20venice%20biennale%20after%20seven%20years%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=682910&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-india-culture-1798122212212",
+    "topic": "sarnath gets unesco world heritage tag as india returns to venice biennale after seven years culture",
+    "usedAt": "2026-12-24T14:23:32.231Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/entertainment/movies/j5scan/article71852720.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20%E2%80%98King%E2%80%99",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1798122212233",
+    "topic": "‘king’ movie review: shah rukh khan dazzles in a bloated action juggernaut arts india arts",
+    "usedAt": "2026-12-24T14:23:32.251Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20cabinet%20approves%20two%20odisha%20railway%20projects%20worth%20rs%2011%20220%20crore%20ashwini%20vaishnaw%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=991480&model=flux",
+    "catalogId": "ai-editorial-travel",
+    "articleId": "cogl-bot-india-travel-1798122212254",
+    "topic": "cabinet approves two odisha railway projects worth rs 11,220 crore: ashwini vaishnaw travel india tr",
+    "usedAt": "2026-12-24T14:23:32.273Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/kitlw2/article71842772.ece/alternates/LANDSCAPE_1200/IMG_80725_28_7_2022_17_1_10_1_1LBJ54B6.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-earth-1798122212275",
+    "topic": "why gudalur tiger gfd-22 ended up in a cage in vandalur earth india earth",
+    "usedAt": "2026-12-24T14:23:32.293Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Anthropic%20unveils%20hundreds%20of%20potential%20biological%20AI%20discoveries%20Verified%20Wire%20Dispatch%20The%20tech%20giant%20is%20offering%20scientists%20up%20to%20100m%20in%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=878041&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1797684454407",
+    "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
+    "usedAt": "2026-12-24T14:23:32.365Z"
   }
 ]
