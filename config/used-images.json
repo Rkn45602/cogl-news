@@ -6046,5 +6046,173 @@
     "articleId": "cogl-bot-global-technology-1797684454407",
     "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
     "usedAt": "2026-12-25T14:19:08.665Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sudan%20says%20ethiopian%20aggression%20through%20rsf%20is%20a%20declaration%20of%20war%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=691763&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-global-news-1798292689784",
+    "topic": "sudan says ethiopian ‘aggression’ through rsf is a ‘declaration of war’ news global news",
+    "usedAt": "2026-12-26T13:44:49.807Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/3i8z4k92l_indonesia-turkey-s400_625x300_26_December_26.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-politics-1798292689812",
+    "topic": "indonesia rejects plans to buy russian-made s-400 from turkey politics global politics",
+    "usedAt": "2026-12-26T13:44:49.830Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20lebron%20and%20bronny%20james%20share%20court%20add%20to%20nba%20history%20with%20christmas%20day%20matchup%20-%20the%20athletic%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=754986&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1798292689833",
+    "topic": "lebron and bronny james share court, add to nba history with christmas day matchup - the athletic sp",
+    "usedAt": "2026-12-26T13:44:49.853Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-business-1798292689856",
+    "topic": "why tv prices are beating inflation business global business",
+    "usedAt": "2026-12-26T13:44:49.872Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-technology-1798292689876",
+    "topic": "christmas eve spacewalk crew encounters ‘repeated problems’ during urgent repair technology global t",
+    "usedAt": "2026-12-26T13:44:49.892Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/hdof7l9t7_bangladesh-border_625x300_26_December_26.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-health-1798292689894",
+    "topic": "\"not possible\": bangladesh pm's aide on sheikh hasina's plan to return home via border health global",
+    "usedAt": "2026-12-26T13:44:49.911Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20traditional%20music%20of%20the%20department%20of%20nari%20o%20cultural%20heritage%20of%20southern%20colombia%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=634332&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1798292690224",
+    "topic": "traditional music of the department of nariño: cultural heritage of southern colombia culture global",
+    "usedAt": "2026-12-26T13:44:50.240Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20francesca%20eastwood%20joins%20siblings%20in%20paying%20tribute%20to%20dad%20clint%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=431826&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1798292690454",
+    "topic": "francesca eastwood joins siblings in paying tribute to dad clint arts global arts",
+    "usedAt": "2026-12-26T13:44:50.470Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-travel-1798292690496",
+    "topic": "i'm spending christmas day on christmas island with 100 million crabs travel global travel",
+    "usedAt": "2026-12-26T13:44:50.515Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-earth-1798292690569",
+    "topic": "christmas eve spacewalk disrupted by 'finicky' connector on international space station earth global",
+    "usedAt": "2026-12-26T13:44:50.585Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/news/national/kerala/82kw4t/article71859157.ece/alternates/LANDSCAPE_1200/27tvk1-%20njeliyanparamba.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-news-1798292690589",
+    "topic": "additional plant to expedite processing of legacy waste at njeliyanparamba news india news",
+    "usedAt": "2026-12-26T13:44:50.604Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/g44t2yy4g_cm-kamal-yojana-pm-modi_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-politics-1798292690607",
+    "topic": "\"an important message\": pm modi thanks chandigarh after civic body polls politics india politics",
+    "usedAt": "2026-12-26T13:44:50.624Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20thousands%20protest%20in%20bangladesh%20as%20ousted%20pm%20hasina%20plans%20monday%20return%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=787385&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-india-sport-1798292690627",
+    "topic": "thousands protest in bangladesh as ousted pm hasina plans monday return sport india sport",
+    "usedAt": "2026-12-26T13:44:50.643Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/b50fwr/article71852872.ece/alternates/LANDSCAPE_1200/BSE-NSE.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-business-1798292690647",
+    "topic": "markets snap second-day slide amid sharp fall in crude oil prices; sensex up 134 points business ind",
+    "usedAt": "2026-12-26T13:44:50.663Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/education/45ocrm/article71692854.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-12%20133639.png",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1798292690665",
+    "topic": "now agentic ai can perform complex lab research, and maybe cheaper too technology india technology",
+    "usedAt": "2026-12-26T13:44:50.682Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20u%20s%20national%20arrested%20in%20visa%20case%20escapes%20t%20n%20police%20custody%20nabbed%20in%20cuddalore%20district%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=139423&model=flux",
+    "catalogId": "ai-editorial-health",
+    "articleId": "cogl-bot-india-health-1798292690684",
+    "topic": "u.s. national arrested in visa case escapes t.n. police custody, nabbed in cuddalore district health",
+    "usedAt": "2026-12-26T13:44:50.700Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/life-and-style/nb433v/article71858321.ece/alternates/LANDSCAPE_1200/Independent%20paintings%20conservator%20Sophie%20Reddington%20and%20Radek%20Chocha%20working%20on%20a%205m-wide%20copy%20of%20a%20painting%20inside%20the%20Ajanta%20%C2%A9%20David%20Parry%203.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-culture-1798292690704",
+    "topic": "column | a lotus blooms at the v&a culture india culture",
+    "usedAt": "2026-12-26T13:44:50.719Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/g9joyf/article71848659.ece/alternates/LANDSCAPE_1200/2501_21_12_2026_20_49_47_3_UDUPA_1.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1798292690721",
+    "topic": "dancer sandhya udupa unveils the unseen face of kaikeyi arts india arts",
+    "usedAt": "2026-12-26T13:44:50.738Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/el3n5t/article71858934.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%204.08.32%20PM.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-travel-1798292690740",
+    "topic": "nine killed in avalanches, rockfall in kashmir, ladakh travel india travel",
+    "usedAt": "2026-12-26T13:44:50.756Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/xch8w3/article71856867.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%2015.01.33.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-earth-1798292690760",
+    "topic": "despite nest protection, trawlers and unused teds endanger olive ridleys off andhra pradesh coast ea",
+    "usedAt": "2026-12-26T13:44:50.775Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Why%20TV%20prices%20are%20beating%20inflation%20Verified%20Wire%20Dispatch%20When%20most%20things%20are%20getting%20more%20expensive%20televisions%20have%20become%20better%20value%20%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=821840&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-global-business-1798208347811",
+    "topic": "why tv prices are beating inflation — verified wire dispatch when most things are getting more expen",
+    "usedAt": "2026-12-26T13:44:50.882Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Christmas%20Eve%20spacewalk%20crew%20encounters%20repeated%20problems%20during%20urgent%20repair%20The%20spacewalk%20meant%20to%20replace%20a%20faulty%20pump%20on%20the%20Internati%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=806334&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1798208347835",
+    "topic": "christmas eve spacewalk crew encounters ‘repeated problems’ during urgent repair the spacewalk meant",
+    "usedAt": "2026-12-26T13:44:50.904Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Christmas%20Eve%20spacewalk%20disrupted%20by%20finicky%20connector%20on%20International%20Space%20Station%20Two%20astronauts%20floated%20outside%20for%20the%20urgent%20mission%20%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=304398&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-global-earth-1798208348322",
+    "topic": "christmas eve spacewalk disrupted by 'finicky' connector on international space station two astronau",
+    "usedAt": "2026-12-26T13:44:50.930Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Anthropic%20unveils%20hundreds%20of%20potential%20biological%20AI%20discoveries%20Verified%20Wire%20Dispatch%20The%20tech%20giant%20is%20offering%20scientists%20up%20to%20100m%20in%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=190632&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1797684454407",
+    "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
+    "usedAt": "2026-12-26T13:44:50.960Z"
   }
 ]

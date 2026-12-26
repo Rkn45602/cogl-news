@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-26T13:44:50.847Z",
+    "durationMs": 4082,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798292689784",
+        "category": "News",
+        "audience": "Global",
+        "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20sudan%20says%20ethiopian%20aggression%20through%20rsf%20is%20a%20declaration%20of%20war%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=691763&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798292689812",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Indonesia Rejects Plans To Buy Russian-Made S-400 From Turkey",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/3i8z4k92l_indonesia-turkey-s400_625x300_26_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798292689833",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "LeBron and Bronny James share court, add to NBA history with Christmas Day matchup - The Athletic",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20lebron%20and%20bronny%20james%20share%20court%20add%20to%20nba%20history%20with%20christmas%20day%20matchup%20-%20the%20athletic%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=754986&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798292689856",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Why TV prices are beating inflation — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798292689876",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1798292689894",
+        "category": "Health",
+        "audience": "Global",
+        "title": "\"Not Possible\": Bangladesh PM's Aide On Sheikh Hasina's Plan To Return Home Via Border",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/hdof7l9t7_bangladesh-border_625x300_26_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798292690224",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Traditional Music of the Department of Nariño: Cultural Heritage of Southern Colombia",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20traditional%20music%20of%20the%20department%20of%20nari%20o%20cultural%20heritage%20of%20southern%20colombia%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=634332&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798292690454",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20francesca%20eastwood%20joins%20siblings%20in%20paying%20tribute%20to%20dad%20clint%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=431826&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798292690496",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798292690569",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1798292690589",
+        "category": "News",
+        "audience": "India",
+        "title": "Additional plant to expedite processing of legacy waste at Njeliyanparamba",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/kerala/82kw4t/article71859157.ece/alternates/LANDSCAPE_1200/27tvk1-%20njeliyanparamba.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798292690607",
+        "category": "Politics",
+        "audience": "India",
+        "title": "\"An Important Message\": PM Modi Thanks Chandigarh After Civic Body Polls",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/g44t2yy4g_cm-kamal-yojana-pm-modi_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798292690627",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20thousands%20protest%20in%20bangladesh%20as%20ousted%20pm%20hasina%20plans%20monday%20return%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=787385&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1798292690647",
+        "category": "Business",
+        "audience": "India",
+        "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points — National Intelligence Briefing",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/b50fwr/article71852872.ece/alternates/LANDSCAPE_1200/BSE-NSE.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798292690665",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/education/45ocrm/article71692854.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-12%20133639.png"
+      },
+      {
+        "id": "cogl-bot-india-health-1798292690684",
+        "category": "Health",
+        "audience": "India",
+        "title": "U.S. national arrested in visa case escapes T.N. police custody, nabbed in Cuddalore district",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20u%20s%20national%20arrested%20in%20visa%20case%20escapes%20t%20n%20police%20custody%20nabbed%20in%20cuddalore%20district%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=139423&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798292690704",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Column | A lotus blooms at the V&A",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/life-and-style/nb433v/article71858321.ece/alternates/LANDSCAPE_1200/Independent%20paintings%20conservator%20Sophie%20Reddington%20and%20Radek%20Chocha%20working%20on%20a%205m-wide%20copy%20of%20a%20painting%20inside%20the%20Ajanta%20%C2%A9%20David%20Parry%203.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798292690721",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Dancer Sandhya Udupa unveils the unseen face of Kaikeyi",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/g9joyf/article71848659.ece/alternates/LANDSCAPE_1200/2501_21_12_2026_20_49_47_3_UDUPA_1.JPG"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798292690740",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Nine killed in avalanches, rockfall in Kashmir, Ladakh",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/el3n5t/article71858934.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%204.08.32%20PM.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798292690760",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Despite nest protection, trawlers and unused TEDs endanger olive ridleys off Andhra Pradesh coast",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/xch8w3/article71856867.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%2015.01.33.jpeg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-25T14:19:08.593Z",
     "durationMs": 3181,
     "articlesPublished": 20,
