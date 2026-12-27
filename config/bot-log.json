@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-27T13:59:37.173Z",
+    "durationMs": 4581,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798379976374",
+        "category": "News",
+        "audience": "Global",
+        "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20israeli%20military%20says%20it%20will%20strike%20hezbollah%20in%20bekaa%20after%20killing%20group%20s%20commander%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=704207&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798379976395",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20eisenkot%20vows%20a%20firm%20hand%20after%20violent%20anti-government%20protests%20and%20other%20mideast%20news%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=992801&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798379976414",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20perine%20s%20strong%20running%20gives%20afc%20north-leading%20bengals%20boost%20in%20crucial%2041-23%20victory%20over%20colts%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=145886&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798379976432",
+        "category": "Business",
+        "audience": "Global",
+        "title": "In Yemen, an Ancient Port City Girds for War",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20in%20yemen%20an%20ancient%20port%20city%20girds%20for%20war%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=638394&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798379976448",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1798379976462",
+        "category": "Health",
+        "audience": "Global",
+        "title": "What Is Powassan Virus? Rare Tick-Borne Disease Kills 23-Year-Old Man In US",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/g7uv5p798_tick_625x300_27_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798379976811",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "The Los Angeles County Sheriff’s Department wishes a Happy Kwanzaa to all who celebrate! From December 26 through January 1, Kwanzaa honors African American culture, heritage, and traditions through seven guiding principles: Unity, Self-Determination, Collective Work and Responsibility, Cooperative Economics, Purpose, Creativity, and Faith. May these seven principles inspire us to strengthen our communities, celebrate our diversity, and foster meaningful connections throughout Los Angeles County. Wishing you and your loved ones a joyful and meaningful Kwanzaa.",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20los%20angeles%20county%20sheriff%20s%20department%20wishes%20a%20happy%20kwanzaa%20to%20all%20who%20celebrate%20from%20december%2026%20through%20january%201%20kwanzaa%20honors%20af%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=657470&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798379976961",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20j%20k%20rowling%20s%20family%20gives%20hbo%20s%20harry%20potter%20series%20a%2010%2010%20this%20time%20we%20did%20it%20right%20calls%20snape%20actor%20paapa%20essiedu%20phenomenal%20arts%20globa%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=994522&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798379976975",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Kim Jong Un Cheers As Daughter Skis Down Snowy Slopes At Opening Ceremony Of New Resort",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/ohwnmiuco_kim-jong-un_625x300_27_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798379976990",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20overreactions%20from%20nfl%20christmas%20eve%20christmas%20day%20games%20it%20s%20now%20or%20never%20for%20josh%20allen%20and%20the%20bills%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=942495&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1798379977005",
+        "category": "News",
+        "audience": "India",
+        "title": "MCC to launch e-Khata drive from January 2",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/6op0mu/article71862189.ece/alternates/LANDSCAPE_1200/5964_22_2_2026_18_58_51_1_MYSORECITYCORPORATION.JPG"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798379977019",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Ahead of Parliament debate, govt records reveal gaps in tribal welfare, recognition of forest rights",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20ahead%20of%20parliament%20debate%20govt%20records%20reveal%20gaps%20in%20tribal%20welfare%20recognition%20of%20forest%20rights%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=565593&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798379977034",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/4cnknujad_sheikh-hasina_625x300_27_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-business-1798379977049",
+        "category": "Business",
+        "audience": "India",
+        "title": "Congress works on ‘mantra to oppose everything’, people won’t bring it to power in 30 years: Amit Shah",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/pelvam/article71861877.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-27%20180302.png"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798379977062",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Health Wrap Episode 65 looks back at 2026’s major health developments, advances and challenges",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/snhw6l/article71861357.ece/alternates/LANDSCAPE_1200/iStock-155099359.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1798379977077",
+        "category": "Health",
+        "audience": "India",
+        "title": "Anahita and Apoorva are finding their place in the Carnatic music firmament",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/dga6zs/article71858588.ece/alternates/LANDSCAPE_1200/DSC_7178.JPG"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798379977093",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Vivek Ramaswamy returns to Kashi after a decade, attends Ganga Aarti with wife, signs off with ‘Hari...",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20vivek%20ramaswamy%20returns%20to%20kashi%20after%20a%20decade%20attends%20ganga%20aarti%20with%20wife%20signs%20off%20with%20hari%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=281030&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798379977107",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘The Apothecary Diaries’ Season 3 Cour 1 review: In fine fettle, and still a cut above the court",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/lgbyx9/article71861717.ece/alternates/LANDSCAPE_1200/HaFezHRXYAApMGN.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798379977122",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20srinagar%20receives%20nearly%2030%20cm%20of%20snow%20in%20a%20single%20day%20highest%20in%20over%2010%20years%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=950031&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798379977138",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Which are India’s earthworms? Lack of DNA data leaves them unmapped",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/sci-tech/science/vlkfqt/article71852228.ece/alternates/LANDSCAPE_1200/Image%202.JPG"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-26T13:44:50.847Z",
     "durationMs": 4082,
     "articlesPublished": 20,
@@ -15334,163 +15698,6 @@
         ],
         "source": "Coalition Joint Forces Command (CJFC) Press Bureau",
         "proofCount": 2
-      }
-    ]
-  },
-  {
-    "runAt": "2026-11-11T13:55:41.209Z",
-    "durationMs": 2626,
-    "articlesPublished": 10,
-    "headlines": [
-      {
-        "id": "cogl-bot-1794405341202-1",
-        "category": "News",
-        "title": "US to seek Putin’s ‘blessing’ for Europe to join Ukraine talks",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "POLITICO.eu"
-      },
-      {
-        "id": "cogl-bot-1794405341203-2",
-        "category": "News",
-        "title": "Pope Returns to Peru, Where Evangelicals Challenge Catholic Dominance",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "The New York Times"
-      },
-      {
-        "id": "cogl-bot-1794405341203-3",
-        "category": "News",
-        "title": "Iran War Updates: Iran vows not to part with \"single particle of enriched nuclear material\" as standoff continues",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "CBS News"
-      },
-      {
-        "id": "cogl-bot-1794405341203-4",
-        "category": "News",
-        "title": "Italy evacuates hundreds of schools after receiving email bomb threats",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "France 24"
-      },
-      {
-        "id": "cogl-bot-1794405341203-5",
-        "category": "Politics",
-        "title": "Spain: Housing crisis prompts first general strike in 14 years",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "DW.com"
-      },
-      {
-        "id": "cogl-bot-1794405341203-6",
-        "category": "News",
-        "title": "Four grizzly bears killed in Canada after fatal attack on mum and daughter",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "BBC"
-      },
-      {
-        "id": "cogl-bot-1794405341204-7",
-        "category": "Business",
-        "title": "Lebanon Faces Economic ‘Catastrophe’ After War and Years of Mismanagement",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#BusinessNews",
-          "#Economy",
-          "#GlobalFinance"
-        ],
-        "source": "The New York Times"
-      },
-      {
-        "id": "cogl-bot-1794405341204-8",
-        "category": "Politics",
-        "title": "Netanyahu fights to stay relevant as Israel’s opposition closes in",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "Al Jazeera"
-      },
-      {
-        "id": "cogl-bot-1794405341204-9",
-        "category": "Technology",
-        "title": "400 Mawozo: Headquarters of Haitian gang destroyed, El Salvador's president says",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Technology",
-          "#TechNews",
-          "#Innovation"
-        ],
-        "source": "BBC"
-      },
-      {
-        "id": "cogl-bot-1794405341204-10",
-        "category": "News",
-        "title": "Russell Brand's Ex-Girlfriend Jemima Goldsmith Accuses Him of 'Violence, Coercive Control, and Abuse'",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "Rolling Stone"
       }
     ]
   }
