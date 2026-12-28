@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-28T17:16:24.012Z",
+    "durationMs": 4689,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798478182984",
+        "category": "News",
+        "audience": "Global",
+        "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20caricom%20offers%20to%20mediate%20between%20cuba%20and%20the%20us%20amid%20rising%20tensions%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=733862&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798478183005",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798478183022",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "4 keys stats previewing Lions defense vs. Giants offense",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%204%20keys%20stats%20previewing%20lions%20defense%20vs%20giants%20offense%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=545107&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798478183037",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Historic Paris BHV department store closes after 170 years",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798478183052",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "Video Astronauts perform emergency spacewalk - ABC News",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20video%20astronauts%20perform%20emergency%20spacewalk%20-%20abc%20news%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=882470&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1798478183066",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Elizabeth Holmes has a new legal team",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20elizabeth%20holmes%20has%20a%20new%20legal%20team%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=836432&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798478183458",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Xicheng's heritage goes from tradition to trend",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20xicheng%20s%20heritage%20goes%20from%20tradition%20to%20trend%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=690922&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798478183811",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "International Venice Biennale Unveils Monumental Architectural Pavilions Celebrating Living Earth & Sustainable Design — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20biennale%20contemporary%20art%20sculpture%20architectural%20design%20museum%20exhibition%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=629908&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798478183825",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798478183838",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "US northeast braces for another powerful winter storm",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1798478183852",
+        "category": "News",
+        "audience": "India",
+        "title": "Extreme snowfall kills at least nine in Kashmir region",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20extreme%20snowfall%20kills%20at%20least%20nine%20in%20kashmir%20region%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=604435&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798478183866",
+        "category": "Politics",
+        "audience": "India",
+        "title": "U.S. launches military strike on Cuba, warns against retaliation",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/g71yi7/article71864346.ece/alternates/LANDSCAPE_1200/2026-12-28T041905Z_1954565629_RC2MEPASI87V_RTRMADP_3_USA-TRUMP-TAIWAN.JPG"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798478183879",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Manpreet Singh eyes strong comeback in HIL, sets sights on LA Olympics",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/dqh0dz/article71864807.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2021.29.20%20SAT.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-business-1798478183893",
+        "category": "Business",
+        "audience": "India",
+        "title": "Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/gh072i/article71864872.ece/alternates/LANDSCAPE_1200/iStock-2003934964.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798478183909",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ji4bn0/article71865454.ece/alternates/LANDSCAPE_1200/20261228632L.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1798478183922",
+        "category": "Health",
+        "audience": "India",
+        "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/tkcmzn/article71866316.ece/alternates/LANDSCAPE_1200/2026-12-26T141604Z_1530183609_RC2NFPALHWFM_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798478183936",
+        "category": "Culture",
+        "audience": "India",
+        "title": "\"Kabristans Will Go To Pakistan\": Yogi Adityanath Attacks Samajwadi Party",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/anmec92xm_yogi-adityanath_625x300_13_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798478183951",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Mylai Karthikeyan’s nagaswaram shines in an experimental musical setting",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/music/ot7cvv/article71865348.ece/alternates/LANDSCAPE_1200/01fr_Mylai%20Karthikeyan%20at%20Madhuradhwani.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798478183964",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/blecgy/article71866265.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000584A.jpg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798478183978",
+        "category": "Earth",
+        "audience": "India",
+        "title": "New species discovered in India in 2026 | Green Humour by Rohan Chakravarty",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/society/wttyhc/article71855706.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-25T110846.338.png"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-27T13:59:37.173Z",
     "durationMs": 4581,
     "articlesPublished": 20,
@@ -15642,62 +16006,6 @@
         ],
         "source": "BBC",
         "proofCount": 1
-      }
-    ]
-  },
-  {
-    "runAt": "2026-11-11T14:24:28.213Z",
-    "durationMs": 9,
-    "articlesPublished": 3,
-    "targetCount": 3,
-    "headlines": [
-      {
-        "id": "cogl-investigative-1794407068205-1",
-        "category": "Politics",
-        "title": "Russia and Ukraine Reach Abu Dhabi Prisoner Exchange Agreement in U.S.-Mediated Peace Framework",
-        "hashtags": [
-          "#WorldNews",
-          "#RussiaUkraine",
-          "#PeaceTalks",
-          "#Diplomacy",
-          "#BreakingNews",
-          "#COGLNews",
-          "#FactChecked"
-        ],
-        "source": "UAE Ministry of Foreign Affairs & Mediation Mission",
-        "proofCount": 2
-      },
-      {
-        "id": "cogl-investigative-1794407068206-2",
-        "category": "Earth",
-        "title": "COP31 Climate Summit in Antalya: WMO Unveils Landmark 2026 Multi-Hazard Early Warning Systems Report",
-        "hashtags": [
-          "#COP31",
-          "#ClimateAction",
-          "#EarthNews",
-          "#WMOReport",
-          "#Sustainability",
-          "#COGLNews",
-          "#VerifiedTruth"
-        ],
-        "source": "World Meteorological Organization (WMO) & UNDRR",
-        "proofCount": 2
-      },
-      {
-        "id": "cogl-investigative-1794407068206-3",
-        "category": "News",
-        "title": "Riyadh Air Defense Systems Intercept Three Cruise Missiles Directed Toward Metropolitan Perimeter",
-        "hashtags": [
-          "#BreakingNews",
-          "#MiddleEast",
-          "#DefenseNews",
-          "#Riyadh",
-          "#SecurityAlert",
-          "#COGLNews",
-          "#FactChecked"
-        ],
-        "source": "Coalition Joint Forces Command (CJFC) Press Bureau",
-        "proofCount": 2
       }
     ]
   }
