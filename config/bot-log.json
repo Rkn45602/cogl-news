@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-29T15:27:46.431Z",
+    "durationMs": 2919,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798558065834",
+        "category": "News",
+        "audience": "Global",
+        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798558065865",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Serbia's student-led movement declares victory in presidential election — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798558065893",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg"
+      },
+      {
+        "id": "cogl-bot-global-business-1798558065918",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Historic Paris BHV department store closes after 170 years — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798558065942",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20we%20made%20some%20big%20predictions%20for%202026%20in%20spaceflight%20how%20did%20we%20do%20technology%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=448905&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-health-1798558065967",
+        "category": "Health",
+        "audience": "Global",
+        "title": "NFL Week 17 power rankings: A new No. 1 as Jets soar and we pick an MVP for each team - The Athletic",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20nfl%20week%2017%20power%20rankings%20a%20new%20no%201%20as%20jets%20soar%20and%20we%20pick%20an%20mvp%20for%20each%20team%20-%20the%20athletic%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=397817&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798558065989",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798558066088",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "David Ellison Praises 'Harry Potter's' Record-Breaking HBO Premiere",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20david%20ellison%20praises%20harry%20potter%20s%20record-breaking%20hbo%20premiere%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=505041&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798558066111",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798558066138",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "US northeast braces for another powerful winter storm — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1798558066160",
+        "category": "News",
+        "audience": "India",
+        "title": "Telangana High Court orders Kamareddy SP to provide CCTV footage of his office over illegal detention of advocate",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20telangana%20high%20court%20orders%20kamareddy%20sp%20to%20provide%20cctv%20footage%20of%20his%20office%20over%20illegal%20detention%20of%20advocate%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=717859&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798558066185",
+        "category": "Politics",
+        "audience": "India",
+        "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20what%20did%20sheikh%20hasina%20achieve%20by%20a%20failed%20attempt%20to%20return%20to%20bangladesh%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=149832&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798558066210",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Hazare Trophy: Mumbai takes group B top spot after squeaking past Haryana by six runs",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/obzp2r/article71869432.ece/alternates/LANDSCAPE_1200/_DSC0080.JPG"
+      },
+      {
+        "id": "cogl-bot-india-business-1798558066232",
+        "category": "Business",
+        "audience": "India",
+        "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/m9ps5i/article71868278.ece/alternates/LANDSCAPE_1200/RBI-brings-riskG9IGVGUPI.6.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798558066255",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Ojanvu unveils cloud-accessible, room-temperature quantum computer, seeks $2 million funding",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/business/f9em3d/article71868696.ece/alternates/LANDSCAPE_1200/Ojanvu%20Quantum%20Photonics%20Lab.png"
+      },
+      {
+        "id": "cogl-bot-india-health-1798558066279",
+        "category": "Health",
+        "audience": "India",
+        "title": "‘Constantly harassed’: Punjab woman doctor dies of gunshot, doctor husband booked for abetting suicide",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20constantly%20harassed%20punjab%20woman%20doctor%20dies%20of%20gunshot%20doctor%20husband%20booked%20for%20abetting%20suicide%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=729797&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798558066302",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Shruthi Shankar Kumar sets high expectations with her aesthetic recital",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/i1x7kc/article71868083.ece/alternates/LANDSCAPE_1200/Shruthi%20Shankar%20Kumar.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798558066325",
+        "category": "Arts",
+        "audience": "India",
+        "title": "What gives the veena its distinctive tone?",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/music/1um92n/article71868095.ece/alternates/LANDSCAPE_1200/01fr_Shobana%20Swaminathan%201.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798558066349",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Drass avalanche: Two pulled out alive after 4 days trapped in snow",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20drass%20avalanche%20two%20pulled%20out%20alive%20after%204%20days%20trapped%20in%20snow%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=867584&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798558066373",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Weathering the 2026 storm: Gold and silver’s contrasting journey",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/cnsfat/article71867704.ece/alternates/LANDSCAPE_1200/iStock-2253483135.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-28T17:16:24.012Z",
     "durationMs": 4689,
     "articlesPublished": 20,
@@ -15950,62 +16314,6 @@
         ],
         "source": "Coalition Joint Forces Command (CJFC) Press Bureau",
         "proofCount": 2
-      }
-    ]
-  },
-  {
-    "runAt": "2026-11-11T14:30:36.629Z",
-    "durationMs": 2901,
-    "articlesPublished": 3,
-    "targetCount": 3,
-    "headlines": [
-      {
-        "id": "cogl-bot-1794407436620-1",
-        "category": "News",
-        "title": "US to seek Putin’s ‘blessing’ for Europe to join Ukraine talks",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "POLITICO.eu",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794407436622-6",
-        "category": "News",
-        "title": "Wave of hoax bomb threats sent to schools in UK, Ireland and Italy",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "France 24",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794407436623-10",
-        "category": "Politics",
-        "title": "Egyptian journalist's retrial adjourned as UN warns of 'assaults on press freedom'",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "BBC",
-        "proofCount": 1
       }
     ]
   }
