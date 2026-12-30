@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-30T14:43:12.070Z",
+    "durationMs": 3428,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798641791140",
+        "category": "News",
+        "audience": "Global",
+        "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20massive%20prisoner%20swap%20begins%20as%20russia%20batters%20ukraine%20ahead%20of%20holiday%20truce%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=492235&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798641791176",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20trump%20vows%20free%20cuba%20as%20he%20defends%20attack%20at%20summit%20of%20latin%20american%20allies%20politics%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=505368&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798641791207",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Cooper Flagg breakout continues with historic 39-point triple-double, but sustains late arm injury",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20cooper%20flagg%20breakout%20continues%20with%20historic%2039-point%20triple-double%20but%20sustains%20late%20arm%20injury%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=263494&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798641791239",
+        "category": "Business",
+        "audience": "Global",
+        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20how%20megaspeed%20became%20a%20conduit%20for%20nvidia%20chips%20to%20china%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=382213&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798641791267",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "VR glasses, new Xbox and 116-inch TVs",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1798641791293",
+        "category": "Health",
+        "audience": "Global",
+        "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20uae%20orders%20trial%20of%20flydubai%20co-pilot%20for%20attempted%20murder%20and%20hijacking%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=851865&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798641791644",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Türkiye unveils encyclopedia documenting Alevi-Bektashi tradition | Daily Sabah",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20t%20rkiye%20unveils%20encyclopedia%20documenting%20alevi-bektashi%20tradition%20daily%20sabah%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=798808&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798641791673",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "New Dune film to be released in China despite cancellation of premiere",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798641791700",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Passenger Hospitalised With Burns After Charging Device Catches Fire On United Flight",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/yjpc0v0be_united-airlines_625x300_30_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798641791728",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "US northeast braces for another powerful winter storm — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg"
+      },
+      {
+        "id": "cogl-bot-india-news-1798641791756",
+        "category": "News",
+        "audience": "India",
+        "title": "₹9,000 crore Rythu Bharosa assistance for 71 lakh Telangana farmers on February 8: CM Revanth",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/3hdu14/article71872775.ece/alternates/LANDSCAPE_1200/14HyNearby1_G04GL6GUBVNQ.3.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798641791783",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Winter Session of Parliament ends; Lok Sabha records over 141% productivity",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20winter%20session%20of%20parliament%20ends%20lok%20sabha%20records%20over%20141%20productivity%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=176316&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798641791811",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Mysuru races for Wednesday cancelled",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20mysuru%20races%20for%20wednesday%20cancelled%20sport%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=433213&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-business-1798641791839",
+        "category": "Business",
+        "audience": "India",
+        "title": "To close EU deal, Government proposes stricter law to prevent imitation of goods",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20to%20close%20eu%20deal%20government%20proposes%20stricter%20law%20to%20prevent%20imitation%20of%20goods%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=986280&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798641791866",
+        "category": "Technology",
+        "audience": "India",
+        "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/bdr3fm/article71872360.ece/alternates/LANDSCAPE_1200/20261230127L.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1798641791898",
+        "category": "Health",
+        "audience": "India",
+        "title": "Keralam govt. to revoke regularisation of T.V. Prashanth who accused Kannur ADM Naveen Babu of bribery",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20keralam%20govt%20to%20revoke%20regularisation%20of%20t%20v%20prashanth%20who%20accused%20kannur%20adm%20naveen%20babu%20of%20bribery%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=452350&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798641791926",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Vivek Sadasivam’s Kambhoji alapana showcases his musical strengths",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/grb6uc/article71872937.ece/alternates/LANDSCAPE_1200/Vivek_Sadasivam_22.jpg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798641791954",
+        "category": "Arts",
+        "audience": "India",
+        "title": "NCP (SP) chief Sharad Pawar’s official biopic announced; Supriya Sule unveils first look",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/cyfrc2/article71872220.ece/alternates/LANDSCAPE_1200/HaxA_idbYAAVfvJ.jpg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798641791981",
+        "category": "Travel",
+        "audience": "India",
+        "title": "MP seeks funds for Kovvur-Bhadrachalam railway line project in 2027-28 budget",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/vymihf/article71873337.ece/alternates/LANDSCAPE_1200/BJP-MP-PurandesG4HGVQ3T1.3.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798641792010",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Mallikarjun Kharge's 'Hinduism Doesn't Respect Women' Remark Triggers Row, BJP Slams",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20mallikarjun%20kharge%20s%20hinduism%20doesn%20t%20respect%20women%20remark%20triggers%20row%20bjp%20slams%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=695254&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-29T15:27:46.431Z",
     "durationMs": 2919,
     "articlesPublished": 20,
@@ -16258,62 +16622,6 @@
         ],
         "source": "Al Jazeera",
         "proofCount": 1
-      }
-    ]
-  },
-  {
-    "runAt": "2026-11-11T14:32:16.299Z",
-    "durationMs": 1450,
-    "articlesPublished": 3,
-    "targetCount": 3,
-    "headlines": [
-      {
-        "id": "cogl-investigative-today-1",
-        "category": "Politics",
-        "title": "Russia and Ukraine Reach Abu Dhabi Prisoner Exchange Agreement in U.S.-Mediated Peace Framework",
-        "hashtags": [
-          "#WorldNews",
-          "#RussiaUkraine",
-          "#PeaceTalks",
-          "#Diplomacy",
-          "#BreakingNews",
-          "#COGLNews",
-          "#FactChecked"
-        ],
-        "source": "UAE Ministry of Foreign Affairs & Mediation Mission",
-        "proofCount": 2
-      },
-      {
-        "id": "cogl-investigative-today-2",
-        "category": "Earth",
-        "title": "COP31 Climate Summit in Antalya: WMO Unveils Landmark 2026 Multi-Hazard Early Warning Systems Report",
-        "hashtags": [
-          "#COP31",
-          "#ClimateAction",
-          "#EarthNews",
-          "#WMOReport",
-          "#Sustainability",
-          "#COGLNews",
-          "#VerifiedTruth"
-        ],
-        "source": "World Meteorological Organization (WMO) & UNDRR",
-        "proofCount": 2
-      },
-      {
-        "id": "cogl-investigative-today-3",
-        "category": "News",
-        "title": "Riyadh Air Defense Systems Intercept Three Cruise Missiles Directed Toward Metropolitan Perimeter",
-        "hashtags": [
-          "#BreakingNews",
-          "#MiddleEast",
-          "#DefenseNews",
-          "#Riyadh",
-          "#SecurityAlert",
-          "#COGLNews",
-          "#FactChecked"
-        ],
-        "source": "Coalition Joint Forces Command (CJFC) Press Bureau",
-        "proofCount": 2
       }
     ]
   }
