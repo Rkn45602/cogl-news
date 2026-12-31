@@ -6844,5 +6844,159 @@
     "articleId": "cogl-bot-global-technology-1797684454407",
     "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
     "usedAt": "2026-12-30T14:43:12.153Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20at%20least%2023%20killed%20after%20tourist%20bus%20plunges%20off%20cliff%20in%20turkey%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=883352&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-global-news-1798728877300",
+    "topic": "at least 23 killed after tourist bus plunges off cliff in turkey news global news",
+    "usedAt": "2026-12-31T14:54:37.326Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-politics-1798728877329",
+    "topic": "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes politics global po",
+    "usedAt": "2026-12-31T14:54:37.353Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20shatel%20opportunity%20knocks%20for%20nebraska%20which%20drew%20a%20better%20bowl%20tougher%20foe%20than%20its%20record%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=600189&model=flux",
+    "catalogId": "ai-editorial-sport",
+    "articleId": "cogl-bot-global-sport-1798728877356",
+    "topic": "shatel: opportunity knocks for nebraska, which drew a better bowl, tougher foe than its record sport",
+    "usedAt": "2026-12-31T14:54:37.378Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20kering%20ceo%20apologizes%20for%20saying%20gucci%20s%20biggest%20spenders%20were%20milked%20like%20cows%20-%20abc%20news%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=992244&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-global-business-1798728877380",
+    "topic": "kering ceo apologizes for saying gucci’s biggest spenders were milked ‘like cows’ - abc news busines",
+    "usedAt": "2026-12-31T14:54:37.398Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-technology-1798728877401",
+    "topic": "vr glasses, new xbox and 116-inch tvs technology global technology",
+    "usedAt": "2026-12-31T14:54:37.419Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/pwiyyudkh_mongolias-highest-buddhist-leader_625x300_31_December_26.jpeg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-health-1798728877422",
+    "topic": "11-year-old us-born boy becomes mongolia's top buddhist leader health global health",
+    "usedAt": "2026-12-31T14:54:37.441Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20taste%20china%20discover%20world%20heritage%20mount%20huangshan%20takes%20center%20stage%20in%20manhattan%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=587280&model=flux",
+    "catalogId": "ai-editorial-culture",
+    "articleId": "cogl-bot-global-culture-1798728877697",
+    "topic": "taste china, discover world heritage: mount huangshan takes center stage in manhattan culture global",
+    "usedAt": "2026-12-31T14:54:37.716Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20clint%20eastwood%20s%20ex-wife%20dina%20ruiz%20and%20long-lost%20daughter%20pay%20tribute%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=349778&model=flux",
+    "catalogId": "ai-editorial-arts",
+    "articleId": "cogl-bot-global-arts-1798728877799",
+    "topic": "clint eastwood's ex-wife dina ruiz and long-lost daughter pay tribute arts global arts",
+    "usedAt": "2026-12-31T14:54:37.818Z"
+  },
+  {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-global-travel-1798728877821",
+    "topic": "cubans tell bbc in havana they want lives to improve but question whether us strikes will help trave",
+    "usedAt": "2026-12-31T14:54:37.840Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20rains%20hit%20california%20as%20a%20major%20atmospheric%20river%20storm%20is%20set%20to%20soak%20new%20year%20s%20eve%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=691348&model=flux",
+    "catalogId": "ai-editorial-earth",
+    "articleId": "cogl-bot-global-earth-1798728877842",
+    "topic": "rains hit california as a major atmospheric river storm is set to soak new year’s eve earth global e",
+    "usedAt": "2026-12-31T14:54:37.861Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20andhra%20pradesh%20approves%20two%20hyperscale%20data%20centre%20campuses%20in%20anakapalli%20district%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=870590&model=flux",
+    "catalogId": "ai-editorial-news",
+    "articleId": "cogl-bot-india-news-1798728877864",
+    "topic": "andhra pradesh approves two hyperscale data centre campuses in anakapalli district news india news",
+    "usedAt": "2026-12-31T14:54:37.883Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20delimitation%20commission%20rahul%20gandhi%20says%20modi%20shah%20already%20have%20report%20ready%20questions%20justice%20sharma%20s%20appointment%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=402067&model=flux",
+    "catalogId": "ai-editorial-politics",
+    "articleId": "cogl-bot-india-politics-1798728877885",
+    "topic": "delimitation commission: rahul gandhi says ‘modi, shah already have report ready’; questions justice",
+    "usedAt": "2026-12-31T14:54:37.904Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/sport/c7nrvo/article71877211.ece/alternates/LANDSCAPE_1200/TH01ASBAR.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-sport-1798728877907",
+    "topic": "jockey ashad asbar succumbs to his injuries sport india sport",
+    "usedAt": "2026-12-31T14:54:37.925Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20at%20least%2065%20dead%20in%20avalanche%20in%20indian%20kashmir%20amid%20worst%20snowfall%20in%20decades%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=170612&model=flux",
+    "catalogId": "ai-editorial-business",
+    "articleId": "cogl-bot-india-business-1798728877928",
+    "topic": "at least 65 dead in avalanche in indian kashmir amid worst snowfall in decades business india busine",
+    "usedAt": "2026-12-31T14:54:37.947Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/cg5g1d/article71876000.ece/alternates/LANDSCAPE_1200/AFP_E3PN9G3.jpg",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-technology-1798728877950",
+    "topic": "trump signs bill banning chinese car sales in u.s. for 15 years technology india technology",
+    "usedAt": "2026-12-31T14:54:37.968Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-11/rr3h67a_gujarat-police-ians_625x300_25_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-health-1798728877971",
+    "topic": "over 10,000 cops, drug tests, border checks: gujarat police on high alert for new year's eve health ",
+    "usedAt": "2026-12-31T14:54:37.990Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-09/tmhs3ne_travel_625x300_29_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-culture-1798728877992",
+    "topic": "daman mp's new year's eve offer to drunk drivers: 600 beds and lemonade culture india culture",
+    "usedAt": "2026-12-31T14:54:38.011Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/news/national/e94eue/article71871530.ece/alternates/LANDSCAPE_1200/neha%20pti%20pattinson%20ap%20huang%20reuters.png",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-arts-1798728878013",
+    "topic": "newsmakers of 2026 arts india arts",
+    "usedAt": "2026-12-31T14:54:38.032Z"
+  },
+  {
+    "url": "https://c.ndtvimg.com/2026-12/k2h4o3uko_as_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-travel-1798728878034",
+    "topic": "new year's eve: delhi metro extends train services till 1 am. check details travel india travel",
+    "usedAt": "2026-12-31T14:54:38.053Z"
+  },
+  {
+    "url": "https://th-i.thgim.com/public/incoming/bh6zl5/article71864119.ece/alternates/LANDSCAPE_1200/UMS_2861.JPG",
+    "catalogId": "researcher-internet-photo",
+    "articleId": "cogl-bot-india-earth-1798728878056",
+    "topic": "tiger cubs, chimpanzees and more: vandalur zoo beckons earth india earth",
+    "usedAt": "2026-12-31T14:54:38.074Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20VR%20glasses%20new%20Xbox%20and%20116-inch%20TVs%20Your%20guide%20to%20five%20gadgets%20set%20to%20launch%20next%20year%20alongside%20some%20major%20expected%20announcements%20and%20why%20%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=898666&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1798641791267",
+    "topic": "vr glasses, new xbox and 116-inch tvs your guide to five gadgets set to launch next year, alongside ",
+    "usedAt": "2026-12-31T14:54:38.146Z"
+  },
+  {
+    "url": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20Anthropic%20unveils%20hundreds%20of%20potential%20biological%20AI%20discoveries%20Verified%20Wire%20Dispatch%20The%20tech%20giant%20is%20offering%20scientists%20up%20to%20100m%20in%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=476901&model=flux",
+    "catalogId": "ai-editorial-technology",
+    "articleId": "cogl-bot-global-technology-1797684454407",
+    "topic": "anthropic unveils hundreds of potential biological ai discoveries — verified wire dispatch the tech ",
+    "usedAt": "2026-12-31T14:54:38.168Z"
   }
 ]

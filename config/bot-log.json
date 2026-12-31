@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2026-12-31T14:54:38.107Z",
+    "durationMs": 3118,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798728877300",
+        "category": "News",
+        "audience": "Global",
+        "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20at%20least%2023%20killed%20after%20tourist%20bus%20plunges%20off%20cliff%20in%20turkey%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=883352&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798728877329",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798728877356",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Shatel: Opportunity knocks for Nebraska, which drew a better bowl, tougher foe than its record",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20shatel%20opportunity%20knocks%20for%20nebraska%20which%20drew%20a%20better%20bowl%20tougher%20foe%20than%20its%20record%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=600189&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798728877380",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’ - ABC News",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20kering%20ceo%20apologizes%20for%20saying%20gucci%20s%20biggest%20spenders%20were%20milked%20like%20cows%20-%20abc%20news%20business%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=992244&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798728877401",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "VR glasses, new Xbox and 116-inch TVs — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1798728877422",
+        "category": "Health",
+        "audience": "Global",
+        "title": "11-Year-Old US-Born Boy Becomes Mongolia's Top Buddhist Leader",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/pwiyyudkh_mongolias-highest-buddhist-leader_625x300_31_December_26.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798728877697",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20taste%20china%20discover%20world%20heritage%20mount%20huangshan%20takes%20center%20stage%20in%20manhattan%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=587280&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798728877799",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Clint Eastwood's Ex-Wife Dina Ruiz and Long-Lost Daughter Pay Tribute",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20clint%20eastwood%20s%20ex-wife%20dina%20ruiz%20and%20long-lost%20daughter%20pay%20tribute%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=349778&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798728877821",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798728877842",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20rains%20hit%20california%20as%20a%20major%20atmospheric%20river%20storm%20is%20set%20to%20soak%20new%20year%20s%20eve%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=691348&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1798728877864",
+        "category": "News",
+        "audience": "India",
+        "title": "Andhra Pradesh approves two hyperscale data centre campuses in Anakapalli district",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20andhra%20pradesh%20approves%20two%20hyperscale%20data%20centre%20campuses%20in%20anakapalli%20district%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=870590&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798728877885",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Delimitation Commission: Rahul Gandhi says ‘Modi, Shah already have report ready’; questions Justice Sharma’s appointment",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20delimitation%20commission%20rahul%20gandhi%20says%20modi%20shah%20already%20have%20report%20ready%20questions%20justice%20sharma%20s%20appointment%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=402067&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798728877907",
+        "category": "Sport",
+        "audience": "India",
+        "title": "Jockey Ashad Asbar succumbs to his injuries",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/sport/c7nrvo/article71877211.ece/alternates/LANDSCAPE_1200/TH01ASBAR.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1798728877928",
+        "category": "Business",
+        "audience": "India",
+        "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20at%20least%2065%20dead%20in%20avalanche%20in%20indian%20kashmir%20amid%20worst%20snowfall%20in%20decades%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=170612&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798728877950",
+        "category": "Technology",
+        "audience": "India",
+        "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/cg5g1d/article71876000.ece/alternates/LANDSCAPE_1200/AFP_E3PN9G3.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1798728877971",
+        "category": "Health",
+        "audience": "India",
+        "title": "Over 10,000 Cops, Drug Tests, Border Checks: Gujarat Police On High Alert For New Year's Eve",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-11/rr3h67a_gujarat-police-ians_625x300_25_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798728877992",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Daman MP's New Year's Eve Offer To Drunk Drivers: 600 Beds And Lemonade",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-09/tmhs3ne_travel_625x300_29_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798728878013",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Newsmakers of 2026",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/e94eue/article71871530.ece/alternates/LANDSCAPE_1200/neha%20pti%20pattinson%20ap%20huang%20reuters.png"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798728878034",
+        "category": "Travel",
+        "audience": "India",
+        "title": "New Year's Eve: Delhi Metro Extends Train Services Till 1 AM. Check Details",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2026-12/k2h4o3uko_as_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798728878056",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Tiger cubs, Chimpanzees and more: Vandalur Zoo beckons",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/bh6zl5/article71864119.ece/alternates/LANDSCAPE_1200/UMS_2861.JPG"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-30T14:43:12.070Z",
     "durationMs": 3428,
     "articlesPublished": 20,
@@ -16565,62 +16929,6 @@
           "#Diplomacy"
         ],
         "source": "Reuters",
-        "proofCount": 1
-      }
-    ]
-  },
-  {
-    "runAt": "2026-11-12T18:40:14.601Z",
-    "durationMs": 335,
-    "articlesPublished": 3,
-    "targetCount": 3,
-    "headlines": [
-      {
-        "id": "cogl-bot-1794508814585-1",
-        "category": "News",
-        "title": "US envoys meet with Putin in Moscow on Ukraine talks, then head for Dublin to see Zelenskyy",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#GlobalHeadlines",
-          "#InternationalNews",
-          "#CurrentAffairs"
-        ],
-        "source": "AP News",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794508814588-2",
-        "category": "Health",
-        "title": "Israeli strike on Gaza’s Nasser Hospital kills at least six people, officials say",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#HealthNews",
-          "#MedicalResearch",
-          "#PublicHealth"
-        ],
-        "source": "NBC News",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794508814589-3",
-        "category": "Politics",
-        "title": "Indonesia vice president resigns amid dispute over eligibility",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "Al Jazeera",
         "proofCount": 1
       }
     ]
