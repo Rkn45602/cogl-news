@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2027-01-01T15:24:51.948Z",
+    "durationMs": 3186,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798817091341",
+        "category": "News",
+        "audience": "Global",
+        "title": "Iran denies sending weapons to Cuba following U.S. claim: \"Absolutely a lie\"",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20iran%20denies%20sending%20weapons%20to%20cuba%20following%20u%20s%20claim%20absolutely%20a%20lie%20news%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=665457&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798817091371",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798817091396",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "Seven ejected as benches clear late in Missouri's Texas Bowl win over Baylor",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20seven%20ejected%20as%20benches%20clear%20late%20in%20missouri%20s%20texas%20bowl%20win%20over%20baylor%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=296900&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798817091420",
+        "category": "Business",
+        "audience": "Global",
+        "title": "Hit By Inflation, Japan Replaces Toys With Vegetables, Toilet Paper In Claw Machines",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2027-01/llm77x898_as_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798817091441",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "VR glasses, new Xbox and 116-inch TVs — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1798817091462",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20britain%20becomes%20first%20in%20europe%20to%20enforce%20generational%20tobacco%20sales%20ban%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=841622&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798817091483",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "Apple Just Broke a Tradition It Held for 19 Years",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20apple%20just%20broke%20a%20tradition%20it%20held%20for%2019%20years%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=907575&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798817091641",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "5 zodiac signs for whom everything will go according to plan in 2027",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%205%20zodiac%20signs%20for%20whom%20everything%20will%20go%20according%20to%20plan%20in%202027%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=515281&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798817091662",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Passenger Left Distraught After Pet Dog Dies Just 22 Minutes Into United Airlines Flight",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2025-10/auk7vb3o_united-airlines_625x300_18_October_25.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798817091684",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "Bowl game schedule today: Breaking down the College Football Playoff matchups on Jan. 1",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20bowl%20game%20schedule%20today%20breaking%20down%20the%20college%20football%20playoff%20matchups%20on%20jan%201%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=333745&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1798817091705",
+        "category": "News",
+        "audience": "India",
+        "title": "You've added years to her life: Anupam Kher thanks PM Modi for meeting his mother",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20you%20ve%20added%20years%20to%20her%20life%20anupam%20kher%20thanks%20pm%20modi%20for%20meeting%20his%20mother%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=997132&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798817091727",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20bangladesh%20pm%20tarique%20rahman%20calls%20for%20reset%20in%20ties%20with%20india%20amid%20tensions%20over%20sheikh%20hasina%20s%20return%20politics%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=442428&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798817091748",
+        "category": "Sport",
+        "audience": "India",
+        "title": "India vs Zimbabwe ODIs: Kanitkar downplays Shreyas’ ‘vulnerability’ against short-pitched deliveries",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/xlwvpo/article71880910.ece/alternates/LANDSCAPE_1200/India_Zimbabwe_Cricket_4_689.jpg"
+      },
+      {
+        "id": "cogl-bot-india-business-1798817091770",
+        "category": "Business",
+        "audience": "India",
+        "title": "RBI to issue Rs 10, Rs 20 notes with enhanced security features; Rs 100 notes to get protective coating",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20rbi%20to%20issue%20rs%2010%20rs%2020%20notes%20with%20enhanced%20security%20features%20rs%20100%20notes%20to%20get%20protective%20coating%20business%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=340941&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798817091791",
+        "category": "Technology",
+        "audience": "India",
+        "title": "NDTV Exclusive: Customer Data Of Indian Banks Sold For $2",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2023-04/lj34548_bank-generic_625x300_06_April_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-health-1798817091812",
+        "category": "Health",
+        "audience": "India",
+        "title": "\"Please, Save Us\": MLA Of Avalanche-Hit Gurez In J&K Breaks Down, Makes An Appeal",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2027-01/lkurxlugj_gurez-mla-breaks-down_625x300_01_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798817091834",
+        "category": "Culture",
+        "audience": "India",
+        "title": "Telugu cinema in 2027: ‘Varanasi’, ‘Spirit’, ‘Dragon’ and other releases to look out for",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/ye0vuf/article71872317.ece/alternates/LANDSCAPE_1200/Varanasi.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798817091855",
+        "category": "Arts",
+        "audience": "India",
+        "title": "‘Mysaa’ movie review: An undercooked action saga that milks a worn-out formula",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/odllo/article71876249.ece/alternates/LANDSCAPE_1200/Mysaa%20PLAIN.jpg.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798817091877",
+        "category": "Travel",
+        "audience": "India",
+        "title": "8 Burnt Alive As Truck Rams 2 Cars On Andhra Highway, Blowing Them Up",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2027-01/n2s1atgwg_andhra-fire_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798817091898",
+        "category": "Earth",
+        "audience": "India",
+        "title": "Nameri wetland restoration raises hopes for Assam’s white-winged wood duck",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/alukog/article71880669.ece/alternates/LANDSCAPE_1200/White%20winged%20wood%20duck%20WTI.jpg"
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-31T14:54:38.107Z",
     "durationMs": 3118,
     "articlesPublished": 20,
@@ -16873,62 +17237,6 @@
           "#GlobalFinance"
         ],
         "source": "AP News",
-        "proofCount": 1
-      }
-    ]
-  },
-  {
-    "runAt": "2026-11-13T18:21:31.621Z",
-    "durationMs": 496,
-    "articlesPublished": 3,
-    "targetCount": 3,
-    "headlines": [
-      {
-        "id": "cogl-bot-1794594091596-1",
-        "category": "Business",
-        "title": "Pope Leo makes emotional return to his ‘beloved diocese of Chiclayo’",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#BusinessNews",
-          "#Economy",
-          "#GlobalFinance"
-        ],
-        "source": "NBC News",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794594091600-2",
-        "category": "Politics",
-        "title": "The U.S.-Israel Relationship Is Broken. Here’s How Eisenkot Could Fix It.",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "The New York Times",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794594091602-3",
-        "category": "Politics",
-        "title": "China stages unannounced Pacific drills in 'silent intimidation' of Taiwan, officials say",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "Reuters",
         "proofCount": 1
       }
     ]
