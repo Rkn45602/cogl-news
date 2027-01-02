@@ -1,5 +1,369 @@
 [
   {
+    "runAt": "2027-01-02T14:04:19.338Z",
+    "durationMs": 3085,
+    "articlesPublished": 20,
+    "targetCount": 20,
+    "categoriesCovered": [
+      "News",
+      "Politics",
+      "Sport",
+      "Business",
+      "Technology",
+      "Health",
+      "Culture",
+      "Arts",
+      "Travel",
+      "Earth"
+    ],
+    "audiences": [
+      "Global (10 stories)",
+      "India (10 stories)"
+    ],
+    "stories": [
+      {
+        "id": "cogl-bot-global-news-1798898658244",
+        "category": "News",
+        "audience": "Global",
+        "title": "Over 150 Sites: Donald Trump Shares List Of Places Struck In Fresh US-Israeli Attack",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#GlobalHeadlines",
+          "#InternationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2027-01/vkqsai0li_trump_625x300_02_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+      },
+      {
+        "id": "cogl-bot-global-politics-1798898658270",
+        "category": "Politics",
+        "audience": "Global",
+        "title": "The 'January 3 Factor' Behind Trump's Decision To Strike Iranian Facilities",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Politics",
+          "#GlobalAffairs",
+          "#Diplomacy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://c.ndtvimg.com/2027-01/ljculuywq_donald-trump_625x300_02_January_27.jpeg"
+      },
+      {
+        "id": "cogl-bot-global-sport-1798898658293",
+        "category": "Sport",
+        "audience": "Global",
+        "title": "LeBron gets triple-double in 1st game since 42nd birthday",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#SportsNews",
+          "#WorldSports",
+          "#Athletics"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20lebron%20gets%20triple-double%20in%201st%20game%20since%2042nd%20birthday%20sport%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=290825&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-business-1798898658313",
+        "category": "Business",
+        "audience": "Global",
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#BusinessNews",
+          "#Economy",
+          "#Markets"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg"
+      },
+      {
+        "id": "cogl-bot-global-technology-1798898658333",
+        "category": "Technology",
+        "audience": "Global",
+        "title": "VR glasses, new Xbox and 116-inch TVs — Verified Wire Dispatch",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechNews",
+          "#AI",
+          "#Innovation"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cogl-bot-global-health-1798898658353",
+        "category": "Health",
+        "audience": "Global",
+        "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthNews",
+          "#MedicalScience",
+          "#PublicHealth"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20britain%20enacts%20groundbreaking%20law%20to%20create%20a%20smoke-free%20generation%20health%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=335213&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-culture-1798898658774",
+        "category": "Culture",
+        "audience": "Global",
+        "title": "In Lagos, Yoruba Culture Bridges Heritage and Contemporary Creativity",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#Culture",
+          "#Heritage",
+          "#GlobalTraditions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20in%20lagos%20yoruba%20culture%20bridges%20heritage%20and%20contemporary%20creativity%20culture%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=490489&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-arts-1798898658792",
+        "category": "Arts",
+        "audience": "Global",
+        "title": "Warhammer Miniature of the Year 2026 – The winners revealed",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ArtsAndCulture",
+          "#CreativeArts",
+          "#Exhibitions"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20warhammer%20miniature%20of%20the%20year%202026%20the%20winners%20revealed%20arts%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=930382&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-travel-1798898658811",
+        "category": "Travel",
+        "audience": "Global",
+        "title": "Middle East flight cancellations: What travellers need to know",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#TravelUpdate",
+          "#GlobalTravel",
+          "#Infrastructure"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20middle%20east%20flight%20cancellations%20what%20travellers%20need%20to%20know%20travel%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=362612&model=flux"
+      },
+      {
+        "id": "cogl-bot-global-earth-1798898658830",
+        "category": "Earth",
+        "audience": "Global",
+        "title": "The Year’s First Major Meteor Shower Has a 6-hour Peak This Weekend—and Could Bring Bright Fireballs",
+        "hashtags": [
+          "#WorldNews",
+          "#BreakingNews",
+          "#COGLNews",
+          "#FactChecked",
+          "#ClimateAction",
+          "#Sustainability",
+          "#EarthNews"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20the%20year%20s%20first%20major%20meteor%20shower%20has%20a%206-hour%20peak%20this%20weekend%20and%20could%20bring%20bright%20fireballs%20earth%20global%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=805393&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-news-1798898658849",
+        "category": "News",
+        "audience": "India",
+        "title": "SCAORA Urges Centre To Ensure Safety & Safe Return Of Advocates Stranded In UAE Amid US-Iran Conflict",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndiaHeadlines",
+          "#NationalNews",
+          "#CurrentAffairs"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20scaora%20urges%20centre%20to%20ensure%20safety%20safe%20return%20of%20advocates%20stranded%20in%20uae%20amid%20us-iran%20conflict%20news%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=147152&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-politics-1798898658867",
+        "category": "Politics",
+        "audience": "India",
+        "title": "Italy's ​​Giorgia Meloni calls for emergency EU summit on Iran, Cuba",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianPolitics",
+          "#Governance",
+          "#Policy"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/egro4b/article71883660.ece/alternates/LANDSCAPE_1200/2026-12-16T124742Z_1252683627_RC2HCOA2C8WY_RTRMADP_3_ITALY-BUDGET.JPG"
+      },
+      {
+        "id": "cogl-bot-india-sport-1798898658885",
+        "category": "Sport",
+        "audience": "India",
+        "title": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TeamIndia",
+          "#IndianSports",
+          "#Cricket"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/mlya4b/article71881123.ece/alternates/LANDSCAPE_1200/28.09.2026%20NMDC%20.jpeg"
+      },
+      {
+        "id": "cogl-bot-india-business-1798898658903",
+        "category": "Business",
+        "audience": "India",
+        "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianEconomy",
+          "#Sensex",
+          "#Nifty"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg"
+      },
+      {
+        "id": "cogl-bot-india-technology-1798898658920",
+        "category": "Technology",
+        "audience": "India",
+        "title": "What are the mitigation plans for drought-hit States? | Explained",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#TechIndia",
+          "#ISRO",
+          "#DigitalIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/incoming/gthkbs/article71882705.ece/alternates/LANDSCAPE_1200/Karnataka-will-GN5H0NGTJ.3.jpg.jpg"
+      },
+      {
+        "id": "cogl-bot-india-health-1798898658938",
+        "category": "Health",
+        "audience": "India",
+        "title": "No third front or new party, NCP (SP) leaders who quit posts will remain aligned with Cong ideology: Rohit Pawar",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#HealthIndia",
+          "#AyushmanBharat",
+          "#MedicalScience"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20no%20third%20front%20or%20new%20party%20ncp%20sp%20leaders%20who%20quit%20posts%20will%20remain%20aligned%20with%20cong%20ideology%20rohit%20pawar%20health%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=817739&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-culture-1798898658956",
+        "category": "Culture",
+        "audience": "India",
+        "title": "PM Modi to address virtually as Varanasi, Azamgarh gear up for job fairs | Hindustan Times",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IncredibleIndia",
+          "#IndianHeritage",
+          "#Culture"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20pm%20modi%20to%20address%20virtually%20as%20varanasi%20azamgarh%20gear%20up%20for%20job%20fairs%20hindustan%20times%20culture%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=756283&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-arts-1798898658975",
+        "category": "Arts",
+        "audience": "India",
+        "title": "Huma Qureshi’s ‘Bayaan’ gets Zee 5 release date; trailer unveiled",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#IndianCinema",
+          "#Bollywood",
+          "#CreativeArts"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://th-i.thgim.com/public/entertainment/movies/dk63co/article71883382.ece/alternates/LANDSCAPE_1200/Huma%20Qureshi%20in%20the%20poster%20of%20%E2%80%98Bayaan%E2%80%99"
+      },
+      {
+        "id": "cogl-bot-india-travel-1798898658992",
+        "category": "Travel",
+        "audience": "India",
+        "title": "Watch: Russian couple hangs from moving Mumbai local train buffers 'for fun'; RPF detains both at Dadar s",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#ExploreIndia",
+          "#TravelIndia",
+          "#Tourism"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20watch%20russian%20couple%20hangs%20from%20moving%20mumbai%20local%20train%20buffers%20for%20fun%20rpf%20detains%20both%20at%20dadar%20s%20travel%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=739763&model=flux"
+      },
+      {
+        "id": "cogl-bot-india-earth-1798898659288",
+        "category": "Earth",
+        "audience": "India",
+        "title": "How KNMA’s art exhibitions plant new perspectives on the environment",
+        "hashtags": [
+          "#IndiaNews",
+          "#IndiaTrending",
+          "#COGLNews",
+          "#FactChecked",
+          "#EarthIndia",
+          "#CleanEnergy",
+          "#WildlifeIndia"
+        ],
+        "source": "Accredited Bureau",
+        "featuredImage": "https://image.pollinations.ai/prompt/editorial%20news%20photojournalism%20of%20how%20knma%20s%20art%20exhibitions%20plant%20new%20perspectives%20on%20the%20environment%20earth%20india%2C%20accredited%20wire%20press%20photograph%2C%204k%20resolution%2C%20authentic%20journalistic%20scene%2C%20realistic%20lighting%2C%20highly%20detailed%2C%20photorealistic?width=1200&height=675&nologo=true&seed=578044&model=flux"
+      }
+    ]
+  },
+  {
     "runAt": "2027-01-01T15:24:51.948Z",
     "durationMs": 3186,
     "articlesPublished": 20,
@@ -17181,62 +17545,6 @@
           "#Diplomacy"
         ],
         "source": "The Guardian",
-        "proofCount": 1
-      }
-    ]
-  },
-  {
-    "runAt": "2026-11-14T16:49:46.865Z",
-    "durationMs": 235,
-    "articlesPublished": 3,
-    "targetCount": 3,
-    "headlines": [
-      {
-        "id": "cogl-bot-1794674986847-1",
-        "category": "Politics",
-        "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "BBC",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794674986850-2",
-        "category": "Politics",
-        "title": "Trump-Xi-Putin trilateral meeting at APEC: What to expect",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#Politics",
-          "#GlobalPolitics",
-          "#Diplomacy"
-        ],
-        "source": "Al Jazeera",
-        "proofCount": 1
-      },
-      {
-        "id": "cogl-bot-1794674986851-3",
-        "category": "Business",
-        "title": "Pope’s visit to hub of Afro-Peruvian community casts spotlight on African slave trade to Peru",
-        "hashtags": [
-          "#WorldNews",
-          "#BreakingNews",
-          "#COGLNews",
-          "#VerifiedTruth",
-          "#BusinessNews",
-          "#Economy",
-          "#GlobalFinance"
-        ],
-        "source": "AP News",
         "proofCount": 1
       }
     ]
